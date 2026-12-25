@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Too Radar — 个人多主题财经与热度信号雷达，实时聚合行情、回购、港交所公告与财经舆情。">
+  <meta name="theme-color" content="#14181F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Too Radar">
+  <title>Too Radar · 个人财经与热度信号雷达</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="apple-touch-icon" href="./assets/icon.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-group">
+        <a href="./" class="brand" aria-label="Too Radar 首页">
+          <img src="./assets/icon.svg" alt="" class="brand-icon" width="28" height="28">
+          <span class="brand-text">Too Radar</span>
+        </a>
+        <nav id="topic-tabs" class="topic-tabs" aria-label="监控频道"></nav>
+      </div>
+
+      <div class="topbar-controls">
+        <label class="select-wrap" aria-label="选择历史日期">
+          <span class="sr-only">日期归档</span>
+          <select id="date-select" class="date-select">
+            <option value="latest">最新快照</option>
+          </select>
+        </label>
+        <button id="color-mode-btn" type="button" class="control-btn" title="切换港股/A股涨跌配色习惯">
+          红涨绿跌
+        </button>
+        <button id="theme-btn" type="button" class="control-btn icon-only" aria-label="切换深色/浅色主题" title="切换深色/浅色主题">
+          <span id="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content" id="app-root">
+    <section class="page-head">
+      <div>
+        <h1 id="topic-title" class="page-title">加载中...</h1>
+        <p id="topic-subtitle" class="page-subtitle">正在同步最新行情与信号数据</p>
+      </div>
+      <div class="update-meta">
+        <span id="updated-badge" class="meta-chip">更新于 --</span>
+        <span id="archive-badge" class="meta-chip subtle" hidden>历史归档模式</span>
+      </div>
+    </section>
+
+    <div id="warning-banner" class="warning-banner" hidden></div>
+
+    <section id="briefing-section" class="card briefing-card" aria-label="今日信号摘要">
+      <div class="card-head compact">
+        <h2 class="section-label">今日核心信号</h2>
+        <span id="heat-pill-inline" class="heat-pill">--</span>
+      </div>
+      <ul id="summary-list" class="summary-list"></ul>
+    </section>
+
+    <div class="editorial-grid">
+      <div class="primary-col">
+        <section id="market-section" class="card market-card" aria-label="行情与走势">
+          <div class="market-top">
+            <div class="price-block">
+              <div class="symbol-row">
+                <span id="market-symbol" class="mono symbol-code">--</span>
+                <span id="quote-time" class="meta-text">--</span>
+              </div>
+              <div class="price-row">
+                <span id="market-price" class="mono hero-price">--</span>
+                <span id="market-currency" class="currency-unit">HKD</span>
+                <span id="market-change" class="mono change-pill">--</span>
+              </div>
+            </div>
+            <div id="benchmarks-row" class="benchmarks-row"></div>
+          </div>
+
+          <div id="market-metrics" class="metrics-strip"></div>
+
+          <div class="range52-wrap" id="range52-wrap" hidden>
+            <div class="range52-labels">
+              <span class="meta-text">52 周区间</span>
+              <span id="range52-values" class="mono meta-text">--</span>
+            </div>
+            <div class="range52-track">
+              <div id="range52-fill" class="range52-fill"></div>
+              <div id="range52-dot" class="range52-dot"></div>
+            </div>
+          </div>
+
+          <div class="chart-section">
+            <div class="chart-head">
+              <div>
+                <h3 class="sub-heading">近 30 个交易日走势与回购打点</h3>
+                <p id="chart-hover-info" class="chart-inspector mono">点击或滑动走势图查看每日收盘价与回购详情</p>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><i class="legend-line"></i>收盘价</span>
+                <span class="legend-item"><i class="legend-dot"></i>当日有回购</span>
+              </div>
+            </div>
+            <div id="kline-chart-container" class="kline-chart-wrap" aria-label="30日价格走势图"></div>
+          </div>
+        </section>
+
+        <section id="news-section" class="card news-card" aria-label="财经资讯流">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">财经与舆情信号流</h2>
+              <p id="news-count-meta" class="meta-text">正在加载资讯...</p>
+            </div>
+            <div class="sentiment-tabs" role="group" aria-label="情绪筛选">
+              <button type="button" class="seg-btn active" data-sentiment="all">全部</button>
+              <button type="button" class="seg-btn" data-sentiment="positive">偏利好</button>
+              <button type="button" class="seg-btn" data-sentiment="negative">风险提醒</button>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div id="category-pills" class="category-pills" role="tablist" aria-label="业务分类"></div>
+            <div class="search-row">
+              <div class="search-input-wrap">
+                <input
+                  id="news-search"
+                  type="search"
+                  class="search-input"
+                  placeholder="搜索标题、来源或关键词（如：回购、YU7、高盛）"
+                  autocomplete="off"
+                >
+                <button id="clear-search-btn" type="button" class="clear-btn" hidden aria-label="清除搜索">✕</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="news-list" class="news-list"></div>
+          <div id="news-empty" class="empty-state" hidden>当前筛选条件下暂无匹配的资讯。</div>
+        </section>
+      </div>
+
+      <aside class="rail-col">
+        <section id="heat-section" class="card heat-card" aria-label="热度雷达">
+          <div class="card-head compact">
+            <h2 class="card-title">热度晴雨表</h2>
+            <span id="heat-level-badge" class="heat-pill">--</span>
+          </div>
+
+          <div class="heat-hero">
+            <div id="heat-gauge" class="heat-gauge" aria-hidden="true"></div>
+            <div class="heat-breakdown" id="heat-breakdown"></div>
+          </div>
+
+          <div class="sub-block">
+            <div class="sub-block-head">
+              <span class="sub-heading">近 7 日资讯声量</span>
+              <span id="buzz-24h-label" class="mono meta-text">--</span>
+            </div>
+            <div id="daily-buzz-chart" class="buzz-bars"></div>
+          </div>
+
+          <div class="sub-block">
+            <div class="sub-block-head">
+              <span class="sub-heading">舆情情绪分布</span>
+              <span id="sentiment-bias-label" class="meta-text">--</span>
+            </div>
+            <div id="sentiment-bar" class="sentiment-bar"></div>
+            <div id="sentiment-legend" class="sentiment-legend"></div>
+          </div>
+        </section>
+
+        <section id="keywords-section" class="card keywords-card" aria-label="今日热词">
+          <div class="card-head compact">
+            <h2 class="card-title">高频热词</h2>
+            <span class="meta-text">点击筛选资讯</span>
+          </div>
+          <div id="hot-keywords" class="keyword-cloud"></div>
+        </section>
+
+        <section id="buyback-section" class="card buyback-card" aria-label="回购追踪">
+          <div class="card-head compact">
+            <h2 class="card-title">30 日回购追踪</h2>
+            <span id="buyback-vs-price" class="meta-text mono">--</span>
+          </div>
+          <div id="buyback-stats" class="buyback-stats"></div>
+          <div id="buyback-list" class="buyback-list"></div>
+        </section>
+
+        <section id="filings-section" class="card filings-card" aria-label="港交所披露易公告">
+          <div class="card-head compact">
+            <h2 class="card-title">港交所披露易公告</h2>
+            <span class="meta-text">官方原文 PDF</span>
+          </div>
+          <div id="filings-list" class="filings-list"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-disclaimer" class="footer-disclaimer">
+        本页面仅用于个人公开信息聚合与热度整理，不构成任何投资建议。
+      </p>
+      <div class="footer-links">
+        <span id="feed-health" class="meta-text">数据源状态：--</span>
+        <a id="repo-link" href="https://github.com/toozhuang/too-radar" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>

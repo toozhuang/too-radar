@@ -1,0 +1,180 @@
+{
+  "id": "xiaomi",
+  "name": "小米集团",
+  "short_name": "小米 1810.HK",
+  "subtitle": "1810.HK 港股行情 · 回购追踪 · 披露易公告 · 财经热度雷达",
+  "enabled": true,
+  "order": 1,
+  "accent": "#e05a2b",
+  "market": {
+    "provider": "tencent_hk",
+    "symbol": "hk01810",
+    "display_symbol": "1810.HK",
+    "currency": "HKD",
+    "kline_days": 60,
+    "benchmarks": [
+      {
+        "symbol": "hkHSI",
+        "display_symbol": "HSI",
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "hkHSTECH",
+        "display_symbol": "HSTECH",
+        "name": "恒生科技"
+      }
+    ]
+  },
+  "filings": {
+    "provider": "hkexnews",
+    "stock_code": "01810",
+    "stock_id": 190371,
+    "days_back": 45,
+    "max_items": 15
+  },
+  "news": {
+    "max_items": 60,
+    "lookback_days": 7,
+    "required_keywords": [
+      "小米",
+      "1810",
+      "xiaomi",
+      "su7",
+      "yu7",
+      "雷军",
+      "卢伟冰",
+      "redmi",
+      "红米"
+    ],
+    "noise_patterns": [
+      "股票股价_股价行情",
+      "讨论区- 股票评论",
+      "股吧交流社区",
+      "股票行情中心",
+      "实时行情_新浪财经",
+      "Stock Price, News, Quote",
+      "Stock Quote",
+      "雪球$",
+      "Moomoo$",
+      "【视频】",
+      "怎么选\\?",
+      "怎么选？",
+      "实测加速",
+      "提车作业",
+      "二手车",
+      "黃小米",
+      "黄小米",
+      "大特價",
+      "值得買嗎"
+    ],
+    "feeds": [
+      {
+        "name": "Google News 财经/回购(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E5%B0%8F%E7%B1%B3+%E8%82%A1%E7%A5%A8+OR+1810+OR+%E8%B4%A2%E6%8A%A5+OR+%E5%9B%9E%E8%B4%AD+OR+%E8%82%A1%E4%BB%B7+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 研报/评级(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E5%B0%8F%E7%B1%B3+%E8%AF%84%E7%BA%A7+OR+%E7%9B%AE%E6%A0%87%E4%BB%B7+OR+%E7%A0%94%E6%8A%A5+OR+%E9%AB%98%E7%9B%9B+OR+%E6%91%A9%E6%A0%B9+OR+%E8%8A%B1%E6%97%97+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 业务/交付(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6+%E4%BA%A4%E4%BB%98+OR+%E9%94%80%E9%87%8F+OR+%E4%BA%A7%E8%83%BD+OR+%E5%87%BA%E6%B5%B7+OR+%E5%B0%8F%E7%B1%B3+%E8%8A%AF%E7%89%87+OR+%E5%B0%8F%E7%B1%B3+%E6%89%8B%E6%9C%BA%E9%94%80%E9%87%8F+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 港股(繁中)",
+        "lang": "zh-HK",
+        "url": "https://news.google.com/rss/search?q=%E5%B0%8F%E7%B1%B3%E9%9B%86%E5%9C%98+OR+1810+OR+%E5%B0%8F%E7%B1%B3+%E7%9B%AE%E6%A8%99%E5%83%B9+OR+%E5%B0%8F%E7%B1%B3+%E5%9B%9E%E8%B3%BC+when:7d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      },
+      {
+        "name": "Google News 国际(EN)",
+        "lang": "en",
+        "url": "https://news.google.com/rss/search?q=Xiaomi+1810.HK+OR+%22Xiaomi+stock%22+OR+%22Xiaomi+shares%22+OR+%22Xiaomi+EV%22+OR+%22Xiaomi+earnings%22+when:7d&hl=en-US&gl=US&ceid=US:en"
+      },
+      {
+        "name": "36氪",
+        "lang": "zh-CN",
+        "url": "https://36kr.com/feed"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "buyback_earnings",
+      "label": "回购与财报",
+      "keywords": [
+        "回购", "回購", "财报", "財報", "业绩", "業績", "营收", "營收",
+        "利润", "利潤", "毛利率", "盈利", "增持", "减持", "減持",
+        "配售", "披露易", "股价", "股價", "大手买入", "大手買入",
+        "大手卖出", "大手賣出", "市值", "股息", "入股", "认购", "認購",
+        "earnings", "buyback", "revenue", "profit", "margin", "shares", "stake"
+      ]
+    },
+    {
+      "id": "ev_auto",
+      "label": "小米汽车",
+      "keywords": [
+        "汽车", "汽車", "su7", "yu7", "suv", "增程", "锁单", "鎖單",
+        "交付", "车展", "車展", "工厂", "工廠", "智驾", "智駕",
+        "电池", "電池", "订单", "訂單", "产能", "產能", "车型", "車型",
+        "新能源", "中创新航", "中創新航", "ev", "car", "vehicle", "auto"
+      ]
+    },
+    {
+      "id": "analyst_rating",
+      "label": "大行研报",
+      "keywords": [
+        "评级", "評級", "目标价", "目標價", "研报", "研報", "高盛",
+        "摩根", "大摩", "小摩", "花旗", "瑞银", "瑞銀", "券商",
+        "跑赢大市", "跑贏大市", "上调", "上調", "下调", "下調",
+        "中金", "招银", "汇丰", "滙豐", "大行", "rating", "target price",
+        "analyst", "upgrade", "downgrade", "goldman", "morgan"
+      ]
+    },
+    {
+      "id": "phone_iot",
+      "label": "手机与IoT",
+      "keywords": [
+        "手机", "手機", "澎湃", "hyperos", "iot", "家电", "家電",
+        "空调", "空調", "大家电", "销量", "銷量", "出货量", "出貨量",
+        "平板", "穿戴", "redmi", "红米", "紅米", "旗舰", "旗艦",
+        "ultra", "watch", "smartphone", "handset", "appliance", "wearable"
+      ]
+    },
+    {
+      "id": "ai_chip",
+      "label": "AI与芯片",
+      "keywords": [
+        "ai", "人工智能", "大模型", "芯片", "玄戒", "自研", "机器人",
+        "機器人", "算力", "眼镜", "眼鏡", "chip", "semiconductor", "llm"
+      ]
+    }
+  ],
+  "sentiment": {
+    "positive": [
+      "回购", "回購", "增持", "创纪录", "創紀錄", "新高", "超预期", "超預期",
+      "增长", "增長", "大涨", "大漲", "飙升", "飆升", "上调", "上調",
+      "买入", "買入", "跑赢", "跑贏", "领跑", "領跑", "突破", "强劲", "強勁",
+      "扩张", "擴張", "零折让", "零折讓", "大手买入", "大手買入", "利好",
+      "领先", "領先", "盈利", "跃升", "亮眼", "beat", "surge", "rally",
+      "growth", "upgrade", "record", "buyback", "outperform"
+    ],
+    "negative": [
+      "下跌", "大跌", "暴跌", "重挫", "下调", "下調", "减持", "減持",
+      "承压", "承壓", "亏损", "虧損", "召回", "事故", "起火", "诉讼",
+      "訴訟", "罚款", "罰款", "调查", "調查", "质疑", "質疑", "放缓",
+      "放緩", "竞争加剧", "缺货", "缺貨", "大手卖出", "大手賣出",
+      "风险", "風險", "监管", "監管", "关税", "關稅", "担忧", "擔憂",
+      "受损", "受損", "下滑", "drop", "fall", "plunge", "risk",
+      "recall", "lawsuit", "downgrade", "decline", "tariff", "probe"
+    ]
+  },
+  "hot_keywords_dictionary": [
+    "回购", "财报", "毛利率", "小米汽车", "SU7", "YU7", "交付", "中创新航",
+    "欧洲", "德国", "大行评级", "目标价", "增持", "配售", "大手买入",
+    "大手卖出", "雷军", "AI", "芯片", "玄戒", "手机", "大家电", "IoT",
+    "澎湃OS", "智驾", "电池", "快充", "销量", "出海", "恒生科技", "港股"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Too Radar",
+  "tagline": "个人多主题财经与热度信号雷达",
+  "timezone": "Asia/Hong_Kong",
+  "default_topic": "xiaomi",
+  "repo": "toozhuang/too-radar",
+  "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
+}

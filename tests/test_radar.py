@@ -1,0 +1,140 @@
+"""Unit tests for Too Radar fetchers, parsers, filters, and heat analyzer."""
+
+from __future__ import annotations
+
+import datetime as dt
+import unittest
+
+from src.radar.analyzers.heat import analyze_heat, extract_hot_keywords
+from src.radar.fetchers.hkex_filings import classify_filing
+from src.radar.fetchers.news_rss import (
+    HKT,
+    classify_categories,
+    classify_sentiment,
+    is_noise,
+    keyword_in_text,
+    normalize_for_dedupe,
+    split_title_and_source,
+)
+from src.radar.fetchers.tencent_hk import (
+    parse_buyback_text,
+    parse_tencent_quote_line,
+    summarize_buybacks,
+)
+
+
+class TestTencentParsers(unittest.TestCase):
+    def test_parse_buyback_text(self) -> None:
+        res = parse_buyback_text("回购200.00万股，均价24.099港元")
+        self.assertIsNotNone(res)
+        assert res is not None
+        self.assertAlmostEqual(res["shares_wan"], 200.0)
+        self.assertAlmostEqual(res["avg_price"], 24.099)
+        self.assertAlmostEqual(res["amount_hkd_yi"], 0.482, places=3)
+
+    def test_parse_tencent_quote_line(self) -> None:
+        parts = ["0"] * 55
+        parts[1] = "小米集团-W"
+        parts[2] = "01810"
+        parts[3] = "25.280"
+        parts[4] = "24.700"
+        parts[5] = "24.500"
+        parts[30] = "2026/12/24 11:59:59"
+        parts[31] = "0.580"
+        parts[32] = "2.35"
+        parts[33] = "25.480"
+        parts[34] = "24.480"
+        parts[36] = "65641782.0"
+        parts[37] = "1648690611.000"
+        parts[39] = "14.11"
+        parts[43] = "4.05"
+        parts[45] = "6507.37"
+        parts[48] = "40.600"
+        parts[49] = "21.300"
+        line = f'v_hk01810="{"~".join(parts)}";'
+        parsed = parse_tencent_quote_line(line)
+        self.assertIsNotNone(parsed)
+        assert parsed is not None
+        self.assertEqual(parsed["symbol"], "hk01810")
+        self.assertAlmostEqual(parsed["price"], 25.28)
+        self.assertAlmostEqual(parsed["turnover_yi"], 16.49)
+        self.assertAlmostEqual(parsed["position_52w_pct"], 20.6)
+
+    def test_summarize_buybacks(self) -> None:
+        kline = [
+            {
+                "date": "2026-12-01",
+                "close": 25.0,
+                "buyback": {"shares_wan": 100.0, "avg_price": 25.0, "amount_hkd_yi": 0.25, "text": "t1"},
+            },
+            {
+                "date": "2026-12-02",
+                "close": 27.0,
+                "buyback": {"shares_wan": 300.0, "avg_price": 27.0, "amount_hkd_yi": 0.81, "text": "t2"},
+            },
+        ]
+        summary = summarize_buybacks(kline, current_price=26.5, window_days=30)
+        self.assertEqual(summary["count"], 2)
+        self.assertAlmostEqual(summary["total_shares_wan"], 400.0)
+        self.assertAlmostEqual(summary["weighted_avg_price"], 26.5)
+        self.assertAlmostEqual(summary["vs_current_pct"], 0.0)
+
+
+class TestNewsAndHeat(unittest.TestCase):
+    def test_ascii_word_boundary(self) -> None:
+        self.assertFalse(keyword_in_text("ai", "chinese billionaire lei jun invests"))
+        self.assertTrue(keyword_in_text("ai", "xiaomi launches new ai model"))
+        self.assertFalse(keyword_in_text("ev", "xiaomi revenue beats estimates"))
+        self.assertTrue(keyword_in_text("ev", "xiaomi ev deliveries hit record"))
+
+    def test_split_title_and_source(self) -> None:
+        title, src = split_title_and_source("小米斥7.8億增持中創新航 - 信報網站")
+        self.assertEqual(title, "小米斥7.8億增持中創新航")
+        self.assertEqual(src, "信報網站")
+
+    def test_dedupe_trad_simp(self) -> None:
+        a = normalize_for_dedupe("小米斥7.8億增持中創新航")
+        b = normalize_for_dedupe("小米斥7.8亿增持中创新航")
+        self.assertEqual(a, b)
+
+    def test_noise_filter(self) -> None:
+        self.assertTrue(is_noise("黃小米辦紀念父親音樂會", "澳門日報", ["黃小米"]))
+        self.assertFalse(is_noise("小米集团回购200万股", "财联社", ["黃小米"]))
+
+    def test_filing_classification(self) -> None:
+        self.assertEqual(classify_filing("翌日披露報表")["tag"], "buyback")
+        self.assertEqual(classify_filing("二零二六年第三季度業績公告")["tag"], "earnings")
+
+    def test_categories_and_sentiment(self) -> None:
+        cats = classify_categories(
+            "高盛上调小米目标价",
+            "",
+            [{"id": "analyst_rating", "label": "大行研报", "keywords": ["高盛", "目标价"]}],
+        )
+        self.assertEqual(cats[0]["id"], "analyst_rating")
+        sent = classify_sentiment("小米回购创纪录且盈利超预期", {"positive": ["回购", "创纪录"], "negative": ["暴跌"]})
+        self.assertEqual(sent["key"], "positive")
+
+    def test_heat_analysis(self) -> None:
+        now = dt.datetime(2026, 12, 25, 18, 0, tzinfo=HKT)
+        news = [
+            {
+                "title": "小米回购创纪录",
+                "published_date": "2026-12-25",
+                "published_iso": now.isoformat(),
+                "category_ids": ["buyback_earnings"],
+                "sentiment": "positive",
+            }
+        ]
+        cfg = {
+            "categories": [{"id": "buyback_earnings", "label": "回购与财报"}],
+            "hot_keywords_dictionary": ["回购", "小米汽车"],
+        }
+        heat = analyze_heat(None, [], news, cfg, now)
+        self.assertGreaterEqual(heat["score"], 0)
+        self.assertLessEqual(heat["score"], 100)
+        self.assertEqual(extract_hot_keywords(news, ["回购"])[0]["keyword"], "回购")
+
+
+if __name__ == "__main__":
+    unittest.main()

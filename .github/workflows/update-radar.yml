@@ -1,0 +1,51 @@
+name: Update Too Radar
+
+on:
+  schedule:
+    # Weekdays 08:30 HKT (pre-market) and 17:30 HKT (post-market)
+    - cron: "30 0 * * 1-5"
+    - cron: "30 9 * * 1-5"
+    # Weekend wrap-up: Sunday 10:00 HKT
+    - cron: "0 2 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: too-radar-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Fetch data and build radar site
+        run: python3 -m src.radar.main
+
+      - name: Commit and push updated snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if git diff --staged --quiet; then
+            echo "No snapshot changes to commit."
+            exit 0
+          fi
+          TS=$(TZ=Asia/Hong_Kong date '+%Y-%m-%d %H:%M HKT')
+          git commit -m "chore(radar): update snapshot (${TS})"
+          git pull --rebase origin main
+          git push origin main
