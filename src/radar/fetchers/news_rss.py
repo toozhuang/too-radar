@@ -328,6 +328,7 @@ def _fetch_single_rss(feed_cfg: dict[str, Any], timeout: int = 15) -> list[dict[
 def fetch_news_items(
     topic_cfg: dict[str, Any],
     now_hkt: dt.datetime,
+    extra_raw_items: list[dict[str, Any]] | None = None,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Fetch, filter, deduplicate, categorize, and score news across all feeds."""
     news_cfg = topic_cfg.get("news", {})
@@ -340,8 +341,12 @@ def fetch_news_items(
     sentiment_cfg = topic_cfg.get("sentiment", {})
 
     cutoff = now_hkt - dt.timedelta(days=lookback_days)
-    raw_collected: list[dict[str, Any]] = []
+    raw_collected: list[dict[str, Any]] = list(extra_raw_items or [])
     feed_statuses: list[dict[str, Any]] = []
+    if extra_raw_items:
+        feed_statuses.append(
+            {"name": "东方财富港股核心资讯", "status": "ok", "fetched": len(extra_raw_items)}
+        )
 
     for feed in feeds:
         try:

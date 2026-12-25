@@ -1,11 +1,15 @@
-"""Unit tests for Too Radar fetchers, parsers, filters, and heat analyzer."""
+"""Unit tests for Too Radar fetchers, parsers, Southbound, AI brief, push alerts, and heat analyzer."""
 
 from __future__ import annotations
 
 import datetime as dt
+import os
+import tempfile
 import unittest
+from pathlib import Path
 
-from src.radar.analyzers.heat import analyze_heat, extract_hot_keywords
+from src.radar.analyzers.ai_brief import _extract_json_block, generate_ai_brief, normalize_ai_brief
+from src.radar.analyzers.heat import analyze_heat, extract_analyst_signals, extract_hot_keywords
 from src.radar.fetchers.hkex_filings import classify_filing
 from src.radar.fetchers.news_rss import (
     HKT,
@@ -16,11 +20,13 @@ from src.radar.fetchers.news_rss import (
     normalize_for_dedupe,
     split_title_and_source,
 )
+from src.radar.fetchers.southbound import aggregate_southbound_rows
 from src.radar.fetchers.tencent_hk import (
     parse_buyback_text,
     parse_tencent_quote_line,
     summarize_buybacks,
 )
+from src.radar.notifiers.push import detect_alerts, dispatch_notifications, format_notification_message
 
 
 class TestTencentParsers(unittest.TestCase):
@@ -80,6 +86,24 @@ class TestTencentParsers(unittest.TestCase):
         self.assertAlmostEqual(summary["vs_current_pct"], 0.0)
 
 
+class TestSouthbound(unittest.TestCase):
+    def test_aggregate_sh_and_sz_channels(self) -> None:
+        rows = [
+            {"HOLD_DATE": "2026-12-23 00:00:00", "PARTICIPANT_CODE": "A00003", "HOLD_NUM": 2000000000, "HOLD_SHARES_RATIO": 8.0, "HOLD_MARKET_CAP": 50000000000, "CLOSE_PRICE": 25.0},
+            {"HOLD_DATE": "2026-12-23 00:00:00", "PARTICIPANT_CODE": "A00004", "HOLD_NUM": 2000000000, "HOLD_SHARES_RATIO": 8.0, "HOLD_MARKET_CAP": 50000000000, "CLOSE_PRICE": 25.0},
+            {"HOLD_DATE": "2026-12-24 00:00:00", "PARTICIPANT_CODE": "A00003", "HOLD_NUM": 2010000000, "HOLD_SHARES_RATIO": 8.04, "HOLD_MARKET_CAP": 50250000000, "CLOSE_PRICE": 25.0},
+            {"HOLD_DATE": "2026-12-24 00:00:00", "PARTICIPANT_CODE": "A00004", "HOLD_NUM": 2010000000, "HOLD_SHARES_RATIO": 8.04, "HOLD_MARKET_CAP": 50250000000, "CLOSE_PRICE": 25.0},
+        ]
+        res = aggregate_southbound_rows(rows, max_days=30)
+        self.assertIsNotNone(res)
+        assert res is not None
+        self.assertEqual(res["latest_date"], "2026-12-24")
+        self.assertAlmostEqual(res["total_shares_yi"], 40.2)
+        self.assertAlmostEqual(res["ratio_pct"], 16.08)
+        self.assertAlmostEqual(res["flow_1d"]["net_shares_wan"], 2000.0)
+        self.assertAlmostEqual(res["flow_1d"]["est_net_flow_yi"], 5.0)
+
+
 class TestNewsAndHeat(unittest.TestCase):
     def test_ascii_word_boundary(self) -> None:
         self.assertFalse(keyword_in_text("ai", "chinese billionaire lei jun invests"))
@@ -104,6 +128,21 @@ class TestNewsAndHeat(unittest.TestCase):
     def test_filing_classification(self) -> None:
         self.assertEqual(classify_filing("翌日披露報表")["tag"], "buyback")
         self.assertEqual(classify_filing("二零二六年第三季度業績公告")["tag"], "earnings")
+
+    def test_analyst_signal_extraction(self) -> None:
+        news = [
+            {
+                "title": "高盛上调小米集团目标价至38.5港元，重申买入评级",
+                "source": "财联社",
+                "published_at": "2026-12-25 10:00",
+                "url": "https://example.com/1",
+            }
+        ]
+        signals = extract_analyst_signals(news)
+        self.assertEqual(len(signals), 1)
+        self.assertEqual(signals[0]["broker"], "高盛")
+        self.assertAlmostEqual(signals[0]["target_price_hkd"], 38.5)
+        self.assertEqual(signals[0]["stance"], "买入")
 
     def test_categories_and_sentiment(self) -> None:
         cats = classify_categories(
@@ -134,6 +173,54 @@ class TestNewsAndHeat(unittest.TestCase):
         self.assertGreaterEqual(heat["score"], 0)
         self.assertLessEqual(heat["score"], 100)
         self.assertEqual(extract_hot_keywords(news, ["回购"])[0]["keyword"], "回购")
+
+
+class TestAiAndPush(unittest.TestCase):
+    def test_ai_json_extract_and_fallback(self) -> None:
+        raw = _extract_json_block('```json\n{"headline": "回购支撑股价", "stance": "偏多催化", "top_events": [], "bull_points": ["回购持续"], "risk_points": ["竞争加剧"]}\n```')
+        norm = normalize_ai_brief(raw, "gemini", "gemini-2.5-flash", "2026-12-25 21:00 HKT")
+        self.assertEqual(norm["status"], "ready")
+        self.assertEqual(norm["headline"], "回购支撑股价")
+
+        old_g, old_o = os.environ.pop("GEMINI_API_KEY", None), os.environ.pop("OPENAI_API_KEY", None)
+        try:
+            res = generate_ai_brief({}, dt.datetime(2026, 12, 25, 21, 0, tzinfo=HKT))
+            self.assertEqual(res["status"], "unconfigured")
+        finally:
+            if old_g is not None:
+                os.environ["GEMINI_API_KEY"] = old_g
+            if old_o is not None:
+                os.environ["OPENAI_API_KEY"] = old_o
+
+    def test_alert_detection_and_dedupe(self) -> None:
+        snap = {
+            "topic": {"name": "小米集团", "short_name": "小米 1810.HK"},
+            "date": "2026-12-25",
+            "updated_at": "2026-12-25 17:30 HKT",
+            "market": {
+                "quote": {"price": 26.5, "change_pct": 4.8, "quote_time": "2026-12-25 16:00:00"},
+                "buybacks_30d": {"latest_date": "2026-12-25", "items": [{"text": "回购200万股"}]},
+            },
+            "filings": [{"id": "NEW_999", "title": "翌日披露報表", "tag_label": "回购/股本变动"}],
+            "heat": {"score": 82, "label": "高度聚焦", "summary_lines": ["测试摘要"]},
+            "southbound": {"latest_date": "2026-12-25", "ratio_pct": 18.9, "flow_1d": {"est_net_flow_yi": 6.2}, "flow_5d": {"est_net_flow_yi": 10.5}},
+        }
+        prev = {"last_filing_id": "OLD_100", "last_buyback_date": "2026-12-24"}
+        alerts, next_state = detect_alerts(snap, {}, prev)
+        types = {a["type"] for a in alerts}
+        self.assertEqual(types, {"filing", "buyback", "price_move", "heat_spike", "southbound_flow"})
+        # Second run with updated state should produce zero duplicate alerts
+        alerts2, _ = detect_alerts(snap, {}, next_state)
+        self.assertEqual(alerts2, [])
+
+        title, body, prio = format_notification_message(snap, alerts, "https://toozhuang.github.io/too-radar/")
+        self.assertIn("信号预警", title)
+        self.assertEqual(prio, "high")
+        self.assertIn("新回购记录", body)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            res = dispatch_notifications(snap, {}, Path(tmp) / "state.json", "https://example.com", mode="none")
+            self.assertEqual(res["sent_channels"], [])
 
 
 if __name__ == "__main__":

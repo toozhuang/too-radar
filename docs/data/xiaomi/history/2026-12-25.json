@@ -6,8 +6,8 @@
     "subtitle": "1810.HK 港股行情 · 回购追踪 · 披露易公告 · 财经热度雷达",
     "accent": "#e05a2b"
   },
-  "updated_at": "2026-12-25 21:00 HKT",
-  "updated_iso": "2026-12-25T21:00:27.083607+08:00",
+  "updated_at": "2026-12-25 21:14 HKT",
+  "updated_iso": "2026-12-25T21:14:37.994717+08:00",
   "date": "2026-12-25",
   "market": {
     "display_symbol": "1810.HK",
@@ -772,29 +772,395 @@
       }
     ]
   },
+  "southbound": {
+    "latest_date": "2026-12-24",
+    "total_shares_yi": 48.44,
+    "sh_shares_yi": 24.4,
+    "sz_shares_yi": 24.04,
+    "ratio_pct": 18.81,
+    "market_cap_yi": 1224.6,
+    "trend_label": "北水温和流入",
+    "trend_key": "inflow",
+    "flow_1d": {
+      "days": 1,
+      "net_shares_wan": 0.0,
+      "est_net_flow_yi": 0.0,
+      "ratio_delta_pct": 0.0
+    },
+    "flow_5d": {
+      "days": 5,
+      "net_shares_wan": 2070.01,
+      "est_net_flow_yi": 5.07,
+      "ratio_delta_pct": 0.08
+    },
+    "flow_20d": {
+      "days": 20,
+      "net_shares_wan": 2166.63,
+      "est_net_flow_yi": 4.3,
+      "ratio_delta_pct": 0.08
+    },
+    "history": [
+      {
+        "date": "2026-11-13",
+        "total_shares_yi": 47.46,
+        "sh_shares_yi": 22.5,
+        "sz_shares_yi": 24.96,
+        "ratio_pct": 18.39,
+        "market_cap_yi": 1369.61,
+        "close_price": 28.86,
+        "net_shares_wan": 88.19,
+        "est_net_flow_yi": 0.255
+      },
+      {
+        "date": "2026-11-16",
+        "total_shares_yi": 47.39,
+        "sh_shares_yi": 22.45,
+        "sz_shares_yi": 24.93,
+        "ratio_pct": 18.36,
+        "market_cap_yi": 1378.0,
+        "close_price": 29.08,
+        "net_shares_wan": -706.44,
+        "est_net_flow_yi": -2.054
+      },
+      {
+        "date": "2026-11-17",
+        "total_shares_yi": 47.39,
+        "sh_shares_yi": 22.48,
+        "sz_shares_yi": 24.92,
+        "ratio_pct": 18.36,
+        "market_cap_yi": 1407.61,
+        "close_price": 29.7,
+        "net_shares_wan": 78.25,
+        "est_net_flow_yi": 0.232
+      },
+      {
+        "date": "2026-11-18",
+        "total_shares_yi": 47.37,
+        "sh_shares_yi": 22.47,
+        "sz_shares_yi": 24.9,
+        "ratio_pct": 18.39,
+        "market_cap_yi": 1404.96,
+        "close_price": 29.66,
+        "net_shares_wan": -254.8,
+        "est_net_flow_yi": -0.756
+      },
+      {
+        "date": "2026-11-19",
+        "total_shares_yi": 47.37,
+        "sh_shares_yi": 22.46,
+        "sz_shares_yi": 24.91,
+        "ratio_pct": 18.39,
+        "market_cap_yi": 1351.07,
+        "close_price": 28.52,
+        "net_shares_wan": 40.62,
+        "est_net_flow_yi": 0.116
+      },
+      {
+        "date": "2026-11-20",
+        "total_shares_yi": 47.58,
+        "sh_shares_yi": 22.54,
+        "sz_shares_yi": 25.04,
+        "ratio_pct": 18.47,
+        "market_cap_yi": 1315.24,
+        "close_price": 27.64,
+        "net_shares_wan": 2119.22,
+        "est_net_flow_yi": 5.858
+      },
+      {
+        "date": "2026-11-23",
+        "total_shares_yi": 47.65,
+        "sh_shares_yi": 22.58,
+        "sz_shares_yi": 25.08,
+        "ratio_pct": 18.51,
+        "market_cap_yi": 1311.46,
+        "close_price": 27.52,
+        "net_shares_wan": 700.38,
+        "est_net_flow_yi": 1.927
+      },
+      {
+        "date": "2026-11-24",
+        "total_shares_yi": 47.62,
+        "sh_shares_yi": 22.52,
+        "sz_shares_yi": 25.09,
+        "ratio_pct": 18.49,
+        "market_cap_yi": 1261.84,
+        "close_price": 26.5,
+        "net_shares_wan": -382.38,
+        "est_net_flow_yi": -1.013
+      },
+      {
+        "date": "2026-11-25",
+        "total_shares_yi": 47.82,
+        "sh_shares_yi": 22.64,
+        "sz_shares_yi": 25.18,
+        "ratio_pct": 18.57,
+        "market_cap_yi": 1270.01,
+        "close_price": 26.56,
+        "net_shares_wan": 2000.8,
+        "est_net_flow_yi": 5.314
+      },
+      {
+        "date": "2026-11-26",
+        "total_shares_yi": 48.22,
+        "sh_shares_yi": 22.89,
+        "sz_shares_yi": 25.34,
+        "ratio_pct": 18.73,
+        "market_cap_yi": 1282.78,
+        "close_price": 26.6,
+        "net_shares_wan": 4079.34,
+        "est_net_flow_yi": 10.851
+      },
+      {
+        "date": "2026-11-27",
+        "total_shares_yi": 47.9,
+        "sh_shares_yi": 22.7,
+        "sz_shares_yi": 25.2,
+        "ratio_pct": 18.59,
+        "market_cap_yi": 1331.59,
+        "close_price": 27.8,
+        "net_shares_wan": -3256.8,
+        "est_net_flow_yi": -9.054
+      },
+      {
+        "date": "2026-11-30",
+        "total_shares_yi": 47.9,
+        "sh_shares_yi": 22.79,
+        "sz_shares_yi": 25.11,
+        "ratio_pct": 18.6,
+        "market_cap_yi": 1279.84,
+        "close_price": 26.72,
+        "net_shares_wan": -8.74,
+        "est_net_flow_yi": -0.023
+      },
+      {
+        "date": "2026-12-01",
+        "total_shares_yi": 47.89,
+        "sh_shares_yi": 22.83,
+        "sz_shares_yi": 25.06,
+        "ratio_pct": 18.59,
+        "market_cap_yi": 1228.9,
+        "close_price": 25.66,
+        "net_shares_wan": -65.54,
+        "est_net_flow_yi": -0.168
+      },
+      {
+        "date": "2026-12-02",
+        "total_shares_yi": 48.21,
+        "sh_shares_yi": 23.19,
+        "sz_shares_yi": 25.01,
+        "ratio_pct": 18.72,
+        "market_cap_yi": 1201.35,
+        "close_price": 24.92,
+        "net_shares_wan": 3167.38,
+        "est_net_flow_yi": 7.893
+      },
+      {
+        "date": "2026-12-03",
+        "total_shares_yi": 48.34,
+        "sh_shares_yi": 23.41,
+        "sz_shares_yi": 24.93,
+        "ratio_pct": 18.77,
+        "market_cap_yi": 1181.44,
+        "close_price": 24.44,
+        "net_shares_wan": 1320.74,
+        "est_net_flow_yi": 3.228
+      },
+      {
+        "date": "2026-12-04",
+        "total_shares_yi": 48.4,
+        "sh_shares_yi": 23.58,
+        "sz_shares_yi": 24.81,
+        "ratio_pct": 18.79,
+        "market_cap_yi": 1162.51,
+        "close_price": 24.02,
+        "net_shares_wan": 572.34,
+        "est_net_flow_yi": 1.375
+      },
+      {
+        "date": "2026-12-07",
+        "total_shares_yi": 48.57,
+        "sh_shares_yi": 23.79,
+        "sz_shares_yi": 24.78,
+        "ratio_pct": 18.86,
+        "market_cap_yi": 1175.37,
+        "close_price": 24.2,
+        "net_shares_wan": 1713.56,
+        "est_net_flow_yi": 4.147
+      },
+      {
+        "date": "2026-12-08",
+        "total_shares_yi": 48.43,
+        "sh_shares_yi": 24.01,
+        "sz_shares_yi": 24.42,
+        "ratio_pct": 18.8,
+        "market_cap_yi": 1208.8,
+        "close_price": 24.96,
+        "net_shares_wan": -1394.02,
+        "est_net_flow_yi": -3.479
+      },
+      {
+        "date": "2026-12-09",
+        "total_shares_yi": 48.42,
+        "sh_shares_yi": 24.12,
+        "sz_shares_yi": 24.3,
+        "ratio_pct": 18.8,
+        "market_cap_yi": 1194.0,
+        "close_price": 24.66,
+        "net_shares_wan": -109.2,
+        "est_net_flow_yi": -0.269
+      },
+      {
+        "date": "2026-12-10",
+        "total_shares_yi": 48.29,
+        "sh_shares_yi": 24.05,
+        "sz_shares_yi": 24.25,
+        "ratio_pct": 18.75,
+        "market_cap_yi": 1172.6,
+        "close_price": 24.28,
+        "net_shares_wan": -1237.42,
+        "est_net_flow_yi": -3.004
+      },
+      {
+        "date": "2026-12-11",
+        "total_shares_yi": 48.26,
+        "sh_shares_yi": 24.12,
+        "sz_shares_yi": 24.14,
+        "ratio_pct": 18.73,
+        "market_cap_yi": 1162.95,
+        "close_price": 24.1,
+        "net_shares_wan": -394.68,
+        "est_net_flow_yi": -0.951
+      },
+      {
+        "date": "2026-12-14",
+        "total_shares_yi": 48.33,
+        "sh_shares_yi": 24.24,
+        "sz_shares_yi": 24.09,
+        "ratio_pct": 18.76,
+        "market_cap_yi": 1217.87,
+        "close_price": 25.2,
+        "net_shares_wan": 728.3,
+        "est_net_flow_yi": 1.835
+      },
+      {
+        "date": "2026-12-15",
+        "total_shares_yi": 48.35,
+        "sh_shares_yi": 24.36,
+        "sz_shares_yi": 23.99,
+        "ratio_pct": 18.77,
+        "market_cap_yi": 1213.51,
+        "close_price": 25.1,
+        "net_shares_wan": 189.28,
+        "est_net_flow_yi": 0.475
+      },
+      {
+        "date": "2026-12-16",
+        "total_shares_yi": 48.24,
+        "sh_shares_yi": 24.25,
+        "sz_shares_yi": 24.0,
+        "ratio_pct": 18.73,
+        "market_cap_yi": 1188.69,
+        "close_price": 24.64,
+        "net_shares_wan": -1048.08,
+        "est_net_flow_yi": -2.582
+      },
+      {
+        "date": "2026-12-17",
+        "total_shares_yi": 48.23,
+        "sh_shares_yi": 24.23,
+        "sz_shares_yi": 24.0,
+        "ratio_pct": 18.73,
+        "market_cap_yi": 1165.34,
+        "close_price": 24.16,
+        "net_shares_wan": -80.5,
+        "est_net_flow_yi": -0.194
+      },
+      {
+        "date": "2026-12-18",
+        "total_shares_yi": 48.34,
+        "sh_shares_yi": 24.33,
+        "sz_shares_yi": 24.01,
+        "ratio_pct": 18.77,
+        "market_cap_yi": 1170.89,
+        "close_price": 24.22,
+        "net_shares_wan": 1094.74,
+        "est_net_flow_yi": 2.651
+      },
+      {
+        "date": "2026-12-21",
+        "total_shares_yi": 48.52,
+        "sh_shares_yi": 24.47,
+        "sz_shares_yi": 24.05,
+        "ratio_pct": 18.84,
+        "market_cap_yi": 1198.32,
+        "close_price": 24.7,
+        "net_shares_wan": 1713.55,
+        "est_net_flow_yi": 4.232
+      },
+      {
+        "date": "2026-12-22",
+        "total_shares_yi": 48.46,
+        "sh_shares_yi": 24.44,
+        "sz_shares_yi": 24.02,
+        "ratio_pct": 18.82,
+        "market_cap_yi": 1185.34,
+        "close_price": 24.46,
+        "net_shares_wan": -549.48,
+        "est_net_flow_yi": -1.344
+      },
+      {
+        "date": "2026-12-23",
+        "total_shares_yi": 48.44,
+        "sh_shares_yi": 24.4,
+        "sz_shares_yi": 24.04,
+        "ratio_pct": 18.81,
+        "market_cap_yi": 1196.5,
+        "close_price": 24.7,
+        "net_shares_wan": -188.8,
+        "est_net_flow_yi": -0.466
+      },
+      {
+        "date": "2026-12-24",
+        "total_shares_yi": 48.44,
+        "sh_shares_yi": 24.4,
+        "sz_shares_yi": 24.04,
+        "ratio_pct": 18.81,
+        "market_cap_yi": 1224.6,
+        "close_price": 25.28,
+        "net_shares_wan": 0.0,
+        "est_net_flow_yi": 0.0
+      }
+    ]
+  },
+  "fundamentals": {
+    "report_note": "相关数据根据2026三季报计算所得，股本数据取最新披露数据，周息率根据最近一年累计股息计算所得",
+    "eps_rmb": "0.7000",
+    "bps_rmb": "10.8895",
+    "operating_cf_per_share": "-0.8393"
+  },
   "heat": {
-    "score": 75,
-    "level": "warm",
-    "label": "升温活跃",
+    "score": 76,
+    "level": "hot",
+    "label": "高度聚焦",
     "components": {
       "news_heat": 100,
-      "volume_heat": 47,
+      "volume_heat": 50,
       "catalyst_heat": 68
     },
     "news_metrics": {
-      "count_24h": 9,
+      "count_24h": 12,
       "count_48h": 48,
       "count_7d": 60,
       "avg_daily_7d": 8.6
     },
     "sentiment": {
-      "positive": 5,
-      "neutral": 52,
-      "negative": 3,
+      "positive": 6,
+      "neutral": 53,
+      "negative": 1,
       "total": 60,
-      "positive_pct": 8.3,
-      "negative_pct": 5.0,
-      "bias_label": "中性均衡"
+      "positive_pct": 10.0,
+      "negative_pct": 1.7,
+      "bias_label": "偏暖"
     },
     "daily_buzz": [
       {
@@ -825,29 +1191,29 @@
       {
         "date": "12-24",
         "full_date": "2026-12-24",
-        "count": 38
+        "count": 35
       },
       {
         "date": "12-25",
         "full_date": "2026-12-25",
-        "count": 8
+        "count": 11
       }
     ],
     "hot_keywords": [
       {
         "keyword": "雷军",
-        "count": 18
+        "count": 19
       },
       {
         "keyword": "中创新航",
-        "count": 15
-      },
-      {
-        "keyword": "手机",
-        "count": 8
+        "count": 14
       },
       {
         "keyword": "电池",
+        "count": 8
+      },
+      {
+        "keyword": "手机",
         "count": 8
       },
       {
@@ -879,15 +1245,27 @@
         "count": 1
       },
       {
-        "keyword": "增持",
+        "keyword": "配售",
         "count": 1
+      }
+    ],
+    "analyst_signals": [
+      {
+        "broker": "机构观点",
+        "action": "",
+        "stance": "",
+        "target_price_hkd": null,
+        "title": "Xiaomi's Battery Bet in Xiamen Comes With a Rating Reality Check",
+        "source": "AD HOC NEWS",
+        "published_at": "2026-12-24 14:51",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQTgzOTRWekEwM3E5RzJLVUVmd1VBaVh0V1B3TUo1M3V1VC1XdldKZmhadF9iUG0wdHlSTVJKR2NJbi1EVlRoeXlZYWhSdmRkVnZ6OXUxU0xaU0NQMGxfYXNBRWVFcnJsY0tPcjNwanJUZWpqSDB0ZUVTSVo5enhjZXEweG4zaFR2YmV0MGh6elpDRGxsR2Z5cDV0M19mT3lGT0pZV09neWFLNjJfVVM3MXZTOEJJa3NIOWhlcGpEU0FNZjdMN2ZMeEJRbTVYSFlIeFE?oc=5"
       }
     ],
     "category_counts": [
       {
         "id": "buyback_earnings",
         "label": "回购与财报",
-        "count": 24
+        "count": 21
       },
       {
         "id": "ev_auto",
@@ -897,7 +1275,7 @@
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 2
+        "count": 1
       },
       {
         "id": "phone_iot",
@@ -912,14 +1290,14 @@
       {
         "id": "general",
         "label": "其他动态",
-        "count": 9
+        "count": 11
       }
     ],
     "summary_lines": [
       "最新收盘 25.28 港元（+2.35%），成交额 16.49 亿港元，当日跑赢恒生科技 1.54%。",
       "近 30 个交易日累计回购 12 次，共 2343.2 万股（约 6.14 亿港元），现价低于回购均价（26.20 港元）3.51%。",
-      "近 7 日收录高相关财经资讯 60 条，当前雷达热度 75/100（升温活跃），舆论焦点集中在「雷军、中创新航、手机、电池」，情绪整体中性均衡。",
-      "港交所披露易最新公告：2026-12-11《翌日披露報表》（回购/股本变动）。"
+      "南向港股通合计持股 48.44 亿股（占总股本 18.81%），近 5 日估算净流向 +5.07 亿、近 20 日 +4.30 亿港元（北水温和流入）。",
+      "近 7 日收录高相关财经资讯 60 条，当前雷达热度 76/100（高度聚焦），焦点集中在「雷军、中创新航、电池、手机」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -1076,6 +1454,75 @@
   ],
   "news": [
     {
+      "id": "daec832b9a84",
+      "title": "雷军直播回应新品计划：目前没有造火箭的计划",
+      "url": "https://finance.eastmoney.com/a/202612253964554019.html",
+      "source": "东方财富网",
+      "feed_name": "东方财富港股核心资讯",
+      "lang": "zh-CN",
+      "published_at": "2026-12-25 20:25",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T20:25:02+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "a7ebbe3d66f7",
+      "title": "小米增程SUV双车“降价”上市、四分钟锁单破万辆 雷军：五周内即可交付",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HZjJJZWFUd3N3U05URkpCVzhaNldtelRLWFRlUmRWa1dXck1ZMDg4YzFSQTdIODBKMnNkUVZXTUJ2UFBVMFNqRg?oc=5",
+      "source": "财联社",
+      "feed_name": "Google News 研报/评级(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-25 18:52",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T18:52:43+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ad41f0246f39",
+      "title": "两个月两次出手，小米加码动力电池产业链",
+      "url": "https://finance.eastmoney.com/a/202612253964331712.html",
+      "source": "东方财富网",
+      "feed_name": "东方财富港股核心资讯",
+      "lang": "zh-CN",
+      "published_at": "2026-12-25 15:46",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T15:46:58+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "08bbad125438",
       "title": "小米17 Ultra全版本降价1000元 起售价重回6999元",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TVUJfcmxUNzJBOGVIZFktYV8wS21VbXByU3FQTmpIUkRTV0lZNjR3dDFjTzFaQVBUa3ZtcFloeFNOeEUwcWxqSGFKWQ?oc=5",
@@ -1093,6 +1540,29 @@
       ],
       "category_ids": [
         "phone_iot"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "d99c70b037cc",
+      "title": "小米上海融资租赁公司增资至12亿元，法定代表人变更",
+      "url": "https://finance.eastmoney.com/a/202612253964313294.html",
+      "source": "东方财富网",
+      "feed_name": "东方财富港股核心资讯",
+      "lang": "zh-CN",
+      "published_at": "2026-12-25 14:58",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T14:58:27+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1259,29 +1729,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "a7ebbe3d66f7",
-      "title": "小米增程SUV双车“降价”上市、四分钟锁单破万辆 雷军：五周内即可交付",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HZjJJZWFUd3N3U05URkpCVzhaNldtelRLWFRlUmRWa1dXck1ZMDg4YzFSQTdIODBKMnNkUVZXTUJ2UFBVMFNqRg?oc=5",
-      "source": "财联社",
-      "feed_name": "Google News 研报/评级(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 04:22",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T04:22:18+08:00",
-      "categories": [
-        {
-          "id": "ev_auto",
-          "label": "小米汽车"
-        }
-      ],
-      "category_ids": [
-        "ev_auto"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "23a4a6f6b9cf",
       "title": "雷军出手 小米“抄底”中创新航 中创新航股价较年内高点已跌去超70%",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BaDUyQWxOZU8xM0VZa3F2b1B0WGJUbURueXVmbEQ3SEEtdml4WVc3RXdyZF9VZEJEem01d3E4ckttYWN2am45Q25QeDBVN2hIYWVoc216VXNBSXFKc2w1cGJFTmt2UQ?oc=5",
@@ -1430,34 +1877,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "2215658bf2a2",
-      "title": "小米拟7.79亿港元，入股中创新航！",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oUE9ES1ZrQkItY1ZkMDQ4dnN0TzJtUUUxVDhyVU1PdjhxSXkzLUx3NnU2bjI2ZFBtZ2NuV201RVAwZnluRE52QnJHQS00NlFTa3hhbjBBWWFMTFE?oc=5",
-      "source": "汽车之家",
-      "feed_name": "Google News 业务/交付(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 17:00",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T17:00:27+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "ev_auto",
-          "label": "小米汽车"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "ev_auto"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "0b2dc8113e18",
       "title": "雷军现身哈尔滨交付小米澎程 智能大空间受用户青睐",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDWmptOE51Q3hFYmkwaVh5N2NrM3g4ZVJuNjdPN2ZPQ04zN3VjS1BrTE5Cdld5Y0IydDhuN2d0bV9YSklqZl9KaWtGM09xT1RlZTk5aUFLcEJ2Y2dTdThzX0tkNkYyZy1FTDJWdXJsZXk?oc=5",
@@ -1521,34 +1940,6 @@
       ],
       "category_ids": [
         "buyback_earnings"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "6991283f8d42",
-      "title": "中美休战再续半年；小米拟入股电池厂中创新航｜今日重要消息回顾｜长桥证券",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIVkhhVmdBRUpYX21SanFlWHVzZ2hnU1I2WHBzOVpGbGl0R3U1ZWJ3OXB4YmZyMUF2azg1alVHZElWV0xiY1FFbEtYN0h6N0lxU1A0UVBUOEhRSFJ0S1BJ?oc=5",
-      "source": "Longbridge",
-      "feed_name": "Google News 研报/评级(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 16:18",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T16:18:35+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "ev_auto",
-          "label": "小米汽车"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "ev_auto"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1650,29 +2041,6 @@
       ],
       "category_ids": [
         "buyback_earnings",
-        "ev_auto"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "572fb48ede4a",
-      "title": "小米7.79亿港元“抄底”中创新航，锁定核心电池供应商",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nLVBCUmFTa3c4YTR4Mm9ocG85MXNwaGZTb3pCVmx1dzZYS1dZVFZmbS1iLVNKQ2M2c3RqZ1BWMVJEcWhlM05MZ1pkVm4tN2FHUEE?oc=5",
-      "source": "搜狐网",
-      "feed_name": "Google News 财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 15:15",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T15:15:40+08:00",
-      "categories": [
-        {
-          "id": "ev_auto",
-          "label": "小米汽车"
-        }
-      ],
-      "category_ids": [
         "ev_auto"
       ],
       "sentiment": "neutral",
@@ -1874,12 +2242,12 @@
       "sentiment_signals": []
     },
     {
-      "id": "6b652593c9f5",
-      "title": "《港股》平安夜半日市恒指升103点高收 小米涨逾2% MINIMAX急升逾7%",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hX3dvWFh1OFFwWHluUGtPcEQyUVlSc1dYOGZFNXVsMWtwZjZsRXRkRE5zcDhBazV6THlKdGY0RXpOeEhoWi1DUnFqWm1kaDZCNm5lNGVqTWRveC1wWTF4dWh2VkRSYWJVa3VOMVY5Y0U?oc=5",
+      "id": "b81f2cd62c9b",
+      "title": "《港股》平安夜半日市恒指升103點高收 小米漲逾2% MINIMAX急升逾7%",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOUwxMEV0NmdxZDR5SDRFRElHU1pWMV90SnlfUmNaZnoxMmo2UjgtcDA3OEdCeDN1dFp2VDVjMWRXNEJYclNSSkhTMmwzYlBaMWNqSFNFTlhpT2dsZlZWUWdWWDI4dmJKcmZCYXEzQ2xXekZXcGVyNVdsZS1TZHh4RlF4RQ?oc=5",
       "source": "AASTOCKS.com",
-      "feed_name": "Google News 研报/评级(简中)",
-      "lang": "zh-CN",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
       "published_at": "2026-12-24 12:26",
       "published_date": "2026-12-24",
       "published_iso": "2026-12-24T12:26:00+08:00",
@@ -1997,61 +2365,6 @@
       ]
     },
     {
-      "id": "617f5638cd30",
-      "title": "小米摩通七一沽Ａ(@EP)(15476)股價下跌20.513%，現價港幣$0.031",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVElVQ1JWLU9Ob09LLUdmcHV2S0xZd2pJaXZ3cmJUZElzdU9GSm94emExSHpTU0JiYTVHeW9STTN5Y0dMczRNYUpmQlRJYjdoOTJEZm4xQTJqWnlLb3lVamoyT2wxZXlyTW90LVhJYVlTV1pZZmE2eGJGM3VKTld4TG5GVzJfZw?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-24 10:52",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T10:52:00+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "negative",
-      "sentiment_label": "需关注风险",
-      "sentiment_signals": [
-        "下跌"
-      ]
-    },
-    {
-      "id": "1a7c4b397f8a",
-      "title": "小米瑞銀七一沽Ｄ(@EP)(15778)股價下跌15.385%，現價港幣$0.044",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeUJoTHhGVUF5dzlmTS1rLWVEUDVta1paX3ZZRnRyQlZ6NGlLNnF2bG1nSmdrdGNOOEIxdWZ2RmNhZ2RiaWtTMXdyaEtEMFZfMGZYT1BtSkVaV3N3cHZtajlYeG1jNjlabFhaVU93b3VKekVQeFJzaDYyODZXVzVwX182M2p6Zw?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-24 10:51",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T10:51:00+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "negative",
-      "sentiment_label": "需关注风险",
-      "sentiment_signals": [
-        "下跌"
-      ]
-    },
-    {
       "id": "02d3c9dc17c5",
       "title": "小米股票展望：涨幅温和，短期走势以盘整为主",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDgyaml4LTlOLXMtYkh4cWJpZHJHWVVnblp6eUprRmMwSVpHNWFUbGlSRklQc2Z4MUgxMkF6cEFacThqczREei1fYjF3RGF6amZ3d0RYS0lnSlBpdWZYTEFoM0RXbWxfUTBkRUFXV2N4ZnVrVjROSk5FNDVQd1FVd3VZakh3VGo4Q1FIdA?oc=5",
@@ -2096,6 +2409,29 @@
       ],
       "category_ids": [
         "buyback_earnings",
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "d1b36c7cc009",
+      "title": "中创新航(03931.HK)向小米(01810.HK)附属配股净筹7.78亿元财经新闻Financial News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSU90UDZOYXpfMk1hRnRkeExuR3p3OS1iUmZZSkc4MjZyY1hGQzZ5cDRic1I1XzJ1d2ZnV0o0SHZDcDEycjQtN05fVEZISVYzZW5za0ZiVkk1Vk5MNldaWHJ6OG0yU25lTGVKT0t5NktXcmlNejJVUnJ2UGo4dFpHUmpzTTk5QnhkVTdZNGFocjBLUDg?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 研报/评级(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 09:11",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T09:11:00+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
         "ev_auto"
       ],
       "sentiment": "neutral",
@@ -2175,6 +2511,36 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
+    },
+    {
+      "id": "370c5f00f8c0",
+      "title": "中国电力电池制造商中创新航“零折让”向小米集团配售约7.8亿港元股份",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DN2xwZU1RTEFVLTJNNlJZRWpwVDFqNi1RSzZmMmUyTWJXaTJMNU9iVFVyV2hxLVNwM0k2eEo5MGdjYlZfTUdacEtSWUpWN1pKaDFXbEdGck0yNUZtUkVnZ3BpbE1nVU1ZWmRsMDNfZ0dibTVGT09r?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 研报/评级(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 08:11",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T08:11:40+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "ev_auto"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "零折让"
+      ]
     },
     {
       "id": "fe6435810ddd",
@@ -2566,6 +2932,11 @@
   ],
   "feed_statuses": [
     {
+      "name": "东方财富港股核心资讯",
+      "status": "ok",
+      "fetched": 5
+    },
+    {
       "name": "Google News 财经/回购(简中)",
       "status": "ok",
       "fetched": 41
@@ -2578,12 +2949,12 @@
     {
       "name": "Google News 业务/交付(简中)",
       "status": "ok",
-      "fetched": 43
+      "fetched": 41
     },
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 56
+      "fetched": 57
     },
     {
       "name": "Google News 国际(EN)",
@@ -2592,10 +2963,26 @@
     },
     {
       "name": "36氪",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 10, column 168",
-      "fetched": 0
+      "status": "ok",
+      "fetched": 30
     }
   ],
-  "warnings": []
+  "warnings": [],
+  "ai_brief": {
+    "status": "unconfigured",
+    "provider": null,
+    "model": null,
+    "generated_at": "2026-12-25 21:14 HKT",
+    "headline": "",
+    "stance": "未配置",
+    "top_events": [],
+    "bull_points": [],
+    "risk_points": [],
+    "setup_hint": "在 GitHub 仓库 Settings → Secrets 中添加 GEMINI_API_KEY（或 OPENAI_API_KEY + OPENAI_BASE_URL），下次运行即自动生成 AI 投研简报。"
+  },
+  "alert_summary": {
+    "configured_channels": [],
+    "alerts_detected": [],
+    "sent_channels": []
+  }
 }

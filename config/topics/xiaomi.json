@@ -32,6 +32,19 @@
     "days_back": 45,
     "max_items": 15
   },
+  "southbound": {
+    "provider": "eastmoney_southbound",
+    "stock_code": "01810",
+    "days": 30
+  },
+  "eastmoney_hk": {
+    "stock_code": "01810"
+  },
+  "alerts": {
+    "price_move_threshold_pct": 4.0,
+    "heat_score_threshold": 80,
+    "southbound_flow_threshold_yi": 5.0
+  },
   "news": {
     "max_items": 60,
     "lookback_days": 7,
@@ -65,7 +78,9 @@
       "黃小米",
       "黄小米",
       "大特價",
-      "值得買嗎"
+      "值得買嗎",
+      "\\(@(?:EC|EP|RC|RP)\\)",
+      "認購證|認沽證|牛熊證|窩輪"
     ],
     "feeds": [
       {

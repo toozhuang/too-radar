@@ -177,14 +177,97 @@
     }
 
     renderBriefing(data.heat);
-    renderMarket(data.market);
+    renderAiBrief(data.ai_brief);
+    renderMarket(data.market, data.fundamentals);
+    renderSouthbound(data.southbound);
     renderHeat(data.heat);
     renderHotKeywords(data.heat?.hot_keywords || []);
+    renderAnalystSignals(data.heat?.analyst_signals || []);
     renderBuybacks(data.market?.buybacks_30d);
     renderFilings(data.filings || []);
     renderCategoryPills(data.heat?.category_counts || [], data.news || []);
     renderNewsList();
     renderFooter(data);
+  }
+
+  function renderAiBrief(ai) {
+    const section = $("ai-brief-section");
+    if (!ai) {
+      section.hidden = true;
+      return;
+    }
+    section.hidden = false;
+
+    const badge = $("ai-stance-badge");
+    const meta = $("ai-model-meta");
+    const body = $("ai-brief-body");
+
+    if (ai.status === "ready") {
+      const stance = ai.stance || "中性观察";
+      badge.textContent = stance;
+      badge.className =
+        stance.includes("偏多")
+          ? "heat-pill level-hot"
+          : stance.includes("风险")
+          ? "heat-pill level-cool"
+          : "heat-pill level-normal";
+      meta.textContent = ai.model ? `${ai.model} · ${ai.generated_at || ""}` : "";
+
+      const eventsHtml = (ai.top_events || [])
+        .map(
+          (ev) => `
+          <div class="ai-event-box">
+            <div class="ai-event-head">
+              <span class="ai-impact-tag">${escapeHtml(ev.impact || "核心事件")}</span>
+            </div>
+            <h3 class="ai-event-title">${escapeHtml(ev.title)}</h3>
+            <p class="ai-event-summary">${escapeHtml(ev.summary)}</p>
+          </div>
+        `
+        )
+        .join("");
+
+      const bullsHtml = (ai.bull_points || [])
+        .map((p) => `<li>${escapeHtml(p)}</li>`)
+        .join("");
+      const risksHtml = (ai.risk_points || [])
+        .map((p) => `<li>${escapeHtml(p)}</li>`)
+        .join("");
+
+      const staleHtml = ai.stale_warning
+        ? `<p class="meta-text" style="margin-top:10px;">${escapeHtml(ai.stale_warning)}</p>`
+        : "";
+
+      body.innerHTML = `
+        <p class="ai-headline">${escapeHtml(ai.headline || "")}</p>
+        ${eventsHtml ? `<div class="ai-events-grid">${eventsHtml}</div>` : ""}
+        <div class="ai-points-grid">
+          <div class="ai-points-col bull">
+            <h3>利好与支撑要点</h3>
+            <ul>${bullsHtml || "<li>暂无明显新增催化</li>"}</ul>
+          </div>
+          <div class="ai-points-col risk">
+            <h3>风险与核心分歧</h3>
+            <ul>${risksHtml || "<li>暂无显著新增风险</li>"}</ul>
+          </div>
+        </div>
+        ${staleHtml}
+      `;
+    } else if (ai.status === "unconfigured") {
+      badge.textContent = "待配置密钥";
+      badge.className = "heat-pill level-normal";
+      meta.textContent = "支持 Gemini / DeepSeek / OpenAI";
+      body.innerHTML = `
+        <div class="ai-setup-note">
+          <span>${escapeHtml(ai.setup_hint || "在 GitHub Secrets 中配置 GEMINI_API_KEY 或 OPENAI_API_KEY 后自动启用 AI 投研简报。")}</span>
+        </div>
+      `;
+    } else {
+      badge.textContent = "暂不可用";
+      badge.className = "heat-pill level-normal";
+      meta.textContent = ai.generated_at || "";
+      body.innerHTML = `<div class="ai-setup-note"><span>AI 简报生成异常：${escapeHtml(ai.error || "请检查密钥与额度")}</span></div>`;
+    }
   }
 
   function renderBriefing(heat) {
@@ -199,7 +282,7 @@
       : "<li>暂无今日摘要数据。</li>";
   }
 
-  function renderMarket(market) {
+  function renderMarket(market, fundamentals) {
     const section = $("market-section");
     if (!market || !market.quote) {
       section.hidden = true;
@@ -284,6 +367,19 @@
       )
       .join("");
 
+    // Fundamentals Strip
+    const fStrip = $("fundamentals-strip");
+    if (fundamentals && (fundamentals.eps_rmb || fundamentals.bps_rmb)) {
+      fStrip.hidden = false;
+      fStrip.innerHTML = `
+        <span>最新财报口径：<strong>${escapeHtml((fundamentals.report_note || "季报").split("，")[0])}</strong></span>
+        <span>每股收益：<strong class="mono">${escapeHtml(fundamentals.eps_rmb || "--")}</strong> RMB</span>
+        <span>每股净资产：<strong class="mono">${escapeHtml(fundamentals.bps_rmb || "--")}</strong> RMB</span>
+      `;
+    } else {
+      fStrip.hidden = true;
+    }
+
     // 52-week range
     const rWrap = $("range52-wrap");
     if (q.low_52w && q.high_52w && q.position_52w_pct !== null && q.position_52w_pct !== undefined) {
@@ -298,6 +394,217 @@
     }
 
     renderKlineChart(market.kline_30d || []);
+  }
+
+  /* V2: Southbound Stock Connect Card + Interactive 30-Day Flow Chart */
+  function renderSouthbound(sb) {
+    const section = $("southbound-section");
+    if (!sb || !sb.history || sb.history.length < 2) {
+      section.hidden = true;
+      return;
+    }
+    section.hidden = false;
+
+    $("sb-date-meta").textContent = `截至 ${sb.latest_date} · 沪港通 ${sb.sh_shares_yi} 亿股 + 深港通 ${sb.sz_shares_yi} 亿股`;
+    const badge = $("sb-trend-badge");
+    badge.textContent = sb.trend_label || "--";
+    badge.className =
+      sb.trend_key && sb.trend_key.startsWith("inflow")
+        ? "heat-pill level-hot"
+        : sb.trend_key && sb.trend_key.startsWith("outflow")
+        ? "heat-pill level-cool"
+        : "heat-pill level-normal";
+
+    const f1 = sb.flow_1d || {};
+    const f5 = sb.flow_5d || {};
+    const f20 = sb.flow_20d || {};
+
+    const boxes = [
+      {
+        label: "港股通总持股",
+        val: `${Number(sb.total_shares_yi).toFixed(2)} 亿股`,
+        sub: `占总股本 ${Number(sb.ratio_pct).toFixed(2)}%`,
+        cls: "",
+      },
+      {
+        label: "北水持仓市值",
+        val: `${Number(sb.market_cap_yi).toFixed(1)} 亿`,
+        sub: "港元估算总市值",
+        cls: "",
+      },
+      {
+        label: "近 1 日净流向",
+        val: `${formatSigned(f1.est_net_flow_yi, " 亿", 2)}`,
+        sub: `${formatSigned(f1.net_shares_wan, " 万股", 0)}`,
+        cls: textToneClass(f1.est_net_flow_yi),
+      },
+      {
+        label: "近 5 日净流向",
+        val: `${formatSigned(f5.est_net_flow_yi, " 亿", 2)}`,
+        sub: `${formatSigned(f5.net_shares_wan, " 万股", 0)}`,
+        cls: textToneClass(f5.est_net_flow_yi),
+      },
+      {
+        label: "近 20 日净流向",
+        val: `${formatSigned(f20.est_net_flow_yi, " 亿", 2)}`,
+        sub: `占比 ${formatSigned(f20.ratio_delta_pct, "%", 2)}`,
+        cls: textToneClass(f20.est_net_flow_yi),
+      },
+    ];
+
+    $("sb-metrics").innerHTML = boxes
+      .map(
+        (b) => `
+        <div class="sb-box">
+          <span class="metric-label">${escapeHtml(b.label)}</span>
+          <span class="metric-val mono ${b.cls}">${escapeHtml(b.val)}</span>
+          <span class="sb-sub mono">${escapeHtml(b.sub)}</span>
+        </div>
+      `
+      )
+      .join("");
+
+    renderSouthboundChart(sb.history);
+  }
+
+  function renderSouthboundChart(history) {
+    const container = $("sb-chart-container");
+    const inspector = $("sb-hover-info");
+    const W = 680;
+    const H = 176;
+    const padL = 46;
+    const padR = 44;
+    const padT = 16;
+    const padB = 24;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    const flows = history.map((d) => Number(d.est_net_flow_yi || 0));
+    const maxAbsFlow = Math.max(0.5, ...flows.map((v) => Math.abs(v)));
+    const zeroY = padT + plotH * 0.54;
+    const maxBarUp = zeroY - padT - 4;
+    const maxBarDown = padT + plotH - zeroY - 4;
+
+    const ratios = history.map((d) => Number(d.ratio_pct || 0));
+    const minR = Math.min(...ratios);
+    const maxR = Math.max(...ratios);
+    const rSpan = Math.max(0.15, maxR - minR);
+    const rMin = minR - rSpan * 0.18;
+    const rMax = maxR + rSpan * 0.18;
+
+    const stepX = plotW / Math.max(1, history.length);
+    const barW = Math.max(4, Math.min(14, stepX * 0.56));
+    const xFor = (i) => padL + (i + 0.5) * stepX;
+    const yRatio = (r) => padT + ((rMax - r) / (rMax - rMin)) * plotH;
+
+    const barsSvg = history
+      .map((d, i) => {
+        const flow = Number(d.est_net_flow_yi || 0);
+        const cx = xFor(i);
+        const isPos = flow >= 0;
+        const h = isPos
+          ? (Math.abs(flow) / maxAbsFlow) * maxBarUp
+          : (Math.abs(flow) / maxAbsFlow) * maxBarDown;
+        const y = isPos ? zeroY - h : zeroY;
+        const fill = isPos ? "var(--up)" : "var(--down)";
+        return `<rect x="${(cx - barW / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1.5, h).toFixed(1)}" rx="2" fill="${fill}" fill-opacity="0.72" />`;
+      })
+      .join("");
+
+    const ratioPath = history
+      .map((d, i) => `${i === 0 ? "M" : "L"}${xFor(i).toFixed(1)},${yRatio(Number(d.ratio_pct)).toFixed(1)}`)
+      .join(" ");
+
+    const labelIdx = [0, Math.floor(history.length / 2), history.length - 1];
+    const xLabels = labelIdx
+      .map((idx) => {
+        const anchor = idx === 0 ? "start" : idx === history.length - 1 ? "end" : "middle";
+        return `<text x="${xFor(idx).toFixed(1)}" y="${H - 5}" text-anchor="${anchor}" fill="currentColor" fill-opacity="0.48" font-size="10" font-family="JetBrains Mono, monospace">${escapeHtml(history[idx].date.slice(5))}</text>`;
+      })
+      .join("");
+
+    container.innerHTML = `
+      <svg class="kline-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="南向港股通近30日净流向与持股比例">
+        <line x1="${padL}" y1="${zeroY.toFixed(1)}" x2="${W - padR}" y2="${zeroY.toFixed(1)}" stroke="currentColor" stroke-opacity="0.16" stroke-dasharray="3 3" />
+        <text x="${padL - 6}" y="${(zeroY + 3).toFixed(1)}" text-anchor="end" fill="currentColor" fill-opacity="0.48" font-size="10" font-family="JetBrains Mono, monospace">0亿</text>
+        <text x="${W - padR + 6}" y="${padT + 8}" text-anchor="start" fill="#2563eb" fill-opacity="0.85" font-size="10" font-family="JetBrains Mono, monospace">${rMax.toFixed(1)}%</text>
+        <text x="${W - padR + 6}" y="${padT + plotH}" text-anchor="start" fill="#2563eb" fill-opacity="0.85" font-size="10" font-family="JetBrains Mono, monospace">${rMin.toFixed(1)}%</text>
+        ${xLabels}
+        ${barsSvg}
+        <path d="${ratioPath}" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+        <line id="sb-crosshair" x1="0" y1="${padT}" x2="0" y2="${padT + plotH}" stroke="var(--text-muted)" stroke-width="1" stroke-dasharray="3 3" visibility="hidden" />
+        <circle id="sb-active-dot" cx="0" cy="0" r="4.5" fill="#2563eb" stroke="var(--surface)" stroke-width="1.8" visibility="hidden" />
+        <rect id="sb-hit-area" x="${padL}" y="${padT}" width="${plotW}" height="${plotH}" fill="transparent" style="cursor: crosshair;" />
+      </svg>
+    `;
+
+    const svg = container.querySelector("svg");
+    const hitArea = svg.querySelector("#sb-hit-area");
+    const crosshair = svg.querySelector("#sb-crosshair");
+    const activeDot = svg.querySelector("#sb-active-dot");
+
+    function updateSbInspector(idx) {
+      const d = history[idx];
+      if (!d) return;
+      const cx = xFor(idx);
+      const cy = yRatio(Number(d.ratio_pct));
+      crosshair.setAttribute("x1", cx.toFixed(1));
+      crosshair.setAttribute("x2", cx.toFixed(1));
+      crosshair.setAttribute("visibility", "visible");
+      activeDot.setAttribute("cx", cx.toFixed(1));
+      activeDot.setAttribute("cy", cy.toFixed(1));
+      activeDot.setAttribute("visibility", "visible");
+      inspector.textContent =
+        `${d.date} · 持股 ${Number(d.total_shares_yi).toFixed(2)}亿股 (${Number(d.ratio_pct).toFixed(2)}%) · 当日估算 ${formatSigned(d.est_net_flow_yi, "亿", 2)} (${formatSigned(d.net_shares_wan, "万股", 0)})`;
+    }
+
+    function handleSbPointer(clientX) {
+      const rect = svg.getBoundingClientRect();
+      const svgX = ((clientX - rect.left) / rect.width) * W;
+      const idx = Math.max(0, Math.min(history.length - 1, Math.floor((svgX - padL) / stepX)));
+      updateSbInspector(idx);
+    }
+
+    hitArea.addEventListener("mousemove", (e) => handleSbPointer(e.clientX));
+    hitArea.addEventListener("click", (e) => handleSbPointer(e.clientX));
+    hitArea.addEventListener("touchstart", (e) => { if (e.touches[0]) handleSbPointer(e.touches[0].clientX); }, { passive: true });
+    hitArea.addEventListener("touchmove", (e) => { if (e.touches[0]) handleSbPointer(e.touches[0].clientX); }, { passive: true });
+    updateSbInspector(history.length - 1);
+  }
+
+  /* V2: Analyst Signals Card */
+  function renderAnalystSignals(signals) {
+    const section = $("analyst-section");
+    if (!signals || !signals.length) {
+      section.hidden = true;
+      return;
+    }
+    section.hidden = false;
+
+    $("analyst-list").innerHTML = signals
+      .slice(0, 6)
+      .map((s) => {
+        const tpBadge = s.target_price_hkd
+          ? `<span class="tp-pill">目标价 ${Number(s.target_price_hkd).toFixed(1)} HKD</span>`
+          : "";
+        const stanceBadge = s.stance
+          ? `<span class="filing-tag">${escapeHtml((s.action || "") + s.stance)}</span>`
+          : "";
+        return `
+          <a class="analyst-item" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">
+            <div class="analyst-head">
+              <div class="analyst-badges">
+                <span class="filing-tag tag-buyback">${escapeHtml(s.broker)}</span>
+                ${stanceBadge}
+                ${tpBadge}
+              </div>
+              <span class="meta-text mono">${escapeHtml((s.published_at || "").slice(5, 16))}</span>
+            </div>
+            <div class="filing-title">${escapeHtml(s.title)}</div>
+          </a>
+        `;
+      })
+      .join("");
   }
 
   /* Interactive SVG 30-Day Price & Buyback Chart */

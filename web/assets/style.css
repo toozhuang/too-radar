@@ -1244,17 +1244,240 @@ body {
   color: var(--accent);
 }
 
+/* V2: AI Research Brief Card */
+.ai-brief-card {
+  margin-bottom: 20px;
+}
+
+.ai-head-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ai-headline {
+  margin: 0 0 14px;
+  font-size: 1.04rem;
+  font-weight: 650;
+  color: var(--text);
+  line-height: 1.45;
+}
+
+.ai-events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.ai-event-box {
+  background: var(--surface-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ai-event-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ai-event-title {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 650;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.ai-event-summary {
+  margin: 0;
+  font-size: 0.81rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.ai-impact-tag {
+  font-size: 0.68rem;
+  font-weight: 650;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.ai-points-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.ai-points-col h3 {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.ai-points-col.bull h3 {
+  color: var(--pos);
+}
+
+.ai-points-col.risk h3 {
+  color: var(--neg);
+}
+
+.ai-points-col ul {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+}
+
+.ai-setup-note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+/* V2: Fundamentals Strip */
+.fundamentals-strip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.fundamentals-strip strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* V2: Southbound Stock Connect Card */
+.sb-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.sb-box {
+  background: var(--surface-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.sb-sub {
+  font-size: 0.71rem;
+  color: var(--text-muted);
+}
+
+.legend-bar-up {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--up);
+  opacity: 0.78;
+  display: inline-block;
+}
+
+.legend-line-sb {
+  width: 14px;
+  height: 2px;
+  background: #2563eb;
+  display: inline-block;
+  border-radius: 2px;
+}
+
+[data-theme="dark"] .legend-line-sb {
+  background: #60a5fa;
+}
+
+/* V2: Analyst Ratings Card */
+.analyst-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.analyst-item {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+}
+
+.analyst-item:first-child {
+  border-top: none;
+  padding-top: 2px;
+}
+
+.analyst-item:hover .filing-title {
+  color: var(--accent);
+}
+
+.analyst-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.analyst-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tp-pill {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 650;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--pos-bg);
+  color: var(--pos);
+}
+
 /* Tablet / iPad Portrait */
 @media (max-width: 980px) {
   .editorial-grid {
     grid-template-columns: 1fr;
   }
 
-  .summary-list {
+  .summary-list,
+  .ai-events-grid,
+  .ai-points-grid {
     grid-template-columns: 1fr;
   }
 
-  .metrics-strip {
+  .metrics-strip,
+  .sb-metrics-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
@@ -1292,7 +1515,8 @@ body {
     border-radius: 14px;
   }
 
-  .metrics-strip {
+  .metrics-strip,
+  .sb-metrics-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 

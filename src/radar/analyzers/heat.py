@@ -1,16 +1,91 @@
-"""Multi-factor heat score, keyword extraction, and radar brief synthesis."""
+"""Multi-factor heat score, analyst rating extraction, keyword extraction, and brief synthesis."""
 
 from __future__ import annotations
 
 import datetime as dt
+import re
 from collections import Counter
 from typing import Any
 
 from src.radar.fetchers.news_rss import HKT, keyword_in_text, to_simplified_approx
 
+BROKERS: list[tuple[str, list[str]]] = [
+    ("高盛", ["高盛", "goldman sachs", "goldman"]),
+    ("摩根士丹利", ["摩根士丹利", "大摩", "morgan stanley"]),
+    ("摩根大通", ["摩根大通", "小摩", "jpmorgan", "jp morgan"]),
+    ("花旗", ["花旗", "citigroup", "citi"]),
+    ("瑞银", ["瑞银", "ubs"]),
+    ("中金", ["中金", "cicc"]),
+    ("汇丰", ["汇丰", "hsbc"]),
+    ("美银证券", ["美银", "bofa", "bank of america"]),
+    ("招银国际", ["招银", "cmbi"]),
+    ("交银国际", ["交银", "bocom"]),
+    ("建银国际", ["建银", "ccbi"]),
+    ("里昂", ["里昂", "clsa"]),
+    ("野村", ["野村", "nomura"]),
+    ("富瑞", ["富瑞", "jefferies"]),
+    ("大和", ["大和", "daiwa"]),
+    ("星展", ["星展", "dbs"]),
+    ("华泰", ["华泰", "huatai"]),
+    ("中信证券", ["中信证券", "中信里昂"]),
+]
+
+RATING_ACTIONS = ["上调", "下调", "首予", "重申", "维持", "升", "降", "upgrade", "downgrade", "reiterate"]
+RATING_STANCES = ["买入", "跑赢大市", "增持", "推荐", "强烈推荐", "中性", "持有", "减持", "沽售", "buy", "outperform", "overweight", "neutral"]
+
 
 def _clamp(value: float, low: float = 0.0, high: float = 100.0) -> int:
     return int(round(max(low, min(high, value))))
+
+
+def extract_analyst_signals(news_items: list[dict[str, Any]], max_items: int = 10) -> list[dict[str, Any]]:
+    """Extract structured broker ratings and target prices mentioned in financial headlines."""
+    signals: list[dict[str, Any]] = []
+    for item in news_items:
+        title = item.get("title") or ""
+        norm = to_simplified_approx(title).lower()
+
+        matched_broker = None
+        for canonical, aliases in BROKERS:
+            if any(keyword_in_text(alias, norm) for alias in aliases):
+                matched_broker = canonical
+                break
+
+        has_rating_kw = any(
+            kw in norm for kw in ("目标价", "评级", "研报", "target price", "rating")
+        )
+        if not matched_broker and not has_rating_kw:
+            continue
+
+        tp_match = re.search(
+            r"(?:目标价|升至|降至|看高至|调高至|调低至|至|target\s*price\s*(?:of|to)?)\s*(?:hk\$|hkd|港元|港币)?\s*(\d+(?:\.\d+)?)\s*(?:港元|港币|元|hk\$|hkd)?",
+            norm,
+            flags=re.IGNORECASE,
+        )
+        target_price = None
+        if tp_match:
+            val = float(tp_match.group(1))
+            if 5.0 <= val <= 500.0:
+                target_price = round(val, 2)
+
+        action = next((a for a in RATING_ACTIONS if keyword_in_text(a, norm)), "")
+        stance = next((s for s in RATING_STANCES if keyword_in_text(s, norm)), "")
+
+        signals.append(
+            {
+                "broker": matched_broker or "机构观点",
+                "action": action,
+                "stance": stance,
+                "target_price_hkd": target_price,
+                "title": title,
+                "source": item.get("source") or "",
+                "published_at": item.get("published_at") or "",
+                "url": item.get("url") or "",
+            }
+        )
+        if len(signals) >= max_items:
+            break
+    return signals
 
 
 def extract_hot_keywords(
@@ -60,6 +135,7 @@ def build_daily_buzz(
 
 def build_summary_lines(
     market: dict[str, Any] | None,
+    southbound: dict[str, Any] | None,
     filings: list[dict[str, Any]],
     news_items: list[dict[str, Any]],
     heat_score: int,
@@ -67,7 +143,7 @@ def build_summary_lines(
     hot_keywords: list[dict[str, Any]],
     sentiment_summary: dict[str, Any],
 ) -> list[str]:
-    """Synthesize 3-4 concise Chinese insights from live structured signals."""
+    """Synthesize 4 concise Chinese insights from live structured signals."""
     lines: list[str] = []
 
     if market and market.get("quote"):
@@ -103,14 +179,23 @@ def build_summary_lines(
                 f"共 {bb['total_shares_wan']:.1f} 万股（约 {bb['total_amount_hkd_yi']:.2f} 亿港元）{vs_txt}。"
             )
 
+    if southbound:
+        f5 = (southbound.get("flow_5d") or {}).get("est_net_flow_yi", 0.0)
+        f20 = (southbound.get("flow_20d") or {}).get("est_net_flow_yi", 0.0)
+        sign5 = "+" if f5 >= 0 else ""
+        sign20 = "+" if f20 >= 0 else ""
+        lines.append(
+            f"南向港股通合计持股 {southbound['total_shares_yi']:.2f} 亿股（占总股本 {southbound['ratio_pct']:.2f}%），"
+            f"近 5 日估算净流向 {sign5}{f5:.2f} 亿、近 20 日 {sign20}{f20:.2f} 亿港元（{southbound['trend_label']}）。"
+        )
+
     if news_items:
         top_kws = "、".join(k["keyword"] for k in hot_keywords[:4]) or "日常动态"
         lines.append(
             f"近 7 日收录高相关财经资讯 {len(news_items)} 条，当前雷达热度 {heat_score}/100（{heat_label}），"
-            f"舆论焦点集中在「{top_kws}」，情绪整体{sentiment_summary['bias_label']}。"
+            f"焦点集中在「{top_kws}」，舆情情绪{sentiment_summary['bias_label']}。"
         )
-
-    if filings:
+    elif filings:
         latest = filings[0]
         lines.append(
             f"港交所披露易最新公告：{latest['published_at'][:10]}《{latest['title']}》（{latest['tag_label']}）。"
@@ -125,8 +210,9 @@ def analyze_heat(
     news_items: list[dict[str, Any]],
     topic_cfg: dict[str, Any],
     now_hkt: dt.datetime,
+    southbound: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Compute composite heat score, breakdowns, sentiment, and buzz series."""
+    """Compute composite heat score, breakdowns, sentiment, analyst signals, and buzz series."""
     daily_buzz = build_daily_buzz(news_items, now_hkt, days=7)
 
     # 1) News velocity & volume heat (0-100)
@@ -150,19 +236,22 @@ def analyze_heat(
     avg_daily = len(news_items) / 7.0 if news_items else 0.0
     recent_daily_rate = max(float(count_24h), count_48h / 2.0)
     velocity_ratio = (recent_daily_rate / avg_daily) if avg_daily > 0 else 0.0
-    # Smoothly map 24h intensity + relative velocity onto 0..100 without early saturation
-    intensity_pts = min(55.0, recent_daily_rate * 3.2)
-    velocity_pts = min(45.0, velocity_ratio * 20.0)
+    intensity_pts = min(55.0, recent_daily_rate * 3.0)
+    velocity_pts = min(45.0, velocity_ratio * 18.0)
     news_heat = _clamp(intensity_pts + velocity_pts)
 
-    # 2) Market capital/volume heat (0-100)
+    # 2) Market capital/volume heat (0-100), incorporating southbound activity if present
     volume_heat = None
     if market and market.get("quote"):
         q = market["quote"]
         t_ratio = (market.get("turnover") or {}).get("ratio_20d") or 1.0
         amp = abs(q.get("amplitude_pct") or 0.0)
         abs_chg = abs(q.get("change_pct") or 0.0)
-        volume_heat = _clamp(t_ratio * 38.0 + amp * 4.5 + abs_chg * 5.0)
+        sb_bonus = 0.0
+        if southbound:
+            sb_5d_abs = abs((southbound.get("flow_5d") or {}).get("est_net_flow_yi") or 0.0)
+            sb_bonus = min(15.0, sb_5d_abs * 1.5)
+        volume_heat = _clamp(t_ratio * 35.0 + amp * 4.0 + abs_chg * 4.5 + sb_bonus)
 
     # 3) Catalyst heat: buybacks + recent HKEX filings (0-100)
     recent_filings_14d = 0
@@ -173,7 +262,6 @@ def analyze_heat(
     bb_count_30d = ((market or {}).get("buybacks_30d") or {}).get("count", 0)
     catalyst_heat = _clamp(recent_filings_14d * 14.0 + bb_count_30d * 4.5)
 
-    # Weighted composite score
     if volume_heat is not None:
         composite = _clamp(news_heat * 0.45 + volume_heat * 0.35 + catalyst_heat * 0.20)
     else:
@@ -188,7 +276,6 @@ def analyze_heat(
     else:
         level, label = "cool", "冷静观望"
 
-    # Sentiment breakdown
     pos = sum(1 for n in news_items if n.get("sentiment") == "positive")
     neg = sum(1 for n in news_items if n.get("sentiment") == "negative")
     neu = len(news_items) - pos - neg
@@ -213,7 +300,6 @@ def analyze_heat(
         "bias_label": bias_label,
     }
 
-    # Category counts
     cat_counter: Counter[str] = Counter()
     for item in news_items:
         for cid in item.get("category_ids", []):
@@ -232,9 +318,11 @@ def analyze_heat(
         topic_cfg.get("hot_keywords_dictionary", []),
         top_n=12,
     )
+    analyst_signals = extract_analyst_signals(news_items, max_items=10)
 
     summary_lines = build_summary_lines(
         market=market,
+        southbound=southbound,
         filings=filings,
         news_items=news_items,
         heat_score=composite,
@@ -261,6 +349,7 @@ def analyze_heat(
         "sentiment": sentiment_summary,
         "daily_buzz": daily_buzz,
         "hot_keywords": hot_keywords,
+        "analyst_signals": analyst_signals,
         "category_counts": category_counts,
         "summary_lines": summary_lines,
     }

@@ -67,6 +67,17 @@
       <ul id="summary-list" class="summary-list"></ul>
     </section>
 
+    <section id="ai-brief-section" class="card ai-brief-card" aria-label="AI 投研简报" hidden>
+      <div class="card-head compact">
+        <div class="ai-head-left">
+          <h2 class="section-label">AI 投研简报</h2>
+          <span id="ai-model-meta" class="meta-text mono"></span>
+        </div>
+        <span id="ai-stance-badge" class="heat-pill">--</span>
+      </div>
+      <div id="ai-brief-body"></div>
+    </section>
+
     <div class="editorial-grid">
       <div class="primary-col">
         <section id="market-section" class="card market-card" aria-label="行情与走势">
@@ -86,6 +97,8 @@
           </div>
 
           <div id="market-metrics" class="metrics-strip"></div>
+
+          <div id="fundamentals-strip" class="fundamentals-strip" hidden></div>
 
           <div class="range52-wrap" id="range52-wrap" hidden>
             <div class="range52-labels">
@@ -110,6 +123,32 @@
               </div>
             </div>
             <div id="kline-chart-container" class="kline-chart-wrap" aria-label="30日价格走势图"></div>
+          </div>
+        </section>
+
+        <section id="southbound-section" class="card southbound-card" aria-label="南向港股通资金追踪" hidden>
+          <div class="card-head compact">
+            <div>
+              <h2 class="card-title">南向港股通（北水）持股追踪</h2>
+              <p id="sb-date-meta" class="meta-text mono">沪深港股通合并统计</p>
+            </div>
+            <span id="sb-trend-badge" class="heat-pill">--</span>
+          </div>
+
+          <div id="sb-metrics" class="sb-metrics-grid"></div>
+
+          <div class="chart-section">
+            <div class="chart-head">
+              <div>
+                <h3 class="sub-heading">近 30 日北水估算净流向与持股比例</h3>
+                <p id="sb-hover-info" class="chart-inspector mono">点击或滑动图表查看每日北水净流向</p>
+              </div>
+              <div class="chart-legend">
+                <span class="legend-item"><i class="legend-bar-up"></i>净流入/流出</span>
+                <span class="legend-item"><i class="legend-line-sb"></i>持股比例 %</span>
+              </div>
+            </div>
+            <div id="sb-chart-container" class="kline-chart-wrap" aria-label="南向资金30日趋势图"></div>
           </div>
         </section>
 
@@ -183,6 +222,14 @@
             <span class="meta-text">点击筛选资讯</span>
           </div>
           <div id="hot-keywords" class="keyword-cloud"></div>
+        </section>
+
+        <section id="analyst-section" class="card analyst-card" aria-label="大行研报与评级追踪" hidden>
+          <div class="card-head compact">
+            <h2 class="card-title">大行研报与评级追踪</h2>
+            <span class="meta-text">自动提取</span>
+          </div>
+          <div id="analyst-list" class="analyst-list"></div>
         </section>
 
         <section id="buyback-section" class="card buyback-card" aria-label="回购追踪">
