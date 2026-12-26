@@ -1,0 +1,148 @@
+{
+  "id": "cnooc",
+  "name": "中国海洋石油",
+  "short_name": "中海油 0883",
+  "role": "高息能源",
+  "subtitle": "0883.HK 港股行情 · 国际油价与产量 · 高股息派息 · 披露易公告与北水",
+  "enabled": true,
+  "order": 5,
+  "accent": "#0d9488",
+  "market": {
+    "provider": "tencent_hk",
+    "symbol": "hk00883",
+    "display_symbol": "0883.HK",
+    "currency": "HKD",
+    "kline_days": 60,
+    "benchmarks": [
+      {
+        "symbol": "hkHSI",
+        "display_symbol": "HSI",
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "hkHSTECH",
+        "display_symbol": "HSTECH",
+        "name": "恒生科技"
+      }
+    ]
+  },
+  "filings": {
+    "provider": "hkexnews",
+    "stock_code": "00883",
+    "stock_id": 2088,
+    "days_back": 60,
+    "max_items": 15
+  },
+  "southbound": {
+    "provider": "eastmoney_southbound",
+    "stock_code": "00883",
+    "days": 30
+  },
+  "eastmoney_hk": {
+    "stock_code": "00883"
+  },
+  "alerts": {
+    "price_move_threshold_pct": 3.5,
+    "heat_score_threshold": 80,
+    "southbound_flow_threshold_yi": 5.0
+  },
+  "news": {
+    "max_items": 45,
+    "lookback_days": 14,
+    "required_keywords": [
+      "中海油",
+      "中国海洋石油",
+      "中國海洋石油",
+      "0883",
+      "00883",
+      "cnooc"
+    ],
+    "noise_patterns": [
+      "股票股价_股价行情",
+      "讨论区- 股票评论",
+      "股吧交流社区",
+      "Stock Price, News, Quote",
+      "Stock Quote",
+      "雪球$",
+      "Moomoo$",
+      "\\(@(?:EC|EP|RC|RP)\\)",
+      "認購證|認沽證|牛熊證|窩輪",
+      "招聘|校园招聘|校招"
+    ],
+    "feeds": [
+      {
+        "name": "Google News 中海油财经/派息(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E4%B8%AD%E6%B5%B7%E6%B2%B9+OR+%E4%B8%AD%E5%9B%BD%E6%B5%B7%E6%B4%8B%E7%9F%B3%E6%B2%B9+0883+OR+%E5%88%86%E7%BA%A2+OR+%E6%B4%BE%E6%81%AF+OR+%E8%B4%A2%E6%8A%A5+OR+%E8%82%A1%E4%BB%B7+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 中海油油田/产量/油价(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E4%B8%AD%E6%B5%B7%E6%B2%B9+%E6%B2%B9%E7%94%B0+OR+%E4%BA%A7%E9%87%8F+OR+%E5%B8%83%E4%BC%A6%E7%89%B9+OR+%E6%B2%B9%E4%BB%B7+OR+%E7%9B%AE%E6%A0%87%E4%BB%B7+OR+%E7%A0%94%E6%8A%A5+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 港股(繁中)",
+        "lang": "zh-HK",
+        "url": "https://news.google.com/rss/search?q=%E4%B8%AD%E6%B5%B7%E6%B2%B9+OR+%E4%B8%AD%E5%9C%8B%E6%B5%B7%E6%B4%8B%E7%9F%B3%E6%B2%B9+OR+0883+when:14d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      },
+      {
+        "name": "Google News 国际(EN)",
+        "lang": "en",
+        "url": "https://news.google.com/rss/search?q=CNOOC+OR+0883.HK+oil+OR+dividend+OR+production+when:14d&hl=en-US&gl=US&ceid=US:en"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "dividend_earnings",
+      "label": "高息与财报",
+      "keywords": [
+        "分红", "分紅", "派息", "股息", "红利", "紅利", "回购", "回購",
+        "财报", "財報", "业绩", "業績", "净利润", "淨利潤", "桶油成本",
+        "现金流", "現金流", "增持", "dividend", "yield", "earnings"
+      ]
+    },
+    {
+      "id": "oil_macro",
+      "label": "油价与宏观",
+      "keywords": [
+        "油价", "油價", "原油", "布伦特", "布倫特", "brent", "wti",
+        "opec", "欧佩克", "歐佩克", "地缘", "地緣", "能源", "三桶油"
+      ]
+    },
+    {
+      "id": "production_fields",
+      "label": "油田与产量",
+      "keywords": [
+        "油田", "气田", "氣田", "产量", "產量", "储量", "儲量", "投产",
+        "投產", "勘探", "深海", "渤海", "南海", "圭亚那", "圭亞那",
+        "巴西", "海上风电", "资本开支", "資本開支", "production", "field"
+      ]
+    },
+    {
+      "id": "analyst_rating",
+      "label": "大行研报",
+      "keywords": [
+        "评级", "評級", "目标价", "目標價", "研报", "研報", "高盛",
+        "摩根", "大摩", "小摩", "花旗", "瑞银", "瑞銀", "中金",
+        "汇丰", "美银", "富瑞", "买入", "跑赢大市", "rating", "target price"
+      ]
+    }
+  ],
+  "sentiment": {
+    "positive": [
+      "分红", "派息", "高股息", "增持", "回购", "投产", "投產", "发现",
+      "亿吨级", "億噸級", "超预期", "超預期", "增长", "增長", "大涨",
+      "上调", "买入", "跑赢", "新高", "盈利", "利好", "upgrade", "beat"
+    ],
+    "negative": [
+      "下跌", "大跌", "暴跌", "下调", "减持", "承压", "承壓", "油价大跌",
+      "油價大跌", "过剩", "過剩", "制裁", "风险", "風險", "下滑", "事故",
+      "drop", "fall", "downgrade", "decline", "risk", "oversupply"
+    ]
+  },
+  "hot_keywords_dictionary": [
+    "油价", "布伦特", "分红", "派息", "高股息", "桶油成本", "油田", "投产",
+    "产量", "圭亚那", "渤海", "三桶油", "南向资金", "回购", "目标价", "增持"
+  ]
+}

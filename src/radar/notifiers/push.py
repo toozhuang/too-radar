@@ -1,7 +1,8 @@
-"""Multi-channel mobile/iPad push alerts (ntfy, Bark, Telegram) with alert deduplication."""
+"""Multi-channel mobile/iPad push alerts (ntfy, Bark, Telegram) with consolidated multi-stock digests."""
 
 from __future__ import annotations
 
+import datetime as dt
 import json
 import os
 import urllib.parse
@@ -140,7 +141,7 @@ def format_notification_message(
     site_url: str,
     is_digest: bool = False,
 ) -> tuple[str, str, str]:
-    """Build (title, body, priority) for mobile/iPad push delivery."""
+    """Build (title, body, priority) for single-stock mobile/iPad push delivery."""
     topic = snapshot.get("topic") or {}
     short_name = topic.get("short_name") or topic.get("name") or "Too Radar"
     q = ((snapshot.get("market") or {}).get("quote") or {})
@@ -181,6 +182,91 @@ def format_notification_message(
     lines.append(f"热度：{heat.get('score', '--')}/100 ({heat.get('label', '')})")
     lines.append(f"看板：{site_url}")
     return title, "\n".join(lines), priority
+
+
+def format_portfolio_message(
+    entries: list[dict[str, Any]],
+    site_url: str,
+    digest_kind: str = "evening",
+) -> tuple[str, str, str]:
+    """Build ONE consolidated push notification covering all tracked stocks (no spam)."""
+    all_alerts: list[tuple[str, dict[str, Any]]] = []
+    for entry in entries:
+        snap = entry["snapshot"]
+        short_name = (snap.get("topic") or {}).get("short_name") or snap["topic"]["name"]
+        for a in entry.get("alerts") or []:
+            all_alerts.append((short_name, a))
+
+    count = len(entries)
+    if all_alerts and digest_kind == "urgent":
+        title = f"[信号预警] 港股自选触发 {len(all_alerts)} 条重点提醒"
+        priority = "high"
+    elif digest_kind == "morning":
+        title = f"[Too Radar 早报] 港股 {count} 标的盘前速览"
+        priority = "high" if any(a.get("priority") == "high" for _, a in all_alerts) else "default"
+    else:
+        title = f"[Too Radar 晚报] 港股 {count} 标的复盘与北水"
+        priority = "high" if any(a.get("priority") == "high" for _, a in all_alerts) else "default"
+
+    lines: list[str] = []
+    if all_alerts:
+        lines.append("【重点信号预警】")
+        for sname, a in all_alerts[:6]:
+            lines.append(f"• [{sname}] {a['text']}")
+        lines.append("")
+
+    # Compact 2-line radar card per stock
+    for entry in entries:
+        snap = entry["snapshot"]
+        short_name = (snap.get("topic") or {}).get("short_name") or snap["topic"]["name"]
+        q = ((snap.get("market") or {}).get("quote") or {})
+        heat = snap.get("heat") or {}
+        sb = snap.get("southbound") or {}
+        ai = snap.get("ai_brief") or {}
+
+        price_str = f"{q['price']:.2f}" if q.get("price") is not None else "--"
+        chg_val = q.get("change_pct")
+        chg_str = f"{'+' if chg_val >= 0 else ''}{chg_val:.2f}%" if chg_val is not None else "--"
+
+        meta_parts = [f"热度{heat.get('score', '--')}"]
+        if sb and sb.get("flow_5d"):
+            f5 = sb["flow_5d"].get("est_net_flow_yi", 0.0)
+            meta_parts.append(f"北水5日{'+' if f5 >= 0 else ''}{f5:.1f}亿")
+        bb_cnt = ((snap.get("market") or {}).get("buybacks_30d") or {}).get("count", 0)
+        if bb_cnt:
+            meta_parts.append(f"30日回购{bb_cnt}次")
+
+        lines.append(f"▸ {short_name}  {price_str} ({chg_str}) | {' · '.join(meta_parts)}")
+        if ai.get("status") == "ready" and ai.get("headline"):
+            lines.append(f"  {ai['headline']}")
+        elif heat.get("hot_keywords"):
+            kws = "、".join(k["keyword"] for k in heat["hot_keywords"][:4])
+            lines.append(f"  焦点：{kws}")
+
+    lines.append("")
+    lines.append(f"全景看板：{site_url}")
+    return title, "\n".join(lines), priority
+
+
+def _get_configured_channels() -> dict[str, Any]:
+    ntfy_url = os.environ.get("NTFY_URL", "").strip()
+    bark_url = os.environ.get("BARK_URL", "").strip()
+    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    tg_chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    names: list[str] = []
+    if ntfy_url:
+        names.append("ntfy")
+    if bark_url:
+        names.append("bark")
+    if tg_token and tg_chat:
+        names.append("telegram")
+    return {
+        "names": names,
+        "ntfy_url": ntfy_url,
+        "bark_url": bark_url,
+        "tg_token": tg_token,
+        "tg_chat": tg_chat,
+    }
 
 
 def _send_ntfy(url: str, title: str, body: str, click_url: str, priority: str) -> None:
@@ -235,6 +321,30 @@ def _send_telegram(token: str, chat_id: str, title: str, body: str) -> None:
         resp.read()
 
 
+def _deliver_all(channels: dict[str, Any], title: str, body: str, click_url: str, priority: str) -> tuple[list[str], list[str]]:
+    sent: list[str] = []
+    errors: list[str] = []
+    if channels["ntfy_url"]:
+        try:
+            _send_ntfy(channels["ntfy_url"], title, body, click_url, priority)
+            sent.append("ntfy")
+        except Exception as exc:
+            errors.append(f"ntfy: {exc}")
+    if channels["bark_url"]:
+        try:
+            _send_bark(channels["bark_url"], title, body, click_url, priority)
+            sent.append("bark")
+        except Exception as exc:
+            errors.append(f"bark: {exc}")
+    if channels["tg_token"] and channels["tg_chat"]:
+        try:
+            _send_telegram(channels["tg_token"], channels["tg_chat"], title, body)
+            sent.append("telegram")
+        except Exception as exc:
+            errors.append(f"telegram: {exc}")
+    return sent, errors
+
+
 def dispatch_notifications(
     snapshot: dict[str, Any],
     topic_cfg: dict[str, Any],
@@ -242,30 +352,10 @@ def dispatch_notifications(
     site_url: str,
     mode: str = "auto",
 ) -> dict[str, Any]:
-    """Evaluate alerts and dispatch to any configured channels (ntfy, Bark, Telegram).
-
-    mode:
-      - 'none': update state only, do not send
-      - 'urgent': send only if new high-signal alert triggered
-      - 'digest': always send daily digest (deduped once per day) or alerts
-      - 'force': send immediately regardless of dedupe (for manual test)
-      - 'auto': send if new alerts triggered OR post-market HKT digest window (>=17:00 HKT, once/day)
-    """
+    """Single-topic notification helper (kept for backwards compatibility & unit tests)."""
     prev_state = load_alert_state(state_path)
     alerts, new_state = detect_alerts(snapshot, topic_cfg, prev_state)
-
-    ntfy_url = os.environ.get("NTFY_URL", "").strip()
-    bark_url = os.environ.get("BARK_URL", "").strip()
-    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    tg_chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-
-    configured_channels: list[str] = []
-    if ntfy_url:
-        configured_channels.append("ntfy")
-    if bark_url:
-        configured_channels.append("bark")
-    if tg_token and tg_chat:
-        configured_channels.append("telegram")
+    channels = _get_configured_channels()
 
     today = snapshot.get("date") or ""
     updated_at = snapshot.get("updated_at") or ""
@@ -278,7 +368,7 @@ def dispatch_notifications(
     should_send_digest = False
     if mode == "force":
         should_send_digest = True
-    elif mode == "digest" and prev_state.get("last_digest_date") != today:
+    elif mode in ("digest", "evening") and prev_state.get("last_digest_date") != today:
         should_send_digest = True
     elif mode == "auto" and hour_hkt >= 17 and prev_state.get("last_digest_date") != today:
         should_send_digest = True
@@ -287,38 +377,94 @@ def dispatch_notifications(
     sent_channels: list[str] = []
     errors: list[str] = []
 
-    if should_send and configured_channels:
+    if should_send and channels["names"]:
         title, body, priority = format_notification_message(
             snapshot=snapshot,
             alerts=alerts,
             site_url=site_url,
             is_digest=should_send_digest,
         )
-        if ntfy_url:
-            try:
-                _send_ntfy(ntfy_url, title, body, site_url, priority)
-                sent_channels.append("ntfy")
-            except Exception as exc:
-                errors.append(f"ntfy: {exc}")
-        if bark_url:
-            try:
-                _send_bark(bark_url, title, body, site_url, priority)
-                sent_channels.append("bark")
-            except Exception as exc:
-                errors.append(f"bark: {exc}")
-        if tg_token and tg_chat:
-            try:
-                _send_telegram(tg_token, tg_chat, title, body)
-                sent_channels.append("telegram")
-            except Exception as exc:
-                errors.append(f"telegram: {exc}")
+        sent_channels, errors = _deliver_all(channels, title, body, site_url, priority)
         if sent_channels and should_send_digest:
             new_state["last_digest_date"] = today
 
     save_alert_state(state_path, new_state)
     return {
-        "configured_channels": configured_channels,
+        "configured_channels": channels["names"],
         "alerts_detected": alerts,
+        "sent_channels": sent_channels,
+        "errors": errors,
+    }
+
+
+def dispatch_portfolio_notification(
+    entries: list[dict[str, Any]],
+    portfolio_state_path: Path,
+    site_url: str,
+    now_hkt: dt.datetime,
+    mode: str = "auto",
+) -> dict[str, Any]:
+    """Send ONE consolidated push message for all tracked topics according to HKEX rhythm.
+
+    mode:
+      - 'none': do not send
+      - 'urgent': send only if any stock fired a new alert
+      - 'morning': send morning pre-market brief (once/day)
+      - 'evening' | 'digest': send evening full wrap-up (once/day)
+      - 'force': send immediately regardless of dedupe
+      - 'auto':
+          * 07:00..10:59 HKT -> morning brief (once/day)
+          * 19:00..23:59 HKT -> evening wrap-up (once/day)
+          * other times (e.g. 16:30 post-close) -> send ONLY if high-signal alerts fired
+    """
+    channels = _get_configured_channels()
+    pstate = load_alert_state(portfolio_state_path)
+    today = now_hkt.strftime("%Y-%m-%d")
+    hour_hkt = now_hkt.hour
+    is_weekday = now_hkt.weekday() < 5
+
+    has_alerts = any(bool(e.get("alerts")) for e in entries)
+    digest_kind: str | None = None
+
+    if mode == "force":
+        digest_kind = "morning" if hour_hkt < 12 else "evening"
+    elif mode == "morning" and pstate.get("last_morning_date") != today:
+        digest_kind = "morning"
+    elif mode in ("evening", "digest") and pstate.get("last_evening_date") != today:
+        digest_kind = "evening"
+    elif mode == "urgent":
+        if has_alerts:
+            digest_kind = "urgent"
+    elif mode == "auto":
+        if is_weekday and 7 <= hour_hkt <= 10 and pstate.get("last_morning_date") != today:
+            digest_kind = "morning"
+        elif is_weekday and hour_hkt >= 19 and pstate.get("last_evening_date") != today:
+            digest_kind = "evening"
+        elif has_alerts:
+            digest_kind = "urgent"
+
+    sent_channels: list[str] = []
+    errors: list[str] = []
+    if mode != "none" and digest_kind and channels["names"] and entries:
+        title, body, priority = format_portfolio_message(
+            entries=entries,
+            site_url=site_url,
+            digest_kind=digest_kind,
+        )
+        sent_channels, errors = _deliver_all(channels, title, body, site_url, priority)
+        if sent_channels:
+            if digest_kind == "morning":
+                pstate["last_morning_date"] = today
+            elif digest_kind == "evening":
+                pstate["last_evening_date"] = today
+            pstate["last_sent_at"] = now_hkt.strftime("%Y-%m-%d %H:%M HKT")
+            pstate["last_kind"] = digest_kind
+
+    save_alert_state(portfolio_state_path, pstate)
+    return {
+        "configured_channels": channels["names"],
+        "digest_kind": digest_kind,
+        "has_alerts": has_alerts,
         "sent_channels": sent_channels,
         "errors": errors,
     }

@@ -95,17 +95,34 @@
     const params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
     const requested = params.get("topic");
     const validIds = (manifest.topics || []).map((t) => t.id);
+    if (requested === "overview") return "overview";
     if (requested && validIds.includes(requested)) return requested;
     const def = manifest.site?.default_topic;
+    if (def === "overview" && validIds.length > 1) return "overview";
     if (def && validIds.includes(def)) return def;
-    return validIds[0] || null;
+    return validIds.length > 1 ? "overview" : validIds[0] || null;
   }
 
-  /* Render Top Topic Tabs */
+  function navigateTo(nextId) {
+    if (!nextId) return;
+    state.topicId = nextId;
+    state.selectedDate = "latest";
+    resetFilters();
+    window.location.hash = `topic=${encodeURIComponent(nextId)}`;
+    loadCurrentView();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  /* Render Top Topic Tabs (Overview + all stocks) */
   function renderTopicTabs() {
     const container = $("topic-tabs");
     const topics = state.manifest?.topics || [];
-    container.innerHTML = topics
+    const overviewBtn =
+      topics.length > 1
+        ? `<button type="button" class="topic-tab ${state.topicId === "overview" ? "active" : ""}" data-topic="overview"><span>全景总览</span></button>`
+        : "";
+
+    const topicBtns = topics
       .map((t) => {
         const active = t.id === state.topicId ? "active" : "";
         const delta =
@@ -121,18 +138,165 @@
       })
       .join("");
 
+    container.innerHTML = overviewBtn + topicBtns;
     container.querySelectorAll(".topic-tab").forEach((btn) => {
       btn.addEventListener("click", () => {
         const nextId = btn.dataset.topic;
         if (nextId && nextId !== state.topicId) {
-          state.topicId = nextId;
-          state.selectedDate = "latest";
-          resetFilters();
-          window.location.hash = `topic=${encodeURIComponent(nextId)}`;
-          loadTopicSnapshot();
+          navigateTo(nextId);
         }
       });
     });
+  }
+
+  /* V3: Render Multi-Stock Portfolio Overview */
+  function renderOverview() {
+    const manifest = state.manifest || {};
+    const site = manifest.site || {};
+    const topics = manifest.topics || [];
+    const benchmarks = manifest.benchmarks || [];
+
+    document.documentElement.style.setProperty("--accent", "#e05a2b");
+    document.title = `全景总览 · ${site.name || "Too Radar"}`;
+    $("topic-title").textContent = "港股自选雷达全景";
+    $("topic-subtitle").textContent = `实时聚合 ${topics.length} 只核心港股行情、南向北水、回购追踪、披露易公告与 AI 投研简报`;
+    $("updated-badge").textContent = `更新于 ${manifest.updated_at || "--"}`;
+    $("archive-badge").hidden = true;
+    $("warning-banner").hidden = true;
+
+    $("overview-view").hidden = false;
+    $("detail-view").hidden = true;
+    $("date-select").closest(".select-wrap").hidden = true;
+
+    // Benchmarks Strip
+    $("overview-benchmarks").innerHTML = benchmarks
+      .map(
+        (b) => `
+        <div class="ov-bench-card">
+          <div>
+            <div class="ov-bench-name">${escapeHtml(b.name)}</div>
+            <div class="ov-bench-sub mono">近 5 日 ${formatSigned(b.return_5d_pct)}</div>
+          </div>
+          <div class="ov-bench-right">
+            <div class="ov-bench-price mono">${b.price ? Number(b.price).toFixed(1) : "--"}</div>
+            <div class="mono ${textToneClass(b.change_pct)}" style="font-size:0.82rem;font-weight:600;">${formatSigned(b.change_pct)}</div>
+          </div>
+        </div>
+      `
+      )
+      .join("");
+
+    // Stock Radar Cards
+    $("overview-grid").innerHTML = topics
+      .map((t) => {
+        const roleTag = t.role ? `<span class="ov-role-tag">${escapeHtml(t.role)}</span>` : "";
+        const sbText =
+          t.southbound_5d_yi !== null && t.southbound_5d_yi !== undefined
+            ? `${formatSigned(t.southbound_5d_yi, "亿", 2)}`
+            : "非港股通";
+        const sbCls =
+          t.southbound_5d_yi !== null && t.southbound_5d_yi !== undefined
+            ? textToneClass(t.southbound_5d_yi)
+            : "";
+        const sbSub =
+          t.southbound_ratio_pct !== null && t.southbound_ratio_pct !== undefined
+            ? `占比 ${Number(t.southbound_ratio_pct).toFixed(2)}%`
+            : "二次上市";
+
+        const bbVal = t.buybacks_30d_count
+          ? `${t.buybacks_30d_count} 次 · ${Number(t.buybacks_30d_yi).toFixed(1)}亿`
+          : "近期无回购";
+
+        const peVal = t.pe_ttm ? `${Number(t.pe_ttm).toFixed(1)}x` : "--";
+        const turnVal = t.turnover_yi ? `${Number(t.turnover_yi).toFixed(1)}亿` : "--";
+
+        const aiBlock = t.ai_headline
+          ? `
+            <div class="ov-ai-line">
+              <span class="ov-ai-badge">${escapeHtml(t.ai_stance || "AI")}</span>
+              <span>${escapeHtml(t.ai_headline)}</span>
+            </div>
+          `
+          : t.hot_keywords && t.hot_keywords.length
+          ? `
+            <div class="ov-ai-line">
+              <span class="ov-ai-badge">热词</span>
+              <span>${escapeHtml(t.hot_keywords.join(" · "))}</span>
+            </div>
+          `
+          : "";
+
+        const filingTxt = t.latest_filing
+          ? `公告 ${t.latest_filing.date} · ${t.latest_filing.title}`
+          : "点击进入查看最新公告与财经资讯流";
+
+        return `
+          <button type="button" class="ov-stock-card" data-open-topic="${escapeHtml(t.id)}">
+            <div class="ov-card-head">
+              <div class="ov-title-group">
+                <span class="ov-stock-name">${escapeHtml(t.name)}</span>
+                <span class="mono symbol-code" style="color:${escapeHtml(t.accent || "#e05a2b")}">${escapeHtml(t.display_symbol || "")}</span>
+                ${roleTag}
+              </div>
+              <span class="heat-pill level-${escapeHtml(t.heat_level || "normal")}">热度 ${t.heat_score ?? "--"}</span>
+            </div>
+
+            <div class="ov-price-row">
+              <div class="ov-price-left">
+                <span class="ov-price mono">${t.price !== null && t.price !== undefined ? Number(t.price).toFixed(2) : "--"}</span>
+                <span class="mono change-pill ${toneClass(t.change_pct)}">${formatSigned(t.change_pct)}</span>
+              </div>
+              <div class="ov-price-right mono">
+                <span>5日 <strong class="${textToneClass(t.returns_5d_pct)}">${formatSigned(t.returns_5d_pct)}</strong></span>
+                <span>恒科α <strong class="${textToneClass(t.alpha_hstech_1d_pct)}">${formatSigned(t.alpha_hstech_1d_pct)}</strong></span>
+              </div>
+            </div>
+
+            <div class="ov-mini-metrics">
+              <div class="ov-mini-box">
+                <span class="ov-mini-label">北水近 5 日</span>
+                <span class="ov-mini-val mono ${sbCls}">${escapeHtml(sbText)}</span>
+                <span class="sb-sub mono">${escapeHtml(sbSub)}</span>
+              </div>
+              <div class="ov-mini-box">
+                <span class="ov-mini-label">30 日回购</span>
+                <span class="ov-mini-val mono">${escapeHtml(bbVal)}</span>
+                <span class="sb-sub mono">${t.buybacks_vs_price_pct !== null && t.buybacks_vs_price_pct !== undefined ? `现价${t.buybacks_vs_price_pct >= 0 ? "+" : ""}${Number(t.buybacks_vs_price_pct).toFixed(1)}%` : "港股通/公告"}</span>
+              </div>
+              <div class="ov-mini-box">
+                <span class="ov-mini-label">PE / 成交额</span>
+                <span class="ov-mini-val mono">${escapeHtml(peVal)}</span>
+                <span class="sb-sub mono">${escapeHtml(turnVal)}</span>
+              </div>
+            </div>
+
+            ${aiBlock}
+
+            <div class="ov-card-foot">
+              <span class="ov-filing-snip">${escapeHtml(filingTxt)}</span>
+              <span class="ov-open-link">深度看板 →</span>
+            </div>
+          </button>
+        `;
+      })
+      .join("");
+
+    $("overview-grid").querySelectorAll(".ov-stock-card").forEach((card) => {
+      card.addEventListener("click", () => {
+        navigateTo(card.dataset.openTopic);
+      });
+    });
+
+    if (site.disclaimer) {
+      $("footer-disclaimer").textContent = site.disclaimer;
+    }
+    if (site.repo) {
+      $("repo-link").href = `https://github.com/${site.repo}`;
+    }
+    const pushChs = manifest.push_summary?.configured_channels || [];
+    $("feed-health").textContent = pushChs.length
+      ? `推送通道：${pushChs.join(" / ")} · 监控 ${topics.length} 只港股`
+      : `监控 ${topics.length} 只港股`;
   }
 
   function populateDateSelect(dates) {
@@ -1080,8 +1244,20 @@
     });
   }
 
+  async function loadCurrentView() {
+    renderTopicTabs();
+    if (state.topicId === "overview") {
+      renderOverview();
+      return;
+    }
+    $("overview-view").hidden = true;
+    $("detail-view").hidden = false;
+    $("date-select").closest(".select-wrap").hidden = false;
+    await loadTopicSnapshot();
+  }
+
   async function loadTopicSnapshot() {
-    if (!state.topicId) return;
+    if (!state.topicId || state.topicId === "overview") return;
     renderTopicTabs();
     const path =
       state.selectedDate === "latest"
@@ -1103,10 +1279,20 @@
   async function boot() {
     initPreferences();
     bindInteractiveControls();
+    window.addEventListener("hashchange", () => {
+      if (!state.manifest) return;
+      const next = readTopicFromHash(state.manifest);
+      if (next && next !== state.topicId) {
+        state.topicId = next;
+        state.selectedDate = "latest";
+        resetFilters();
+        loadCurrentView();
+      }
+    });
     try {
       state.manifest = await fetchJson("./data/manifest.json");
       state.topicId = readTopicFromHash(state.manifest);
-      await loadTopicSnapshot();
+      await loadCurrentView();
     } catch (err) {
       $("topic-title").textContent = "无法加载 Too Radar 配置";
       $("topic-subtitle").textContent = `请确认数据构建已完成 (${err.message || err})`;

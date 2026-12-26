@@ -1,0 +1,144 @@
+{
+  "id": "jd",
+  "name": "京东集团",
+  "short_name": "京东 9618",
+  "role": "核心关注",
+  "subtitle": "9618.HK 港股行情 · 零售与即时零售 · 回购派息 · 披露易公告与大行研报",
+  "enabled": true,
+  "order": 4,
+  "accent": "#dc2626",
+  "market": {
+    "provider": "tencent_hk",
+    "symbol": "hk09618",
+    "display_symbol": "9618.HK",
+    "currency": "HKD",
+    "kline_days": 60,
+    "benchmarks": [
+      {
+        "symbol": "hkHSI",
+        "display_symbol": "HSI",
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "hkHSTECH",
+        "display_symbol": "HSTECH",
+        "name": "恒生科技"
+      }
+    ]
+  },
+  "filings": {
+    "provider": "hkexnews",
+    "stock_code": "09618",
+    "stock_id": 1000042149,
+    "days_back": 45,
+    "max_items": 15
+  },
+  "eastmoney_hk": {
+    "stock_code": "09618"
+  },
+  "alerts": {
+    "price_move_threshold_pct": 4.0,
+    "heat_score_threshold": 80,
+    "southbound_flow_threshold_yi": 5.0
+  },
+  "news": {
+    "max_items": 45,
+    "lookback_days": 7,
+    "required_keywords": [
+      "京东",
+      "京東",
+      "9618",
+      "jd.com",
+      "刘强东",
+      "劉強東",
+      "许冉",
+      "許冉"
+    ],
+    "noise_patterns": [
+      "股票股价_股价行情",
+      "讨论区- 股票评论",
+      "股吧交流社区",
+      "Stock Price, News, Quote",
+      "Stock Quote",
+      "雪球$",
+      "Moomoo$",
+      "\\(@(?:EC|EP|RC|RP)\\)",
+      "認購證|認沽證|牛熊證|窩輪",
+      "优惠券|领券|低至|秒杀"
+    ],
+    "feeds": [
+      {
+        "name": "Google News 京东财经/回购(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E4%BA%AC%E4%B8%9C+9618+OR+%E8%82%A1%E4%BB%B7+OR+%E8%B4%A2%E6%8A%A5+OR+%E5%9B%9E%E8%B4%AD+OR+%E7%9B%AE%E6%A0%87%E4%BB%B7+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 京东外卖/零售/物流(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E4%BA%AC%E4%B8%9C+%E5%A4%96%E5%8D%96+OR+%E5%8D%B3%E6%97%B6%E9%9B%B6%E5%94%AE+OR+%E5%9B%BD%E8%A1%A5+OR+%E4%BA%AC%E4%B8%9C%E7%89%A9%E6%B5%81+OR+%E5%88%98%E5%BC%BA%E4%B8%9C+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 港股(繁中)",
+        "lang": "zh-HK",
+        "url": "https://news.google.com/rss/search?q=%E4%BA%AC%E6%9D%B1+OR+9618+OR+%E4%BA%AC%E6%9D%B1%E9%9B%86%E5%9C%98+when:7d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      },
+      {
+        "name": "Google News 国际(EN)",
+        "lang": "en",
+        "url": "https://news.google.com/rss/search?q=%22JD.com%22+OR+9618.HK+stock+OR+earnings+OR+delivery+when:7d&hl=en-US&gl=US&ceid=US:en"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "retail_delivery",
+      "label": "零售与外卖",
+      "keywords": [
+        "外卖", "外賣", "即时零售", "即時零售", "秒送", "国补", "國補",
+        "家电", "家電", "3c", "百亿补贴", "骑手", "騎手", "零售", "电商", "電商"
+      ]
+    },
+    {
+      "id": "buyback_earnings",
+      "label": "回购与财报",
+      "keywords": [
+        "回购", "回購", "财报", "財報", "业绩", "業績", "营收", "營收",
+        "利润", "利潤", "毛利率", "派息", "分红", "股价", "股價",
+        "增持", "减持", "earnings", "buyback", "dividend"
+      ]
+    },
+    {
+      "id": "logistics_eco",
+      "label": "物流与生态",
+      "keywords": [
+        "京东物流", "京東物流", "京东健康", "京东工业", "达达", "達達",
+        "供应链", "供應鏈", "出海", "欧洲", "歐洲", "收购", "收購", "ai", "大模型"
+      ]
+    },
+    {
+      "id": "analyst_rating",
+      "label": "大行研报",
+      "keywords": [
+        "评级", "評級", "目标价", "目標價", "研报", "研報", "高盛",
+        "摩根", "大摩", "小摩", "花旗", "瑞银", "瑞銀", "中金",
+        "汇丰", "野村", "富瑞", "买入", "跑赢大市", "rating", "target price"
+      ]
+    }
+  ],
+  "sentiment": {
+    "positive": [
+      "回购", "回購", "派息", "分红", "超预期", "超預期", "增长", "增長",
+      "大涨", "上调", "上調", "买入", "買入", "跑赢", "突破", "盈利",
+      "强劲", "利好", "提升", "扩张", "upgrade", "beat", "growth"
+    ],
+    "negative": [
+      "下跌", "大跌", "暴跌", "下调", "下調", "减持", "減持", "承压",
+      "承壓", "亏损", "下滑", "补贴战", "补貼戰", "价格战", "竞争加剧",
+      "风险", "風險", "放缓", "drop", "fall", "downgrade", "decline", "risk"
+    ]
+  },
+  "hot_keywords_dictionary": [
+    "外卖", "即时零售", "国补", "回购", "派息", "财报", "毛利率", "刘强东",
+    "京东物流", "出海", "家电", "补贴", "目标价", "高盛", "摩根", "评级"
+  ]
+}

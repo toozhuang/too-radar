@@ -1,4 +1,4 @@
-"""CLI entry point for Too Radar multi-topic aggregation, AI brief, push alerts, and site build."""
+"""CLI entry point for Too Radar multi-topic aggregation, AI brief, consolidated push alerts, and site build."""
 
 from __future__ import annotations
 
@@ -17,7 +17,12 @@ from src.radar.fetchers.hkex_filings import fetch_hkex_filings
 from src.radar.fetchers.news_rss import HKT, fetch_news_items
 from src.radar.fetchers.southbound import fetch_southbound_data
 from src.radar.fetchers.tencent_hk import fetch_market_data
-from src.radar.notifiers.push import dispatch_notifications
+from src.radar.notifiers.push import (
+    detect_alerts,
+    dispatch_portfolio_notification,
+    load_alert_state,
+    save_alert_state,
+)
 
 
 def load_json(path: Path) -> dict[str, Any]:
@@ -102,6 +107,7 @@ def run_topic(
             "id": topic_id,
             "name": topic_cfg["name"],
             "short_name": topic_cfg.get("short_name", topic_cfg["name"]),
+            "role": topic_cfg.get("role", ""),
             "subtitle": topic_cfg.get("subtitle", ""),
             "accent": topic_cfg.get("accent", "#e05a2b"),
         },
@@ -151,66 +157,127 @@ def build_all(
     site_url = f"https://{owner}.github.io/{repo_name}/"
 
     manifest_topics: list[dict[str, Any]] = []
+    portfolio_entries: list[dict[str, Any]] = []
+    global_benchmarks: list[dict[str, Any]] = []
+
     for tcfg in topics_cfg:
         tid = tcfg["id"]
         print(f"[Too Radar] Updating topic: {tid} ({tcfg['name']})...")
         prev_snap = _load_previous_snapshot(docs_dir, tid)
         snapshot = run_topic(tcfg, now_hkt, previous_snapshot=prev_snap)
 
-        # Evaluate and optionally dispatch push notifications
+        # Evaluate per-topic alerts and persist dedupe state
         alert_state_path = docs_dir / "data" / tid / "alert_state.json"
-        notify_result = dispatch_notifications(
-            snapshot=snapshot,
-            topic_cfg=tcfg,
-            state_path=alert_state_path,
-            site_url=f"{site_url}#topic={tid}",
-            mode=notify_mode,
-        )
-        snapshot["alert_summary"] = {
-            "configured_channels": notify_result["configured_channels"],
-            "alerts_detected": notify_result["alerts_detected"],
-            "sent_channels": notify_result["sent_channels"],
-        }
+        prev_alert_state = load_alert_state(alert_state_path)
+        alerts, next_alert_state = detect_alerts(snapshot, tcfg, prev_alert_state)
+        save_alert_state(alert_state_path, next_alert_state)
+        snapshot["alerts_detected"] = alerts
+        portfolio_entries.append({"topic_cfg": tcfg, "snapshot": snapshot, "alerts": alerts})
 
         dates = save_topic_snapshot(docs_dir, tid, date_str, snapshot)
 
-        quote = (snapshot.get("market") or {}).get("quote") or {}
+        market = snapshot.get("market") or {}
+        quote = market.get("quote") or {}
+        returns = market.get("returns") or {}
+        turnover = market.get("turnover") or {}
+        bb30 = market.get("buybacks_30d") or {}
+        benches = market.get("benchmarks") or []
+        if benches and not global_benchmarks:
+            global_benchmarks = [
+                {
+                    "display_symbol": b.get("display_symbol"),
+                    "name": b.get("name"),
+                    "price": b.get("price"),
+                    "change_pct": b.get("change_pct"),
+                    "return_5d_pct": b.get("return_5d_pct"),
+                }
+                for b in benches
+            ]
+
+        hstech = next((b for b in benches if b.get("display_symbol") == "HSTECH"), None)
         heat = snapshot.get("heat") or {}
         sb = snapshot.get("southbound") or {}
+        ai = snapshot.get("ai_brief") or {}
+        latest_filing = (snapshot.get("filings") or [None])[0]
+
         manifest_topics.append(
             {
                 "id": tid,
                 "name": tcfg["name"],
                 "short_name": tcfg.get("short_name", tcfg["name"]),
+                "role": tcfg.get("role", ""),
                 "subtitle": tcfg.get("subtitle", ""),
                 "accent": tcfg.get("accent", "#e05a2b"),
-                "display_symbol": (snapshot.get("market") or {}).get("display_symbol"),
+                "display_symbol": market.get("display_symbol"),
                 "price": quote.get("price"),
                 "change_pct": quote.get("change_pct"),
+                "alpha_hstech_1d_pct": hstech.get("alpha_1d_pct") if hstech else None,
+                "returns_5d_pct": returns.get("d5_pct"),
+                "returns_20d_pct": returns.get("d20_pct"),
+                "turnover_yi": turnover.get("latest_yi"),
+                "pe_ttm": quote.get("pe_ttm"),
+                "market_cap_yi": quote.get("market_cap_yi"),
+                "buybacks_30d_count": bb30.get("count", 0),
+                "buybacks_30d_yi": bb30.get("total_amount_hkd_yi", 0.0),
+                "buybacks_vs_price_pct": bb30.get("vs_current_pct"),
+                "southbound_ratio_pct": sb.get("ratio_pct"),
+                "southbound_5d_yi": (sb.get("flow_5d") or {}).get("est_net_flow_yi"),
+                "southbound_trend": sb.get("trend_label"),
                 "heat_score": heat.get("score"),
                 "heat_label": heat.get("label"),
-                "southbound_ratio_pct": sb.get("ratio_pct"),
+                "heat_level": heat.get("level"),
+                "hot_keywords": [k["keyword"] for k in (heat.get("hot_keywords") or [])[:4]],
+                "ai_status": ai.get("status"),
+                "ai_headline": ai.get("headline") if ai.get("status") == "ready" else "",
+                "ai_stance": ai.get("stance") if ai.get("status") == "ready" else "",
+                "latest_filing": (
+                    {
+                        "date": (latest_filing.get("published_at") or "")[:10],
+                        "title": latest_filing.get("title"),
+                        "tag_label": latest_filing.get("tag_label"),
+                    }
+                    if latest_filing
+                    else None
+                ),
+                "alerts_count": len(alerts),
                 "news_count": len(snapshot.get("news") or []),
                 "updated_at": snapshot["updated_at"],
                 "available_dates": dates,
             }
         )
-        ai_status = (snapshot.get("ai_brief") or {}).get("status")
         print(
             f"  -> OK: price={quote.get('price')} ({quote.get('change_pct')}%), "
             f"sb={sb.get('ratio_pct')}%, heat={heat.get('score')}/100, "
             f"news={len(snapshot.get('news') or [])}, filings={len(snapshot.get('filings') or [])}, "
-            f"ai={ai_status}, push_sent={notify_result['sent_channels']}"
+            f"ai={ai.get('status')}, alerts={len(alerts)}"
         )
         if snapshot["warnings"]:
             print(f"  -> Warnings: {snapshot['warnings']}")
-        if notify_result["errors"]:
-            print(f"  -> Push errors: {notify_result['errors']}")
+
+    # Send ONE consolidated notification across the whole watchlist
+    portfolio_state_path = docs_dir / "data" / "portfolio_alert_state.json"
+    push_result = dispatch_portfolio_notification(
+        entries=portfolio_entries,
+        portfolio_state_path=portfolio_state_path,
+        site_url=site_url,
+        now_hkt=now_hkt,
+        mode=notify_mode,
+    )
+    print(
+        f"[Too Radar] Portfolio push: mode={notify_mode}, kind={push_result['digest_kind']}, "
+        f"sent={push_result['sent_channels']}, errors={push_result['errors']}"
+    )
 
     manifest = {
         "site": site_cfg,
         "updated_at": now_hkt.strftime("%Y-%m-%d %H:%M HKT"),
         "updated_iso": now_hkt.isoformat(),
+        "benchmarks": global_benchmarks,
+        "push_summary": {
+            "configured_channels": push_result["configured_channels"],
+            "last_kind": push_result["digest_kind"],
+            "sent_channels": push_result["sent_channels"],
+        },
         "topics": manifest_topics,
     }
     write_json(docs_dir / "data" / "manifest.json", manifest)
@@ -232,9 +299,9 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument(
         "--notify-mode",
-        choices=("none", "auto", "urgent", "digest", "force"),
+        choices=("none", "auto", "urgent", "morning", "evening", "digest", "force"),
         default="none",
-        help="Notification dispatch mode (default: none).",
+        help="Consolidated portfolio notification mode (default: none).",
     )
     args = parser.parse_args(argv)
     build_all(args.root, sync_assets_only=args.assets_only, notify_mode=args.notify_mode)

@@ -1,0 +1,169 @@
+{
+  "id": "kingsoft",
+  "name": "金山软件",
+  "short_name": "金山 3888",
+  "role": "重点研究",
+  "subtitle": "3888.HK 港股行情 · 雷军增持与股权 · WPS AI / 金山云 · 披露易公告与北水",
+  "enabled": true,
+  "order": 2,
+  "accent": "#2563eb",
+  "market": {
+    "provider": "tencent_hk",
+    "symbol": "hk03888",
+    "display_symbol": "3888.HK",
+    "currency": "HKD",
+    "kline_days": 60,
+    "benchmarks": [
+      {
+        "symbol": "hkHSI",
+        "display_symbol": "HSI",
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "hkHSTECH",
+        "display_symbol": "HSTECH",
+        "name": "恒生科技"
+      }
+    ]
+  },
+  "filings": {
+    "provider": "hkexnews",
+    "stock_code": "03888",
+    "stock_id": 17422,
+    "days_back": 60,
+    "max_items": 15
+  },
+  "southbound": {
+    "provider": "eastmoney_southbound",
+    "stock_code": "03888",
+    "days": 30
+  },
+  "eastmoney_hk": {
+    "stock_code": "03888"
+  },
+  "alerts": {
+    "price_move_threshold_pct": 4.5,
+    "heat_score_threshold": 80,
+    "southbound_flow_threshold_yi": 2.0
+  },
+  "news": {
+    "max_items": 45,
+    "lookback_days": 14,
+    "required_keywords": [
+      "金山软件",
+      "金山軟件",
+      "3888",
+      "kingsoft",
+      "wps",
+      "金山办公",
+      "金山辦公",
+      "西山居",
+      "金山云",
+      "金山雲"
+    ],
+    "noise_patterns": [
+      "股票股价_股价行情",
+      "讨论区- 股票评论",
+      "股吧交流社区",
+      "Stock Price, News, Quote",
+      "Stock Quote",
+      "雪球$",
+      "Moomoo$",
+      "\\(@(?:EC|EP|RC|RP)\\)",
+      "認購證|認沽證|牛熊證|窩輪",
+      "下载|破解版|激活码|模板免费"
+    ],
+    "feeds": [
+      {
+        "name": "Google News 雷军增持/股权(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E9%87%91%E5%B1%B1%E8%BD%AF%E4%BB%B6+%E9%9B%B7%E5%86%9B+OR+%E5%A2%9E%E6%8C%81+OR+%E5%9B%9E%E8%B4%AD+OR+%E8%B4%A2%E6%8A%A5+OR+3888+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News WPS AI/金山云(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E9%87%91%E5%B1%B1%E8%BD%AF%E4%BB%B6+OR+%E9%87%91%E5%B1%B1%E5%8A%9E%E5%85%AC+%22WPS+AI%22+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B+OR+%E9%87%91%E5%B1%B1%E4%BA%91+OR+%E7%AE%97%E5%8A%9B+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 研报/西山居(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E9%87%91%E5%B1%B1%E8%BD%AF%E4%BB%B6+%E7%9B%AE%E6%A0%87%E4%BB%B7+OR+%E8%AF%84%E7%BA%A7+OR+%E7%A0%94%E6%8A%A5+OR+%E8%A5%BF%E5%B1%B1%E5%B1%85+OR+%E8%A7%A3%E9%99%90%E6%9C%BA+when:14d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 港股(繁中)",
+        "lang": "zh-HK",
+        "url": "https://news.google.com/rss/search?q=%E9%87%91%E5%B1%B1%E8%BB%9F%E4%BB%B6+OR+3888+OR+%E9%9B%B7%E8%BB%8D+%E9%87%91%E5%B1%B1+when:14d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      },
+      {
+        "name": "Google News 国际(EN)",
+        "lang": "en",
+        "url": "https://news.google.com/rss/search?q=Kingsoft+3888.HK+OR+%22Kingsoft+Corporation%22+OR+%22Kingsoft+Office%22+AI+when:14d&hl=en-US&gl=US&ceid=US:en"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "leijun_capital",
+      "label": "雷军增持与回购",
+      "keywords": [
+        "雷军", "雷軍", "增持", "减持", "減持", "回购", "回購", "股权",
+        "股權", "权益披露", "權益披露", "大股东", "大股東", "分红", "派息",
+        "股价", "股價", "财报", "財報", "业绩", "業績", "利润", "利潤"
+      ]
+    },
+    {
+      "id": "wps_ai",
+      "label": "WPS与AI",
+      "keywords": [
+        "wps", "ai", "金山办公", "金山辦公", "大模型", "智能体", "agent",
+        "办公", "辦公", "订阅", "訂閱", "会员", "會員", "付费", "付費",
+        "信创", "信創", "鸿蒙", "鴻蒙"
+      ]
+    },
+    {
+      "id": "kingsoft_cloud",
+      "label": "金山云与算力",
+      "keywords": [
+        "金山云", "金山雲", "算力", "云服务", "雲服務", "智算", "小米",
+        "数据中心", "數據中心", "gpu", "服务器", "服務器", "cloud"
+      ]
+    },
+    {
+      "id": "gaming",
+      "label": "西山居游戏",
+      "keywords": [
+        "西山居", "游戏", "遊戲", "剑网3", "劍網3", "解限机", "解限機",
+        "尘白禁区", "塵白禁區", "流水", "版号", "版號", "手游", "手遊",
+        "steam", "game"
+      ]
+    },
+    {
+      "id": "analyst_rating",
+      "label": "大行研报",
+      "keywords": [
+        "评级", "評級", "目标价", "目標價", "研报", "研報", "高盛",
+        "摩根", "大摩", "小摩", "花旗", "瑞银", "瑞銀", "中金",
+        "招银", "汇丰", "富瑞", "里昂", "大和", "买入", "跑赢大市"
+      ]
+    }
+  ],
+  "sentiment": {
+    "positive": [
+      "增持", "回购", "回購", "超预期", "超預期", "增长", "增長", "大涨",
+      "大漲", "上调", "上調", "买入", "買入", "跑赢", "跑贏", "突破",
+      "新高", "盈利", "扭亏", "扭虧", "付费增长", "商业化", "利好",
+      "派息", "分红", "签约", "合作", "upgrade", "buy", "growth", "beat"
+    ],
+    "negative": [
+      "下跌", "大跌", "暴跌", "下调", "下調", "减持", "減持", "承压",
+      "承壓", "亏损", "虧損", "下滑", "放缓", "放緩", "不及预期",
+      "不及預期", "竞争加剧", "风险", "風險", "诉讼", "流失", "延期",
+      "drop", "fall", "downgrade", "decline", "loss", "risk"
+    ]
+  },
+  "hot_keywords_dictionary": [
+    "雷军", "增持", "WPS", "AI", "金山办公", "金山云", "算力", "西山居",
+    "剑网3", "解限机", "小米", "财报", "回购", "目标价", "评级", "订阅",
+    "信创", "南向资金", "港股通"
+  ]
+}

@@ -2,23 +2,27 @@ name: Update Too Radar
 
 on:
   schedule:
-    # Weekdays 08:30 HKT (pre-market) and 17:30 HKT (post-market)
-    - cron: "30 0 * * 1-5"
-    - cron: "30 9 * * 1-5"
-    # Weekend wrap-up: Sunday 10:00 HKT
-    - cron: "0 2 * * 0"
+    # Weekdays 08:45 HKT (pre-market morning digest before 09:00 auction / 09:30 open)
+    - cron: "45 0 * * 1-5"
+    # Weekdays 16:30 HKT (post-close silent refresh; push only on urgent alerts)
+    - cron: "30 8 * * 1-5"
+    # Weekdays 20:30 HKT (complete evening wrap-up after buyback filings & Southbound data settle)
+    - cron: "30 12 * * 1-5"
+    # Sunday 19:00 HKT (weekend wrap-up for Monday open)
+    - cron: "0 11 * * 0"
   workflow_dispatch:
     inputs:
       notify_mode:
-        description: "Push notification mode (auto / urgent / digest / force / none)"
+        description: "Push notification mode (auto / morning / evening / urgent / force / none)"
         required: false
         default: "auto"
         type: choice
         options:
           - auto
-          - force
+          - morning
+          - evening
           - urgent
-          - digest
+          - force
           - none
       ai_provider:
         description: "Preferred AI engine (auto = Gemini primary + DeepSeek fallback)"
@@ -54,7 +58,7 @@ jobs:
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
 
-      - name: Fetch data, generate AI brief, send alerts, and build site
+      - name: Fetch data, generate AI briefs, send consolidated push, and build site
         env:
           AI_PROVIDER: ${{ inputs.ai_provider || 'auto' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

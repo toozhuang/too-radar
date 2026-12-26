@@ -1,7 +1,8 @@
 {
   "id": "xiaomi",
   "name": "小米集团",
-  "short_name": "小米 1810.HK",
+  "short_name": "小米 1810",
+  "role": "核心重仓",
   "subtitle": "1810.HK 港股行情 · 回购追踪 · 披露易公告 · 财经热度雷达",
   "enabled": true,
   "order": 1,

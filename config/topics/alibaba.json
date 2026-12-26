@@ -1,0 +1,160 @@
+{
+  "id": "alibaba",
+  "name": "阿里巴巴",
+  "short_name": "阿里 9988",
+  "role": "核心关注",
+  "subtitle": "9988.HK 港股行情 · 阿里云与通义 AI · 电商与回购 · 披露易公告与北水",
+  "enabled": true,
+  "order": 3,
+  "accent": "#ea580c",
+  "market": {
+    "provider": "tencent_hk",
+    "symbol": "hk09988",
+    "display_symbol": "9988.HK",
+    "currency": "HKD",
+    "kline_days": 60,
+    "benchmarks": [
+      {
+        "symbol": "hkHSI",
+        "display_symbol": "HSI",
+        "name": "恒生指数"
+      },
+      {
+        "symbol": "hkHSTECH",
+        "display_symbol": "HSTECH",
+        "name": "恒生科技"
+      }
+    ]
+  },
+  "filings": {
+    "provider": "hkexnews",
+    "stock_code": "09988",
+    "stock_id": 1000015694,
+    "days_back": 45,
+    "max_items": 15
+  },
+  "southbound": {
+    "provider": "eastmoney_southbound",
+    "stock_code": "09988",
+    "days": 30
+  },
+  "eastmoney_hk": {
+    "stock_code": "09988"
+  },
+  "alerts": {
+    "price_move_threshold_pct": 4.0,
+    "heat_score_threshold": 80,
+    "southbound_flow_threshold_yi": 8.0
+  },
+  "news": {
+    "max_items": 45,
+    "lookback_days": 7,
+    "required_keywords": [
+      "阿里",
+      "alibaba",
+      "9988",
+      "baba",
+      "淘宝",
+      "淘寶",
+      "天猫",
+      "天貓",
+      "通义",
+      "通義",
+      "qwen",
+      "阿里云",
+      "阿里雲",
+      "蔡崇信",
+      "吴泳铭",
+      "吳泳銘",
+      "马云",
+      "馬雲"
+    ],
+    "noise_patterns": [
+      "股票股价_股价行情",
+      "讨论区- 股票评论",
+      "股吧交流社区",
+      "Stock Price, News, Quote",
+      "Stock Quote",
+      "雪球$",
+      "Moomoo$",
+      "\\(@(?:EC|EP|RC|RP)\\)",
+      "認購證|認沽證|牛熊證|窩輪"
+    ],
+    "feeds": [
+      {
+        "name": "Google News 阿里财经/回购(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4+9988+OR+%E8%82%A1%E4%BB%B7+OR+%E8%B4%A2%E6%8A%A5+OR+%E5%9B%9E%E8%B4%AD+OR+%E7%9B%AE%E6%A0%87%E4%BB%B7+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 阿里云/通义AI(简中)",
+        "lang": "zh-CN",
+        "url": "https://news.google.com/rss/search?q=%E9%98%BF%E9%87%8C%E4%BA%91+OR+%E9%80%9A%E4%B9%89%E5%8D%83%E9%97%AE+OR+Qwen+OR+%E9%98%BF%E9%87%8C+AI+%E8%B5%84%E6%9C%AC%E5%BC%80%E6%94%AF+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+      },
+      {
+        "name": "Google News 港股(繁中)",
+        "lang": "zh-HK",
+        "url": "https://news.google.com/rss/search?q=%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4+OR+9988+OR+%E9%98%BF%E9%87%8C%E9%9B%B2+when:7d&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+      },
+      {
+        "name": "Google News 国际(EN)",
+        "lang": "en",
+        "url": "https://news.google.com/rss/search?q=Alibaba+9988+OR+BABA+OR+%22Alibaba+Cloud%22+OR+Qwen+when:7d&hl=en-US&gl=US&ceid=US:en"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "cloud_ai",
+      "label": "阿里云与AI",
+      "keywords": [
+        "阿里云", "阿里雲", "通义", "通義", "qwen", "ai", "大模型",
+        "算力", "芯片", "资本开支", "資本開支", "capex", "夸克", "cloud"
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "label": "电商与零售",
+      "keywords": [
+        "淘宝", "淘寶", "天猫", "天貓", "淘天", "闪购", "閃購", "外卖",
+        "外賣", "gmv", "即时零售", "即時零售", "盒马", "國際數字", "速卖通",
+        "电商", "電商", "双11", "88vip"
+      ]
+    },
+    {
+      "id": "buyback_earnings",
+      "label": "回购与财报",
+      "keywords": [
+        "回购", "回購", "财报", "財報", "业绩", "業績", "营收", "營收",
+        "利润", "利潤", "分红", "派息", "股价", "股價", "增持", "减持",
+        "大手买入", "大手買入", "earnings", "buyback", "dividend"
+      ]
+    },
+    {
+      "id": "analyst_rating",
+      "label": "大行研报",
+      "keywords": [
+        "评级", "評級", "目标价", "目標價", "研报", "研報", "高盛",
+        "摩根", "大摩", "小摩", "花旗", "瑞银", "瑞銀", "中金",
+        "汇丰", "美银", "富瑞", "买入", "跑赢大市", "rating", "target price"
+      ]
+    }
+  ],
+  "sentiment": {
+    "positive": [
+      "回购", "回購", "增持", "超预期", "超預期", "增长", "增長", "大涨",
+      "上调", "上調", "买入", "買入", "跑赢", "突破", "新高", "领先",
+      "盈利", "强劲", "利好", "开源", "合作", "upgrade", "beat", "surge"
+    ],
+    "negative": [
+      "下跌", "大跌", "暴跌", "下调", "下調", "减持", "減持", "承压",
+      "承壓", "亏损", "下滑", "放缓", "价格战", "竞争加剧", "监管",
+      "关税", "风险", "風險", "诉讼", "drop", "fall", "downgrade", "risk"
+    ]
+  },
+  "hot_keywords_dictionary": [
+    "阿里云", "通义千问", "Qwen", "AI", "淘宝", "天猫", "闪购", "即时零售",
+    "回购", "财报", "资本开支", "目标价", "高盛", "摩根", "吴泳铭", "蔡崇信",
+    "马云", "南向资金"
+  ]
+}

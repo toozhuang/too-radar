@@ -26,7 +26,12 @@ from src.radar.fetchers.tencent_hk import (
     parse_tencent_quote_line,
     summarize_buybacks,
 )
-from src.radar.notifiers.push import detect_alerts, dispatch_notifications, format_notification_message
+from src.radar.notifiers.push import (
+    detect_alerts,
+    dispatch_notifications,
+    format_notification_message,
+    format_portfolio_message,
+)
 
 
 class TestTencentParsers(unittest.TestCase):
@@ -221,6 +226,36 @@ class TestAiAndPush(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             res = dispatch_notifications(snap, {}, Path(tmp) / "state.json", "https://example.com", mode="none")
             self.assertEqual(res["sent_channels"], [])
+
+    def test_portfolio_consolidated_push(self) -> None:
+        entries = [
+            {
+                "snapshot": {
+                    "topic": {"name": "小米集团", "short_name": "小米 1810"},
+                    "market": {"quote": {"price": 25.28, "change_pct": 2.35}, "buybacks_30d": {"count": 12}},
+                    "southbound": {"flow_5d": {"est_net_flow_yi": 5.07}},
+                    "heat": {"score": 76, "hot_keywords": [{"keyword": "雷军"}]},
+                    "ai_brief": {"status": "ready", "headline": "回购与北水托底"},
+                },
+                "alerts": [],
+            },
+            {
+                "snapshot": {
+                    "topic": {"name": "金山软件", "short_name": "金山 3888"},
+                    "market": {"quote": {"price": 19.86, "change_pct": -1.97}, "buybacks_30d": {"count": 0}},
+                    "southbound": {"flow_5d": {"est_net_flow_yi": 0.4}},
+                    "heat": {"score": 68, "hot_keywords": [{"keyword": "WPS"}]},
+                    "ai_brief": {"status": "ready", "headline": "雷军增持与WPS AI受关注"},
+                },
+                "alerts": [{"type": "filing", "priority": "high", "text": "港交所新公告：权益披露"}],
+            },
+        ]
+        title, body, prio = format_portfolio_message(entries, "https://toozhuang.github.io/too-radar/", "evening")
+        self.assertIn("2 标的", title)
+        self.assertEqual(prio, "high")
+        self.assertIn("小米 1810", body)
+        self.assertIn("金山 3888", body)
+        self.assertIn("重点信号预警", body)
 
 
 if __name__ == "__main__":
