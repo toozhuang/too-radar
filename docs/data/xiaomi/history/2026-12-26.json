@@ -6,8 +6,8 @@
     "subtitle": "1810.HK 港股行情 · 回购追踪 · 披露易公告 · 财经热度雷达",
     "accent": "#e05a2b"
   },
-  "updated_at": "2026-12-26 14:42 HKT",
-  "updated_iso": "2026-12-26T14:42:09.188313+08:00",
+  "updated_at": "2026-12-26 14:52 HKT",
+  "updated_iso": "2026-12-26T14:52:50.570755+08:00",
   "date": "2026-12-26",
   "market": {
     "display_symbol": "1810.HK",
@@ -1181,17 +1181,17 @@
       {
         "date": "12-23",
         "full_date": "2026-12-23",
-        "count": 7
+        "count": 5
       },
       {
         "date": "12-24",
         "full_date": "2026-12-24",
-        "count": 35
+        "count": 36
       },
       {
         "date": "12-25",
         "full_date": "2026-12-25",
-        "count": 9
+        "count": 10
       },
       {
         "date": "12-26",
@@ -1206,11 +1206,11 @@
       },
       {
         "keyword": "中创新航",
-        "count": 16
+        "count": 17
       },
       {
         "keyword": "电池",
-        "count": 11
+        "count": 10
       },
       {
         "keyword": "手机",
@@ -1241,11 +1241,11 @@
         "count": 2
       },
       {
-        "keyword": "港股",
+        "keyword": "YU7",
         "count": 1
       },
       {
-        "keyword": "大手买入",
+        "keyword": "港股",
         "count": 1
       }
     ],
@@ -1270,7 +1270,7 @@
       {
         "id": "ev_auto",
         "label": "小米汽车",
-        "count": 30
+        "count": 31
       },
       {
         "id": "analyst_rating",
@@ -1290,7 +1290,7 @@
       {
         "id": "general",
         "label": "其他动态",
-        "count": 13
+        "count": 12
       }
     ],
     "summary_lines": [
@@ -1847,6 +1847,29 @@
       ],
       "category_ids": [
         "buyback_earnings",
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ef3e0f944f00",
+      "title": "5米长YU7后备箱678L，周末露营装得下全家装备吗？",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xQTB3aURVQzlVbHFxVjE2SEZGWm1rdVFOUHJrb25MTTJjM3ZnekludmFMMGlhOVg4YXh6bEZ2RUtMX3htUGo1a0xHZTBVRWdJR2UxdjJuT2ZDMTBTUGQtaXZxSzVBUXE4RFcw?oc=5",
+      "source": "汽车之家",
+      "feed_name": "Google News 业务/交付(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-25 09:49",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T09:49:21+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
         "ev_auto"
       ],
       "sentiment": "neutral",
@@ -2630,6 +2653,29 @@
       "sentiment_signals": []
     },
     {
+      "id": "d1b36c7cc009",
+      "title": "中创新航(03931.HK)向小米(01810.HK)附属配股净筹7.78亿元财经新闻Financial News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSU90UDZOYXpfMk1hRnRkeExuR3p3OS1iUmZZSkc4MjZyY1hGQzZ5cDRic1I1XzJ1d2ZnV0o0SHZDcDEycjQtN05fVEZISVYzZW5za0ZiVkk1Vk5MNldaWHJ6OG0yU25lTGVKT0t5NktXcmlNejJVUnJ2UGo4dFpHUmpzTTk5QnhkVTdZNGFocjBLUDg?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 研报/评级(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 09:11",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T09:11:00+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "d5d63362eda4",
       "title": "中創新航(03931.HK)向小米(01810.HK)附屬配股 淨籌7.78億元",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMEVwU0F3LTVCMVpock04XzhXNGx5UmVNZUZla2xjai1CMWhVQVRDUDVleTRzbFlYVzJ6M3AzRFV0dlAzUkJjX20ta3pIbW9TRDZ4VVNkZnV0QzYxUkFFalppQ1R6dUlyUTM4Z01HTUNKcmF4UUJQb1ZFalBkXzVMdXBYRlBIZTQ2bk95aW5QeXJKa3FFY2c0VWpHaw?oc=5",
@@ -2877,52 +2923,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "b3e7c9ea81fd",
-      "title": "央媒齊聲點贊“小米為龍甲電池兜底”：產業競爭新標尺正在立起",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0RjX0Z1aXRTS2x4MWIyZDdFM1lUWW9ySTkwZkQ2bDVKT1pqYVR6MGItTEpLU1BpQXRPdzNRNTNUTF96MWdidWsxRC1EbUZRd0h5SVFQd1EzbWNEZEZXRWk2ODBEclJjVHp0MFJyOHJYUWN5T3dQNC1Ua1NHdkZ4REpEQjdPWFhuZ29zU0lOTGdYQVJLdVY4N1Vn?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 17:14",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T17:14:00+08:00",
-      "categories": [
-        {
-          "id": "ev_auto",
-          "label": "小米汽车"
-        }
-      ],
-      "category_ids": [
-        "ev_auto"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "090282784b79",
-      "title": "贝莱德：在小米集团H股持股比例升至5.02%",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZaVVuT0pKb1o0V1l1RkIyNHZ6UkRPTGZLRXR0X2JPbHRKOXNHQ2F2eWpwbUhJNU00YmtNeFVJUnBWcWl1OFlrQTI3Q2gyYW5sUjd6MHYydHBpNUF3c1BIdUxpUFdyUzhBeVE?oc=5",
-      "source": "TradingView",
-      "feed_name": "Google News 财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-23 17:07",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T17:07:39+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
     }
   ],
   "feed_statuses": [
@@ -2934,17 +2934,17 @@
     {
       "name": "Google News 财经/回购(简中)",
       "status": "ok",
-      "fetched": 41
+      "fetched": 40
     },
     {
       "name": "Google News 研报/评级(简中)",
       "status": "ok",
-      "fetched": 49
+      "fetched": 50
     },
     {
       "name": "Google News 业务/交付(简中)",
       "status": "ok",
-      "fetched": 40
+      "fetched": 43
     },
     {
       "name": "Google News 港股(繁中)",
@@ -2965,16 +2965,16 @@
   ],
   "warnings": [],
   "ai_brief": {
-    "status": "unconfigured",
-    "provider": null,
+    "status": "error",
+    "provider": "gemini",
     "model": null,
-    "generated_at": "2026-12-26 14:42 HKT",
+    "generated_at": "2026-12-26 14:52 HKT",
     "headline": "",
-    "stance": "未配置",
+    "stance": "暂不可用",
     "top_events": [],
     "bull_points": [],
     "risk_points": [],
-    "setup_hint": "在 GitHub 仓库 Settings → Secrets 中添加 GEMINI_API_KEY（或 OPENAI_API_KEY + OPENAI_BASE_URL），下次运行即自动生成 AI 投研简报。"
+    "error": "HTTP Error 404: Not Found"
   },
   "alert_summary": {
     "configured_channels": [
