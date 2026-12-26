@@ -7,8 +7,8 @@
     "subtitle": "0883.HK 港股行情 · 国际油价与产量 · 高股息派息 · 披露易公告与北水",
     "accent": "#0d9488"
   },
-  "updated_at": "2026-12-26 16:06 HKT",
-  "updated_iso": "2026-12-26T16:06:13.502208+08:00",
+  "updated_at": "2026-12-26 16:10 HKT",
+  "updated_iso": "2026-12-26T16:10:26.252362+08:00",
   "date": "2026-12-26",
   "market": {
     "display_symbol": "0883.HK",
@@ -830,7 +830,7 @@
       {
         "date": "12-21",
         "full_date": "2026-12-21",
-        "count": 0
+        "count": 1
       },
       {
         "date": "12-22",
@@ -840,7 +840,7 @@
       {
         "date": "12-23",
         "full_date": "2026-12-23",
-        "count": 16
+        "count": 15
       },
       {
         "date": "12-24",
@@ -1530,29 +1530,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "5216f6302e99",
-      "title": "Kazakhstan's Kazmunaigaz agrees to form exploration consortium with Chevron, Shell, CNOOC and Sinopec",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYkVvak4yYUM0NEFIT1VWTzltdXhDYkNtMEFZMTk5a3BjNk5LcFR1elhvQnZHWHkxOHBmOEpGdW94Z1hzNi12Ny01ZjF0TWdGc3VfMThEVUpGWnJVMzRDekNKbXZ0QnVjaEJqalY1M0dZdTByMnpDT255OXloSGNhVnowWExlamxUZkxWeUdEWmxEQVRWMVdWdVNaX0hWWktZQWlIWFZ4Szk3N0VMWHBINDVVMk90V1pCOUk0YjBxUEdUeDNYNm81SWxyZ0dJVWY1dHo1eHhqaFhJVE8yb2VmWHFXRkhUdw?oc=5",
-      "source": "marketscreener.com",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-23 14:34",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T14:34:48+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "3e9da4fd84d4",
       "title": "港股午評| 三大指數表現亮眼，均漲超2%；科網、石油股齊漲，騰訊漲近5%，阿里、美團漲近4%，中國石油股份漲近3%，中國海洋石油漲超2%；深演智能大漲近26%，連續四日上漲",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY29oMl9sVXNqWkNnZ0xwZFlHQlI1RGFlMjdPTUw4aU9yd01LbHotcUU4VHlkM1ktMDRycDBMNS1zUDR1Wk9EUUFfa0QyczhPUHdlclVMWTQ4d0ItRG00b1dfX2JEUU9XYWhPazAybnZCdDh1cXMwWnpQMXR3ZmJYdVFqMUxmLVVFSkREalkzbFV2NG9TaHoyaXNXUFFhNDRBcmp5STNoUU5OQQ?oc=5",
@@ -1610,6 +1587,29 @@
       "published_at": "2026-12-23 11:19",
       "published_date": "2026-12-23",
       "published_iso": "2026-12-23T11:19:49+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "bf06636cb832",
+      "title": "中海油（00883）低位整固技術反彈待確認收息股走勢系列之三十三",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQklHQkdkMFhWNTZLQ1B2RzdnVUlDZzZSdlpOUVF1Z1hadW8zTmlQa3p5QlFEdENoT1pXbmowVFEzSk9kblF3ajNfTmNXUElGUUxLYzFJZHctZDZNTEx0UThNakJJS09NREtrYVNvY2hpQnNQQ2kzZW9pZjFleW1icmRtOA?oc=5",
+      "source": "香港經濟日報HKET",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-21 09:00",
+      "published_date": "2026-12-21",
+      "published_iso": "2026-12-21T09:00:00+08:00",
       "categories": [
         {
           "id": "general",
@@ -1704,22 +1704,22 @@
     {
       "name": "Google News 中海油财经/派息(简中)",
       "status": "ok",
-      "fetched": 11
+      "fetched": 13
     },
     {
       "name": "Google News 中海油油田/产量/油价(简中)",
       "status": "ok",
-      "fetched": 36
+      "fetched": 35
     },
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 43
+      "fetched": 42
     },
     {
       "name": "Google News 国际(EN)",
       "status": "ok",
-      "fetched": 29
+      "fetched": 28
     }
   ],
   "warnings": [],
@@ -1727,35 +1727,34 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-26 16:06 HKT",
-    "headline": "中海油收盘微跌，北水延续温和流出，联合挺进哈萨克斯坦项目",
+    "generated_at": "2026-12-26 16:10 HKT",
+    "headline": "中海油股价震荡收跌，北水近期呈现温和流出态势",
     "stance": "中性观察",
     "top_events": [
       {
         "title": "联袂挺进哈萨克斯坦油气勘探",
         "impact": "基本面",
-        "summary": "中海油与中石化、雪佛龙、壳牌等跨国能源巨头合作，加入哈萨克斯坦油气勘探开发 consortium。"
+        "summary": "中海油与中石化、雪佛龙、壳牌合作，共同参与哈萨克斯坦的油气勘探项目。"
       },
       {
-        "title": "北水延续温和流出与大额净卖出",
+        "title": "南向资金近期对港股持续流出",
         "impact": "资金催化",
-        "summary": "南向资金近5日净流出2.76亿港元，持股占比22.31%，盘面频现大手卖出动作。"
+        "summary": "北水持股占比22.31%，近5日净流向-2.76亿港元，近20日净流向-0.33亿港元，呈温和流出态势。"
       },
       {
-        "title": "实际控制人完成增持与内部人事调整",
+        "title": "高层人事变动及实际控制人增持",
         "impact": "基本面",
-        "summary": "港交所披露实际控制人已完成增持公司股份，同时赵春明升任中海油集团副总经理。"
+        "summary": "赵春明内部提拔升任中海油集团副总经理，且实际控制人近期已完成股份增持。"
       }
     ],
     "bull_points": [
-      "PE(TTM)维持7.66倍的估值水平",
-      "联合雪佛龙、壳牌等推进海外油气勘探拓展业务增量",
-      "实际控制人此前已完成股份增持展现信心"
+      "实际控制人近期已完成股份增持",
+      "联袂国际巨头挺进哈萨克斯坦拓展业务",
+      "PE(TTM)估值维持在7.66倍"
     ],
     "risk_points": [
-      "近5日及近20日南向资金呈持续温和流出态势",
-      "国内油价遭遇年内最后一次降价调整",
-      "盘面资金博弈加剧，不时出现大单净卖出记录"
+      "南向港股通近端资金呈温和流出态势",
+      "近期盘面出现大宗交易大手买卖与资金净流出扰动"
     ]
   },
   "alerts_detected": [],

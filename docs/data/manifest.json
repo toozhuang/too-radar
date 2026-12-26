@@ -7,8 +7,8 @@
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2026-12-26 16:06 HKT",
-  "updated_iso": "2026-12-26T16:06:13.502208+08:00",
+  "updated_at": "2026-12-26 16:10 HKT",
+  "updated_iso": "2026-12-26T16:10:26.252362+08:00",
   "benchmarks": [
     {
       "display_symbol": "HSI",
@@ -57,7 +57,7 @@
       "southbound_ratio_pct": 18.81,
       "southbound_5d_yi": 5.07,
       "southbound_trend": "北水温和流入",
-      "heat_score": 62,
+      "heat_score": 65,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
@@ -67,7 +67,7 @@
         "手机"
       ],
       "ai_status": "ready",
-      "ai_headline": "小米汽车销量表现强劲并加码电池链，资金温和流入支撑估值",
+      "ai_headline": "小米汽车2026年战绩居前并战略布局电池，股价温和上涨",
       "ai_stance": "偏多催化",
       "latest_filing": {
         "date": "2026-12-11",
@@ -76,7 +76,7 @@
       },
       "alerts_count": 0,
       "news_count": 60,
-      "updated_at": "2026-12-26 16:06 HKT",
+      "updated_at": "2026-12-26 16:10 HKT",
       "available_dates": [
         "2026-12-26",
         "2026-12-25"
@@ -114,7 +114,7 @@
         "南向资金"
       ],
       "ai_status": "ready",
-      "ai_headline": "金山软件股价窄幅调整，南向资金整体温和流出",
+      "ai_headline": "金山软件股价窄幅调整，南向资金近期呈现温和流出态势",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-04",
@@ -122,8 +122,8 @@
         "tag_label": "月度股本报表"
       },
       "alerts_count": 0,
-      "news_count": 11,
-      "updated_at": "2026-12-26 16:06 HKT",
+      "news_count": 10,
+      "updated_at": "2026-12-26 16:10 HKT",
       "available_dates": [
         "2026-12-26"
       ]
@@ -150,7 +150,7 @@
       "southbound_ratio_pct": 9.82,
       "southbound_5d_yi": -1.94,
       "southbound_trend": "北水温和流入",
-      "heat_score": 43,
+      "heat_score": 44,
       "heat_label": "常规关注",
       "heat_level": "normal",
       "hot_keywords": [
@@ -160,7 +160,7 @@
         "阿里云"
       ],
       "ai_status": "ready",
-      "ai_headline": "阿里巴巴港股震荡收平，南向资金温和流入，AI与业务整合持续推进",
+      "ai_headline": "阿里收报83.75港元，AI技术与B2B业务持续推进但面临证券诉讼与机构分歧",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-16",
@@ -169,7 +169,7 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-26 16:06 HKT",
+      "updated_at": "2026-12-26 16:10 HKT",
       "available_dates": [
         "2026-12-26"
       ]
@@ -196,18 +196,16 @@
       "southbound_ratio_pct": null,
       "southbound_5d_yi": null,
       "southbound_trend": null,
-      "heat_score": 58,
-      "heat_label": "升温活跃",
-      "heat_level": "warm",
+      "heat_score": 46,
+      "heat_label": "常规关注",
+      "heat_level": "normal",
       "hot_keywords": [
-        "刘强东",
-        "国补",
-        "京东物流",
-        "回购"
+        "回购",
+        "京东物流"
       ],
       "ai_status": "ready",
-      "ai_headline": "京东收盘微涨，年终奖政策发布及供应链布局持续推进",
-      "ai_stance": "偏多催化",
+      "ai_headline": "京东年终奖落地兼资金链调整，股价稳步震荡收盘",
+      "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-15",
         "title": "內幕消息 - JD.COM向CECONOMY AG作出公開退市收購要約",
@@ -215,7 +213,7 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-26 16:06 HKT",
+      "updated_at": "2026-12-26 16:10 HKT",
       "available_dates": [
         "2026-12-26"
       ]
@@ -250,7 +248,7 @@
         "增持"
       ],
       "ai_status": "ready",
-      "ai_headline": "中海油收盘微跌，北水延续温和流出，联合挺进哈萨克斯坦项目",
+      "ai_headline": "中海油股价震荡收跌，北水近期呈现温和流出态势",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-23",
@@ -259,7 +257,7 @@
       },
       "alerts_count": 0,
       "news_count": 29,
-      "updated_at": "2026-12-26 16:06 HKT",
+      "updated_at": "2026-12-26 16:10 HKT",
       "available_dates": [
         "2026-12-26"
       ]

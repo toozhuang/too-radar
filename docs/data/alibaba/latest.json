@@ -7,8 +7,8 @@
     "subtitle": "9988.HK 港股行情 · 阿里云与通义 AI · 电商与回购 · 披露易公告与北水",
     "accent": "#ea580c"
   },
-  "updated_at": "2026-12-26 16:06 HKT",
-  "updated_iso": "2026-12-26T16:06:13.502208+08:00",
+  "updated_at": "2026-12-26 16:10 HKT",
+  "updated_iso": "2026-12-26T16:10:26.252362+08:00",
   "date": "2026-12-26",
   "market": {
     "display_symbol": "9988.HK",
@@ -798,27 +798,27 @@
     "operating_cf_per_share": "0.8132"
   },
   "heat": {
-    "score": 43,
+    "score": 44,
     "level": "normal",
     "label": "常规关注",
     "components": {
-      "news_heat": 61,
+      "news_heat": 64,
       "volume_heat": 20,
       "catalyst_heat": 42
     },
     "news_metrics": {
       "count_24h": 5,
-      "count_48h": 21,
+      "count_48h": 22,
       "count_7d": 45,
       "avg_daily_7d": 6.4
     },
     "sentiment": {
       "positive": 5,
-      "neutral": 40,
-      "negative": 0,
+      "neutral": 39,
+      "negative": 1,
       "total": 45,
       "positive_pct": 11.1,
-      "negative_pct": 0.0,
+      "negative_pct": 2.2,
       "bias_label": "偏暖"
     },
     "daily_buzz": [
@@ -840,7 +840,7 @@
       {
         "date": "12-23",
         "full_date": "2026-12-23",
-        "count": 1
+        "count": 0
       },
       {
         "date": "12-24",
@@ -850,7 +850,7 @@
       {
         "date": "12-25",
         "full_date": "2026-12-25",
-        "count": 11
+        "count": 12
       },
       {
         "date": "12-26",
@@ -907,7 +907,7 @@
     "summary_lines": [
       "最新收盘 83.75 港元（-0.12%），成交额 16.56 亿港元，当日跑输恒生科技 0.93%。",
       "南向港股通合计持股 19.58 亿股（占总股本 9.82%），近 5 日估算净流向 -1.94 亿、近 20 日 +11.79 亿港元（北水温和流入）。",
-      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 43/100（常规关注），焦点集中在「AI、Qwen、天猫、阿里云」，舆情情绪偏暖。"
+      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 44/100（常规关注），焦点集中在「AI、Qwen、天猫、阿里云」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -1063,15 +1063,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "01c84bd158be",
-      "title": "Alibaba Group Holding Limited (BABA) Stock forecasts",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3F2QmczcnNjbmlWODV3T3pYZHdidkNFQ1BmaE1CRjdGLXE4VG1aeGdVdTJnTC1vZ011QUtTWG1IM1gzQXVnY3o4czBxWEo1VGNoWl9FdGxGREFoMzJEUzg3UmN3dWc4WEs0dGlBOXg1ekhFSVJhVnB0QjNOcWJLTVY0WDJvQVJocHpYLW55ZVE?oc=5",
-      "source": "Yahoo Finance Australia",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-26 00:57",
+      "id": "7d49d499a142",
+      "title": "监管风暴后的反思：阿里战略投入小气，下个五年能否逆风翻盘？",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kVERBWmVXRWJ4a1kxcXo1SVhRR0RiZ1VTN0pBMnhYeG4xamhyUE9NS2pxenN3UENTcEw5a1BKN1VUOUY3OW9zOGNVU2FaeGUyY1VDamlXQWE?oc=5",
+      "source": "Longbridge",
+      "feed_name": "Google News 阿里财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-26 03:33",
       "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T00:57:49+08:00",
+      "published_iso": "2026-12-26T03:33:22+08:00",
       "categories": [
         {
           "id": "general",
@@ -1081,9 +1081,11 @@
       "category_ids": [
         "general"
       ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
+      "sentiment": "negative",
+      "sentiment_label": "需关注风险",
+      "sentiment_signals": [
+        "监管"
+      ]
     },
     {
       "id": "5bd5c9fcf9a6",
@@ -1118,6 +1120,29 @@
       "published_at": "2026-12-25 12:52",
       "published_date": "2026-12-25",
       "published_iso": "2026-12-25T12:52:30+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "49fa9e133b13",
+      "title": "Alibaba Group Holding Limited (BABA) Stock forecasts",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaV9mZmJmWDR2OG9PUHlkX0Z2ZEtXV18tckZZTnZPUUZJbTZTcDhxWVdNbGZHQkotbVlyRVFRbE9UaXh3cGZzcDI2TWtqVU00ZDJhbkxibFQzVWQ5N1ZiZUd1YUt3cERlcFZJU0ZodmFsSTI3SVpYZUdEMWU1T3hwaTVsZXJhV3dkazltYTVqMm0?oc=5",
+      "source": "Yahoo Finance UK",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-25 11:55",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T11:55:41+08:00",
       "categories": [
         {
           "id": "general",
@@ -2044,29 +2069,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "e72e8a5235cb",
-      "title": "Leverage Shares -3x Short Alibaba (BABA) ETP Securities (SBA3.L) Seasonal returns chart",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Q0NtdXI5aDFrOHpSaTVVSjJna3VPa3FPMWQtWUFzNFdNV21xQTYyWFFuN19TTWpOWTg3eE5VcmdfdGQ1aTFGc1dJSTNpZUw3RTNpRE90REZZYy1jR1hkQUZlUDY?oc=5",
-      "source": "Yahoo Finance Australia",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-23 23:20",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T23:20:34+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
     }
   ],
   "feed_statuses": [
@@ -2093,7 +2095,7 @@
     {
       "name": "Google News 国际(EN)",
       "status": "ok",
-      "fetched": 62
+      "fetched": 59
     }
   ],
   "warnings": [],
@@ -2101,33 +2103,35 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-26 16:06 HKT",
-    "headline": "阿里巴巴港股震荡收平，南向资金温和流入，AI与业务整合持续推进",
+    "generated_at": "2026-12-26 16:10 HKT",
+    "headline": "阿里收报83.75港元，AI技术与B2B业务持续推进但面临证券诉讼与机构分歧",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "阿里B2B深化整合与阿里云业务动态",
+        "title": "阿里B2B深化1688与国际站打通，同时AI大模型及云业务持续迭代",
         "impact": "基本面",
-        "summary": "阿里B2B将进一步打通1688和阿里国际站；横琴影视城携手阿里云办AI视频课，同时阿里云相关服务进行迁移与更新。"
+        "summary": "阿里B2B将进一步打通1688和阿里国际站；多项AI动态显示Qwen音视频模型及大模型性价比与性能受关注，横琴影视城携阿里云办AI视频课，阿里云JVS Claw将于明年3月8日停止服务并迁移至QoderWake。"
       },
       {
-        "title": "南向资金温和流入与大宗交易动态",
+        "title": "南向资金温和流入，盘面出现大宗交易及期权活跃",
         "impact": "资金催化",
-        "summary": "南向港股通近20日净流向11.79亿港元，北水保持温和流入；盘面出现多笔大手买卖交易，12月25日收盘报83.75港元。"
+        "summary": "南向港股通近20日净流入11.79亿港元（近5日净流向-1.94亿），持股占比9.82%；盘面现多笔大手卖出，期权市场成交与未平仓合约维持一定规模。"
       },
       {
-        "title": "海外证券诉讼与机构评级分歧舆情",
+        "title": "海外面临证券欺诈集体诉讼及机构评级调整",
         "impact": "短期噪音",
-        "summary": "近期海外市场出现针对阿里巴巴的证券欺诈集体诉讼相关动态，同时有部分机构调整目标价及评级，引发市场关注。"
+        "summary": "阿里巴巴近期面临多起美国证券欺诈集体诉讼及相关律所投资者征集；同时有机构调整评级并下调目标价，市场对战略投入与核心电商板块存在分歧。"
       }
     ],
     "bull_points": [
-      "南向港股通近20日净流入11.79亿港元，北水持续温和流入",
-      "持续推进AI大模型与各项业务深度融合，多项评测及应用受到市场关注"
+      "南向资金近20日维持11.79亿港元温和流入",
+      "B2B业务进一步打通1688与阿里国际站",
+      "Qwen系列大模型及云端AI应用持续迭代推进"
     ],
     "risk_points": [
-      "近期海外面临证券集体诉讼及相关合规审查压力",
-      "部分海外机构近期下调评级及目标价，市场存在分歧"
+      "海外面临多起针对阿里巴巴的证券欺诈集体诉讼",
+      "部分机构下调目标价并对电商与云业务增长产生分歧",
+      "盘面出现数笔大手卖出成交"
     ]
   },
   "alerts_detected": [],
