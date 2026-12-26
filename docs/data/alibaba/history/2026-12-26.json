@@ -1,0 +1,2134 @@
+{
+  "topic": {
+    "id": "alibaba",
+    "name": "阿里巴巴",
+    "short_name": "阿里 9988",
+    "role": "核心关注",
+    "subtitle": "9988.HK 港股行情 · 阿里云与通义 AI · 电商与回购 · 披露易公告与北水",
+    "accent": "#ea580c"
+  },
+  "updated_at": "2026-12-26 16:06 HKT",
+  "updated_iso": "2026-12-26T16:06:13.502208+08:00",
+  "date": "2026-12-26",
+  "market": {
+    "display_symbol": "9988.HK",
+    "currency": "HKD",
+    "quote": {
+      "symbol": "hk09988",
+      "name": "阿里巴巴-W",
+      "code": "09988",
+      "price": 83.75,
+      "prev_close": 83.85,
+      "open": 83.5,
+      "high": 83.9,
+      "low": 82.7,
+      "change": -0.1,
+      "change_pct": -0.12,
+      "volume": 19867786.0,
+      "turnover_hkd": 1655959517.85,
+      "turnover_yi": 16.56,
+      "pe_ttm": 14.22,
+      "amplitude_pct": 1.43,
+      "float_cap_yi": 16679.7849,
+      "market_cap_yi": 16679.7849,
+      "english_name": "BABA-W",
+      "high_52w": 173.173,
+      "low_52w": 79.5,
+      "position_52w_pct": 4.5,
+      "drawdown_52w_pct": -51.64,
+      "quote_time": "2026-12-24 11:59:59"
+    },
+    "returns": {
+      "d5_pct": 2.13,
+      "d20_pct": 1.52,
+      "d60_pct": -21.44
+    },
+    "turnover": {
+      "latest_yi": 16.56,
+      "avg_5d_yi": 52.25,
+      "avg_20d_yi": 55.92,
+      "ratio_5d": 0.32,
+      "ratio_20d": 0.3
+    },
+    "benchmarks": [
+      {
+        "symbol": "hkHSI",
+        "display_symbol": "HSI",
+        "name": "恒生指数",
+        "price": 22697.41,
+        "change": 103.92,
+        "change_pct": 0.46,
+        "return_5d_pct": 3.77,
+        "return_20d_pct": 2.12,
+        "alpha_1d_pct": -0.58,
+        "alpha_5d_pct": -1.64,
+        "alpha_20d_pct": -0.6
+      },
+      {
+        "symbol": "hkHSTECH",
+        "display_symbol": "HSTECH",
+        "name": "恒生科技",
+        "price": 3621.78,
+        "change": 29.2,
+        "change_pct": 0.81,
+        "return_5d_pct": 1.91,
+        "return_20d_pct": 5.98,
+        "alpha_1d_pct": -0.93,
+        "alpha_5d_pct": 0.22,
+        "alpha_20d_pct": -4.46
+      }
+    ],
+    "buybacks_30d": {
+      "window_trading_days": 30,
+      "count": 0,
+      "total_shares_wan": 0.0,
+      "total_amount_hkd_yi": 0.0,
+      "weighted_avg_price": null,
+      "vs_current_pct": null,
+      "latest_date": null,
+      "items": []
+    },
+    "buybacks_60d": {
+      "window_trading_days": 60,
+      "count": 0,
+      "total_shares_wan": 0.0,
+      "total_amount_hkd_yi": 0.0,
+      "weighted_avg_price": null,
+      "vs_current_pct": null,
+      "latest_date": null,
+      "items": []
+    },
+    "kline_30d": [
+      {
+        "date": "2026-11-13",
+        "open": 93.35,
+        "close": 90.55,
+        "high": 94.45,
+        "low": 89.6,
+        "volume": 158411438.0,
+        "turnover_yi": 144.87,
+        "change_pct": -3.46,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-16",
+        "open": 90.8,
+        "close": 90.15,
+        "high": 92.1,
+        "low": 89.8,
+        "volume": 84373552.0,
+        "turnover_yi": 76.66,
+        "change_pct": -0.44,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-17",
+        "open": 87.2,
+        "close": 85.45,
+        "high": 88.2,
+        "low": 85.1,
+        "volume": 173850688.0,
+        "turnover_yi": 149.4,
+        "change_pct": -5.21,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-18",
+        "open": 85.5,
+        "close": 85.25,
+        "high": 86.0,
+        "low": 84.25,
+        "volume": 91692021.0,
+        "turnover_yi": 78.0,
+        "change_pct": -0.23,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-19",
+        "open": 82.25,
+        "close": 80.55,
+        "high": 82.5,
+        "low": 80.2,
+        "volume": 150956784.0,
+        "turnover_yi": 121.99,
+        "change_pct": -5.51,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-20",
+        "open": 81.3,
+        "close": 83.35,
+        "high": 84.2,
+        "low": 80.95,
+        "volume": 146982180.0,
+        "turnover_yi": 121.88,
+        "change_pct": 3.48,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-23",
+        "open": 80.85,
+        "close": 83.05,
+        "high": 83.75,
+        "low": 79.5,
+        "volume": 139222187.0,
+        "turnover_yi": 113.99,
+        "change_pct": -0.36,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-24",
+        "open": 86.6,
+        "close": 82.2,
+        "high": 86.75,
+        "low": 81.65,
+        "volume": 107061827.0,
+        "turnover_yi": 89.17,
+        "change_pct": -1.02,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-25",
+        "open": 82.65,
+        "close": 81.2,
+        "high": 84.85,
+        "low": 80.95,
+        "volume": 89309568.0,
+        "turnover_yi": 73.72,
+        "change_pct": -1.22,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-26",
+        "open": 83.65,
+        "close": 82.5,
+        "high": 85.1,
+        "low": 82.5,
+        "volume": 82927901.0,
+        "turnover_yi": 69.28,
+        "change_pct": 1.6,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-27",
+        "open": 82.7,
+        "close": 88.3,
+        "high": 88.75,
+        "low": 82.7,
+        "volume": 120316826.0,
+        "turnover_yi": 104.65,
+        "change_pct": 7.03,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-30",
+        "open": 88.8,
+        "close": 89.0,
+        "high": 89.3,
+        "low": 85.7,
+        "volume": 161796692.0,
+        "turnover_yi": 143.0,
+        "change_pct": 0.79,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-01",
+        "open": 86.35,
+        "close": 87.35,
+        "high": 87.4,
+        "low": 85.4,
+        "volume": 69480918.0,
+        "turnover_yi": 60.63,
+        "change_pct": -1.85,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-02",
+        "open": 86.25,
+        "close": 86.7,
+        "high": 87.9,
+        "low": 85.7,
+        "volume": 47023808.0,
+        "turnover_yi": 40.77,
+        "change_pct": -0.74,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-03",
+        "open": 87.05,
+        "close": 86.2,
+        "high": 87.1,
+        "low": 85.25,
+        "volume": 44001389.0,
+        "turnover_yi": 37.88,
+        "change_pct": -0.58,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-04",
+        "open": 85.3,
+        "close": 83.75,
+        "high": 87.2,
+        "low": 83.25,
+        "volume": 87304518.0,
+        "turnover_yi": 73.56,
+        "change_pct": -2.84,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-07",
+        "open": 83.1,
+        "close": 84.55,
+        "high": 86.7,
+        "low": 83.05,
+        "volume": 53446619.0,
+        "turnover_yi": 45.06,
+        "change_pct": 0.96,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-08",
+        "open": 84.8,
+        "close": 85.8,
+        "high": 86.3,
+        "low": 83.5,
+        "volume": 47932349.0,
+        "turnover_yi": 40.96,
+        "change_pct": 1.48,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-09",
+        "open": 84.5,
+        "close": 85.8,
+        "high": 86.1,
+        "low": 84.1,
+        "volume": 39694730.0,
+        "turnover_yi": 33.91,
+        "change_pct": 0.0,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-10",
+        "open": 85.15,
+        "close": 85.3,
+        "high": 86.65,
+        "low": 84.75,
+        "volume": 45681884.0,
+        "turnover_yi": 39.1,
+        "change_pct": -0.58,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-11",
+        "open": 83.05,
+        "close": 84.4,
+        "high": 84.4,
+        "low": 82.5,
+        "volume": 61731566.0,
+        "turnover_yi": 51.65,
+        "change_pct": -1.06,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-14",
+        "open": 86.5,
+        "close": 85.2,
+        "high": 86.5,
+        "low": 84.8,
+        "volume": 34251718.0,
+        "turnover_yi": 29.29,
+        "change_pct": 0.95,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-15",
+        "open": 83.05,
+        "close": 83.75,
+        "high": 84.2,
+        "low": 83.0,
+        "volume": 35478427.0,
+        "turnover_yi": 29.66,
+        "change_pct": -1.7,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-16",
+        "open": 81.75,
+        "close": 82.1,
+        "high": 82.2,
+        "low": 80.3,
+        "volume": 70856836.0,
+        "turnover_yi": 57.7,
+        "change_pct": -1.97,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-17",
+        "open": 81.35,
+        "close": 82.0,
+        "high": 82.3,
+        "low": 81.2,
+        "volume": 39782292.0,
+        "turnover_yi": 32.51,
+        "change_pct": -0.12,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-18",
+        "open": 82.25,
+        "close": 81.45,
+        "high": 83.2,
+        "low": 80.55,
+        "volume": 81587442.0,
+        "turnover_yi": 66.41,
+        "change_pct": -0.67,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-21",
+        "open": 81.45,
+        "close": 84.45,
+        "high": 85.2,
+        "low": 81.45,
+        "volume": 76754214.0,
+        "turnover_yi": 64.5,
+        "change_pct": 3.68,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-22",
+        "open": 83.05,
+        "close": 81.5,
+        "high": 83.4,
+        "low": 81.2,
+        "volume": 55243541.0,
+        "turnover_yi": 45.38,
+        "change_pct": -3.49,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-23",
+        "open": 82.95,
+        "close": 83.85,
+        "high": 85.6,
+        "low": 82.7,
+        "volume": 62261522.0,
+        "turnover_yi": 52.45,
+        "change_pct": 2.88,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-24",
+        "open": 83.5,
+        "close": 83.75,
+        "high": 83.9,
+        "low": 82.7,
+        "volume": 19867786.0,
+        "turnover_yi": 16.56,
+        "change_pct": -0.12,
+        "buyback": null
+      }
+    ]
+  },
+  "southbound": {
+    "latest_date": "2026-12-24",
+    "total_shares_yi": 19.58,
+    "sh_shares_yi": 10.24,
+    "sz_shares_yi": 9.34,
+    "ratio_pct": 9.82,
+    "market_cap_yi": 1639.51,
+    "trend_label": "北水温和流入",
+    "trend_key": "inflow",
+    "flow_1d": {
+      "days": 1,
+      "net_shares_wan": 0.0,
+      "est_net_flow_yi": 0.0,
+      "ratio_delta_pct": 0.0
+    },
+    "flow_5d": {
+      "days": 5,
+      "net_shares_wan": -237.28,
+      "est_net_flow_yi": -1.94,
+      "ratio_delta_pct": -0.01
+    },
+    "flow_20d": {
+      "days": 20,
+      "net_shares_wan": 1381.32,
+      "est_net_flow_yi": 11.79,
+      "ratio_delta_pct": 0.06
+    },
+    "history": [
+      {
+        "date": "2026-11-13",
+        "total_shares_yi": 19.48,
+        "sh_shares_yi": 9.87,
+        "sz_shares_yi": 9.61,
+        "ratio_pct": 9.77,
+        "market_cap_yi": 1763.91,
+        "close_price": 90.55,
+        "net_shares_wan": 1099.68,
+        "est_net_flow_yi": 9.958
+      },
+      {
+        "date": "2026-11-16",
+        "total_shares_yi": 19.6,
+        "sh_shares_yi": 10.09,
+        "sz_shares_yi": 9.51,
+        "ratio_pct": 9.84,
+        "market_cap_yi": 1766.66,
+        "close_price": 90.15,
+        "net_shares_wan": 1169.81,
+        "est_net_flow_yi": 10.546
+      },
+      {
+        "date": "2026-11-17",
+        "total_shares_yi": 19.39,
+        "sh_shares_yi": 9.97,
+        "sz_shares_yi": 9.41,
+        "ratio_pct": 9.74,
+        "market_cap_yi": 1656.76,
+        "close_price": 85.45,
+        "net_shares_wan": -2082.32,
+        "est_net_flow_yi": -17.793
+      },
+      {
+        "date": "2026-11-18",
+        "total_shares_yi": 19.32,
+        "sh_shares_yi": 9.92,
+        "sz_shares_yi": 9.4,
+        "ratio_pct": 9.7,
+        "market_cap_yi": 1646.77,
+        "close_price": 85.25,
+        "net_shares_wan": -717.86,
+        "est_net_flow_yi": -6.12
+      },
+      {
+        "date": "2026-11-19",
+        "total_shares_yi": 19.14,
+        "sh_shares_yi": 9.79,
+        "sz_shares_yi": 9.34,
+        "ratio_pct": 9.61,
+        "market_cap_yi": 1541.37,
+        "close_price": 80.55,
+        "net_shares_wan": -1813.15,
+        "est_net_flow_yi": -14.605
+      },
+      {
+        "date": "2026-11-20",
+        "total_shares_yi": 19.17,
+        "sh_shares_yi": 9.87,
+        "sz_shares_yi": 9.31,
+        "ratio_pct": 9.62,
+        "market_cap_yi": 1598.14,
+        "close_price": 83.35,
+        "net_shares_wan": 382.75,
+        "est_net_flow_yi": 3.19
+      },
+      {
+        "date": "2026-11-23",
+        "total_shares_yi": 19.12,
+        "sh_shares_yi": 9.87,
+        "sz_shares_yi": 9.25,
+        "ratio_pct": 9.59,
+        "market_cap_yi": 1587.69,
+        "close_price": 83.05,
+        "net_shares_wan": -565.79,
+        "est_net_flow_yi": -4.699
+      },
+      {
+        "date": "2026-11-24",
+        "total_shares_yi": 19.19,
+        "sh_shares_yi": 9.94,
+        "sz_shares_yi": 9.25,
+        "ratio_pct": 9.63,
+        "market_cap_yi": 1577.71,
+        "close_price": 82.2,
+        "net_shares_wan": 762.19,
+        "est_net_flow_yi": 6.265
+      },
+      {
+        "date": "2026-11-25",
+        "total_shares_yi": 19.36,
+        "sh_shares_yi": 10.11,
+        "sz_shares_yi": 9.24,
+        "ratio_pct": 9.72,
+        "market_cap_yi": 1571.73,
+        "close_price": 81.2,
+        "net_shares_wan": 1627.64,
+        "est_net_flow_yi": 13.216
+      },
+      {
+        "date": "2026-11-26",
+        "total_shares_yi": 19.44,
+        "sh_shares_yi": 10.18,
+        "sz_shares_yi": 9.26,
+        "ratio_pct": 9.76,
+        "market_cap_yi": 1603.64,
+        "close_price": 82.5,
+        "net_shares_wan": 818.13,
+        "est_net_flow_yi": 6.75
+      },
+      {
+        "date": "2026-11-27",
+        "total_shares_yi": 19.39,
+        "sh_shares_yi": 10.15,
+        "sz_shares_yi": 9.24,
+        "ratio_pct": 9.74,
+        "market_cap_yi": 1712.54,
+        "close_price": 88.3,
+        "net_shares_wan": -435.4,
+        "est_net_flow_yi": -3.845
+      },
+      {
+        "date": "2026-11-30",
+        "total_shares_yi": 19.36,
+        "sh_shares_yi": 10.16,
+        "sz_shares_yi": 9.2,
+        "ratio_pct": 9.72,
+        "market_cap_yi": 1722.99,
+        "close_price": 89.0,
+        "net_shares_wan": -350.67,
+        "est_net_flow_yi": -3.121
+      },
+      {
+        "date": "2026-12-01",
+        "total_shares_yi": 19.51,
+        "sh_shares_yi": 10.26,
+        "sz_shares_yi": 9.25,
+        "ratio_pct": 9.79,
+        "market_cap_yi": 1703.81,
+        "close_price": 87.35,
+        "net_shares_wan": 1460.41,
+        "est_net_flow_yi": 12.757
+      },
+      {
+        "date": "2026-12-02",
+        "total_shares_yi": 19.52,
+        "sh_shares_yi": 10.29,
+        "sz_shares_yi": 9.23,
+        "ratio_pct": 9.79,
+        "market_cap_yi": 1691.98,
+        "close_price": 86.7,
+        "net_shares_wan": 98.27,
+        "est_net_flow_yi": 0.852
+      },
+      {
+        "date": "2026-12-03",
+        "total_shares_yi": 19.53,
+        "sh_shares_yi": 10.28,
+        "sz_shares_yi": 9.25,
+        "ratio_pct": 9.8,
+        "market_cap_yi": 1683.68,
+        "close_price": 86.2,
+        "net_shares_wan": 168.99,
+        "est_net_flow_yi": 1.457
+      },
+      {
+        "date": "2026-12-04",
+        "total_shares_yi": 19.52,
+        "sh_shares_yi": 10.28,
+        "sz_shares_yi": 9.24,
+        "ratio_pct": 9.8,
+        "market_cap_yi": 1634.77,
+        "close_price": 83.75,
+        "net_shares_wan": -126.06,
+        "est_net_flow_yi": -1.056
+      },
+      {
+        "date": "2026-12-07",
+        "total_shares_yi": 19.53,
+        "sh_shares_yi": 10.29,
+        "sz_shares_yi": 9.24,
+        "ratio_pct": 9.79,
+        "market_cap_yi": 1651.38,
+        "close_price": 84.55,
+        "net_shares_wan": 117.78,
+        "est_net_flow_yi": 0.996
+      },
+      {
+        "date": "2026-12-08",
+        "total_shares_yi": 19.54,
+        "sh_shares_yi": 10.3,
+        "sz_shares_yi": 9.23,
+        "ratio_pct": 9.8,
+        "market_cap_yi": 1676.31,
+        "close_price": 85.8,
+        "net_shares_wan": 59.74,
+        "est_net_flow_yi": 0.513
+      },
+      {
+        "date": "2026-12-09",
+        "total_shares_yi": 19.51,
+        "sh_shares_yi": 10.29,
+        "sz_shares_yi": 9.22,
+        "ratio_pct": 9.78,
+        "market_cap_yi": 1673.61,
+        "close_price": 85.8,
+        "net_shares_wan": -314.03,
+        "est_net_flow_yi": -2.694
+      },
+      {
+        "date": "2026-12-10",
+        "total_shares_yi": 19.56,
+        "sh_shares_yi": 10.3,
+        "sz_shares_yi": 9.26,
+        "ratio_pct": 9.81,
+        "market_cap_yi": 1668.05,
+        "close_price": 85.3,
+        "net_shares_wan": 491.68,
+        "est_net_flow_yi": 4.194
+      },
+      {
+        "date": "2026-12-11",
+        "total_shares_yi": 19.52,
+        "sh_shares_yi": 10.27,
+        "sz_shares_yi": 9.25,
+        "ratio_pct": 9.79,
+        "market_cap_yi": 1647.73,
+        "close_price": 84.4,
+        "net_shares_wan": -323.22,
+        "est_net_flow_yi": -2.728
+      },
+      {
+        "date": "2026-12-14",
+        "total_shares_yi": 19.51,
+        "sh_shares_yi": 10.27,
+        "sz_shares_yi": 9.25,
+        "ratio_pct": 9.79,
+        "market_cap_yi": 1662.39,
+        "close_price": 85.2,
+        "net_shares_wan": -111.77,
+        "est_net_flow_yi": -0.952
+      },
+      {
+        "date": "2026-12-15",
+        "total_shares_yi": 19.58,
+        "sh_shares_yi": 10.25,
+        "sz_shares_yi": 9.33,
+        "ratio_pct": 9.82,
+        "market_cap_yi": 1640.09,
+        "close_price": 83.75,
+        "net_shares_wan": 714.62,
+        "est_net_flow_yi": 5.985
+      },
+      {
+        "date": "2026-12-16",
+        "total_shares_yi": 19.59,
+        "sh_shares_yi": 10.27,
+        "sz_shares_yi": 9.33,
+        "ratio_pct": 9.83,
+        "market_cap_yi": 1608.67,
+        "close_price": 82.1,
+        "net_shares_wan": 108.76,
+        "est_net_flow_yi": 0.893
+      },
+      {
+        "date": "2026-12-17",
+        "total_shares_yi": 19.6,
+        "sh_shares_yi": 10.27,
+        "sz_shares_yi": 9.33,
+        "ratio_pct": 9.83,
+        "market_cap_yi": 1607.19,
+        "close_price": 82.0,
+        "net_shares_wan": 59.5,
+        "est_net_flow_yi": 0.488
+      },
+      {
+        "date": "2026-12-18",
+        "total_shares_yi": 19.57,
+        "sh_shares_yi": 10.22,
+        "sz_shares_yi": 9.35,
+        "ratio_pct": 9.82,
+        "market_cap_yi": 1594.26,
+        "close_price": 81.45,
+        "net_shares_wan": -264.11,
+        "est_net_flow_yi": -2.151
+      },
+      {
+        "date": "2026-12-21",
+        "total_shares_yi": 19.57,
+        "sh_shares_yi": 10.23,
+        "sz_shares_yi": 9.34,
+        "ratio_pct": 9.82,
+        "market_cap_yi": 1652.73,
+        "close_price": 84.45,
+        "net_shares_wan": -30.28,
+        "est_net_flow_yi": -0.256
+      },
+      {
+        "date": "2026-12-22",
+        "total_shares_yi": 19.58,
+        "sh_shares_yi": 10.24,
+        "sz_shares_yi": 9.34,
+        "ratio_pct": 9.82,
+        "market_cap_yi": 1595.53,
+        "close_price": 81.5,
+        "net_shares_wan": 66.17,
+        "est_net_flow_yi": 0.539
+      },
+      {
+        "date": "2026-12-23",
+        "total_shares_yi": 19.58,
+        "sh_shares_yi": 10.24,
+        "sz_shares_yi": 9.34,
+        "ratio_pct": 9.82,
+        "market_cap_yi": 1641.47,
+        "close_price": 83.85,
+        "net_shares_wan": -9.06,
+        "est_net_flow_yi": -0.076
+      },
+      {
+        "date": "2026-12-24",
+        "total_shares_yi": 19.58,
+        "sh_shares_yi": 10.24,
+        "sz_shares_yi": 9.34,
+        "ratio_pct": 9.82,
+        "market_cap_yi": 1639.51,
+        "close_price": 83.75,
+        "net_shares_wan": 0.0,
+        "est_net_flow_yi": 0.0
+      }
+    ]
+  },
+  "fundamentals": {
+    "report_note": "相关数据根据2026半年报计算所得，股本数据取最新披露数据，周息率根据最近一年累计股息计算所得",
+    "eps_rmb": "3.9700",
+    "bps_rmb": "24.8907",
+    "operating_cf_per_share": "0.8132"
+  },
+  "heat": {
+    "score": 43,
+    "level": "normal",
+    "label": "常规关注",
+    "components": {
+      "news_heat": 61,
+      "volume_heat": 20,
+      "catalyst_heat": 42
+    },
+    "news_metrics": {
+      "count_24h": 5,
+      "count_48h": 21,
+      "count_7d": 45,
+      "avg_daily_7d": 6.4
+    },
+    "sentiment": {
+      "positive": 5,
+      "neutral": 40,
+      "negative": 0,
+      "total": 45,
+      "positive_pct": 11.1,
+      "negative_pct": 0.0,
+      "bias_label": "偏暖"
+    },
+    "daily_buzz": [
+      {
+        "date": "12-20",
+        "full_date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "12-21",
+        "full_date": "2026-12-21",
+        "count": 0
+      },
+      {
+        "date": "12-22",
+        "full_date": "2026-12-22",
+        "count": 0
+      },
+      {
+        "date": "12-23",
+        "full_date": "2026-12-23",
+        "count": 1
+      },
+      {
+        "date": "12-24",
+        "full_date": "2026-12-24",
+        "count": 29
+      },
+      {
+        "date": "12-25",
+        "full_date": "2026-12-25",
+        "count": 11
+      },
+      {
+        "date": "12-26",
+        "full_date": "2026-12-26",
+        "count": 4
+      }
+    ],
+    "hot_keywords": [
+      {
+        "keyword": "AI",
+        "count": 5
+      },
+      {
+        "keyword": "Qwen",
+        "count": 4
+      },
+      {
+        "keyword": "天猫",
+        "count": 2
+      },
+      {
+        "keyword": "阿里云",
+        "count": 1
+      }
+    ],
+    "analyst_signals": [],
+    "category_counts": [
+      {
+        "id": "cloud_ai",
+        "label": "阿里云与AI",
+        "count": 11
+      },
+      {
+        "id": "ecommerce",
+        "label": "电商与零售",
+        "count": 2
+      },
+      {
+        "id": "buyback_earnings",
+        "label": "回购与财报",
+        "count": 8
+      },
+      {
+        "id": "analyst_rating",
+        "label": "大行研报",
+        "count": 5
+      },
+      {
+        "id": "general",
+        "label": "其他动态",
+        "count": 25
+      }
+    ],
+    "summary_lines": [
+      "最新收盘 83.75 港元（-0.12%），成交额 16.56 亿港元，当日跑输恒生科技 0.93%。",
+      "南向港股通合计持股 19.58 亿股（占总股本 9.82%），近 5 日估算净流向 -1.94 亿、近 20 日 +11.79 亿港元（北水温和流入）。",
+      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 43/100（常规关注），焦点集中在「AI、Qwen、天猫、阿里云」，舆情情绪偏暖。"
+    ]
+  },
+  "filings": [
+    {
+      "id": "12456326",
+      "title": "董事會提名及公司治理委員會章程",
+      "published_at": "2026-12-16 18:10",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "199KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600826_c.pdf"
+    },
+    {
+      "id": "12456296",
+      "title": "董事會薪酬委員會章程",
+      "published_at": "2026-12-16 18:06",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "213KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600796_c.pdf"
+    },
+    {
+      "id": "12456256",
+      "title": "董事會審計委員會章程",
+      "published_at": "2026-12-16 18:00",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "256KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600756_c.pdf"
+    },
+    {
+      "id": "12443130",
+      "title": "截至2026年11月30日止月份之股份發行人的證券變動月報表",
+      "published_at": "2026-12-04 18:00",
+      "tag": "monthly",
+      "tag_label": "月度股本报表",
+      "file_type": "PDF",
+      "file_size": "158KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120401547_c.pdf"
+    },
+    {
+      "id": "12435861",
+      "title": "2027 財務年度中期報告",
+      "published_at": "2026-12-01 19:21",
+      "tag": "earnings",
+      "tag_label": "业绩与财报",
+      "file_type": "PDF",
+      "file_size": "615KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103240_c.pdf"
+    },
+    {
+      "id": "12422379",
+      "title": "公告\n根據2024年計劃授出獎勵",
+      "published_at": "2026-11-23 18:32",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "187KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301153_c.pdf"
+    },
+    {
+      "id": "12418764",
+      "title": "2026年九月底止季度業績及截至2026年9月30日止六個月中期業績公告",
+      "published_at": "2026-11-19 18:16",
+      "tag": "earnings",
+      "tag_label": "业绩与财报",
+      "file_type": "PDF",
+      "file_size": "1MB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1119/2026111900874_c.pdf"
+    },
+    {
+      "id": "12415002",
+      "title": "發行人剛在本網站英文版面發布一項公告，相應中文版本或會／或不會在本版面發布。",
+      "published_at": "2026-11-16 22:34",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "HTM",
+      "file_size": "1KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111601636_c.htm"
+    }
+  ],
+  "news": [
+    {
+      "id": "640ce7b595ae",
+      "title": "阿里B2B将进一步打通1688和阿里国际站",
+      "url": "https://finance.eastmoney.com/a/202612263964913110.html",
+      "source": "东方财富网",
+      "feed_name": "东方财富港股核心资讯",
+      "lang": "zh-CN",
+      "published_at": "2026-12-26 11:11",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T11:11:50+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "f586c3bc47ca",
+      "title": "橫琴影視城夥阿里雲 辦AI視頻課",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iRXhTaWpucktmN0V6R2JrVHc2UTZ0OWI2SVBkSzBJSzljTjU4VUZHVkRtYlpCTVFKaTFieHU3MW01dUNNam8xbk4tUVZNZ19Cbnpqb3RpVks1ckotTmxrcERWWWF3d0Iw?oc=5",
+      "source": "澳門日報",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-26 04:18",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T04:18:30+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "c3d233873838",
+      "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
+      "source": "shattered.io",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-26 04:17",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T04:17:34+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "01c84bd158be",
+      "title": "Alibaba Group Holding Limited (BABA) Stock forecasts",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3F2QmczcnNjbmlWODV3T3pYZHdidkNFQ1BmaE1CRjdGLXE4VG1aeGdVdTJnTC1vZ011QUtTWG1IM1gzQXVnY3o4czBxWEo1VGNoWl9FdGxGREFoMzJEUzg3UmN3dWc4WEs0dGlBOXg1ekhFSVJhVnB0QjNOcWJLTVY0WDJvQVJocHpYLW55ZVE?oc=5",
+      "source": "Yahoo Finance Australia",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-26 00:57",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T00:57:49+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "5bd5c9fcf9a6",
+      "title": "Seedance 2.6 對比 Alibaba Wan 2.7：多花 4.1 倍的價格，換來 207 Elo",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LWE1wakpBYUJDaWFKZUlXVWtpQ096enJUYTdWSGZIYThJYmVMNmV5ZTNra0tHcUY4QXo2QWNlaThFX0tWbEFOT2VFV1MxZDh4ZTdGMS1fQjh3V1JUbzJCTlFCZ0wwcy14aFp5YUJyZndXTEtfWUZN?oc=5",
+      "source": "OrcaRouter",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-25 16:38",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T16:38:58+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "e1303bd825de",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出88.96萬股，成交價$83.75，涉資7.45千萬",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrdElMY29ZYTRtanA1MWRicXdJb0d5WnJmR3lESHRoaDhMM2V2ekFvb1ZGRHRQSW45VlhhdGZpU0hOdnNEdWpheExwTTFtTVFwODVHWUZuX1RMT0E2MGlLdXVIRnNTbWNSOEtvSWVKcHk?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-25 12:52",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T12:52:30+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "1d4b4950d3ff",
+      "title": "阿里云JVS Claw将于明年3月8日全面停止服务，用户迁移至QoderWake",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CVFlra3dFZFV1d0p3RmgydEs4YWwxNjYzajdPVTljRmwwalg0SU9IVUd3SUhMZWxsejJHaUxRTGMxWTBMX096Wk1vTG9hSWFrQktMemlrNlQtTjhRNFZhajBXNmowUQ?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-25 10:28",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T10:28:47+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "1b25e457a0b6",
+      "title": "Alibaba Cloud's JVS Claw to End Service on March 8, 2027, as Users Migrate to QoderWake",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX19CdVA3UHp6LXJvUjZaY2wxZTlHcVZoNjk1VDRKVFU4UDZCTWtPRzVTTXpqc1htdnc0YlFWbW8wTGFfOXdjcDc0SVdKLTdDWUxzazVDT2kwQWh2T0pSUXNTdEpSSHo4ZHN0STlnd0hEeDlVVDlUMmtYWTlfR2xVXzNpdEJWaWhTWHdpVFRJbWRhSXdCZjRrMmlpc1FISE5oNExSV2dYeHpDTktLMWRVLTZmcUtxWG1Cdm1nOW9TaGFtSmh6Y0I3anZiTWJtWG9FUXc3dE1RM3dUSFE5akhwaw?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-25 10:20",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T10:20:21+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "f4b86ac6cc21",
+      "title": "Alibaba’s Qwen Audio 3.1 Realtime Flash scores 84.7 on Artificial Analysis speech index",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hMjNMd2pkMm0xQXJpLTRMWFh5bDE1ZmNvcHlyVkphS0Frcy0wWklhVGdNU28zUWVJSnpua3BFMFVKQl8ycHE1dzE0S1paN05hUzBZeTdqLXVnaVRaU19FaTVWSzlONTBGMWFGX2NBR18?oc=5",
+      "source": "Crypto Briefing",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-25 09:07",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T09:07:36+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ad5a095483a2",
+      "title": "Alibaba Group Holding (BABA) Up 0.2% and Still Undervalued",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjFtZzBobTdjVWxmQkd6TDFINFlzdVlYYWFRN0NmbkJIcFFWSTMzbEh2U0tULURyYk9XdUdmXzhQNjdPX3VHbzAwQlhjdklLUlZVelF6N0g1TWJHVlZYVkZvWGdQTC1TWlpNVXNyWUxLT2JNUW5DeTJfd05KLUtwbDhXbkNNdUJEQjhnVTNJdGdoYWdhU294UA?oc=5",
+      "source": "GuruFocus",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-25 07:56",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T07:56:33+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "b3d7033cd81f",
+      "title": "阿里巴巴期權聚焦：12月24日成交6.92萬張，未平倉合約為210.18萬張",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTERMdFlmTTRSVzlkZW9ROTV0b1pZd1UzOVhvOGVMVzlUa1BHNWNPWFVmS1UyWk5IbW1hY2RsMFk1eV9URVV3Si1YSmk2RGlGVFBXUUdqVGxaNmwzeDN0amppa2FZWDE2ZVpHamdrT2N0VDVsV0tBMUVvUEN2Mk1Ya0pjaFJ1RnA4eEZmZlBMcE54Y2VmT2dONE5wamc0TUZfajV3TzNnSQ?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-25 05:30",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T05:30:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "fc12bf30d977",
+      "title": "Alibaba Group Holding Limited (0HCI.L) 股價、新聞、報價和記錄",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RUjQwZjJncjJMeTJVTEdVR3hsN0RZcmYwbV9BaEc2emY5dEs4WUlsYlhkMFlIOFZERUg4bkVYWm85Yll2RXloYUd1bkxvVGZuWk5BNw?oc=5",
+      "source": "Yahoo 財經",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-25 04:49",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T04:49:15+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "e6cbce200b59",
+      "title": "Trump’s Team Extends the China Trade Truce to July 10, 2027. That’s Six More Months of Relief for PDD and Alibaba",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNXZIdEJaaFVITkJUazRrZEJ4VVVZVUpwTzdDSTV2NFZhTk95UEFTNlBidW15QmhWSU9lTkRlOE9GNmN3LWhQdDliOGg0aFVKdHptUU5NS2c2c0dnd3ZHUUE2NGJNTkV1ajhRUC1JaXFyUWJXVlFHX3R1ZExaUFhlMlNjWDZtbERGd1ZpVkItd0trcnl3dFJnR0tNQVBKMU9ucVZTQmxjWE03YTZjOXlVTDVzakpQMV9jdlQ5WGdNRHpPSGFfdmZHMkFnX00zNXBWVVJXTw?oc=5",
+      "source": "TIKR.com",
+      "feed_name": "Google News 阿里财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-25 02:35",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T02:35:13+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "525cd5312114",
+      "title": "A securities class action against Alibaba adds ...",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOGNVZGE5Zzg0d2s2NkFRRnB1djFKN0ZsUmltaENqRWlGdXZYUWdsbklaTGg5cWNlNFJzaEJINktvZ1MzMnV6RGUwOFFtMTB0ZlBqSXlYWVBCWjJiSTdEMmdDS3d3eU9GckhjWDhnRkFNREEydndiMnB3bDR1RDdhdklWVkZabzNkWXQxRUlNanVJejA?oc=5",
+      "source": "Pluang",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-25 02:24",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T02:24:57+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "d8ee494a3341",
+      "title": "Alibaba Group Holding (BABA) Scrutinized Over Reported Links to Megaspeed, Hagens Berman Invites Investors Who Suffered Over $1 Million in Losses to Contact its Attorneys Regarding the Case and January 19, 2027 Lead Plaintiff Deadline",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQVXZ0YU9HMFY1WFhMdzJHT0FqVjd6YVVNeWJrTVFLZEJUQV91NXhRWWVJclN2aDFnRGtPZUpjLTB3VkhVcURVQjRCUDFGNkpoay1kSE1DRFdWSjVyX3BkZzZST1lBaUxZdTNoYlE0bjVPZnRXbFBCTTcwSDlxWjBTdXNJRG14S1JmckFyQTB3eUtVdmZWMWI0UVhvYXhCbGZZYXoyWWQ1T2FueHkwUzc3aUQ5NnEzSzNlaHVvS2ZTc200R3FyZXRvT1JvT2dkbkpDZmQyck9Ic29IN1dqN1pNNnVxVkpLalV0bUdJVmZHa19tNHZ2d1JscXVEZVhETHZLSlF2RV9RcWVzRXF3b0FETGFRWlJHRzFzRnMweWtQYTlXTlpvSzRBbloyU2c3dXliRjBkdFRaOTQ3V1d3alhWWWo3OUdXdkg5MXhCTlk1aUloNF9PMm8wRnl4c2FxMkp2bFk0QlZ6ZTFiZjd0WElwS0hn?oc=5",
+      "source": "GlobeNewswire",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-25 02:03",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T02:03:54+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "0a88aa05437e",
+      "title": "Alibaba faces a securities fraud class-action l...",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNEdnanc3Yk05LUpzT3dLQTI0Z3E5Z0p6UjFnT0dNNkFDQ2VtaEFicHJHbi1JR0ViNjJUZnNjamQwajdtN2QyQjlkWWdnVEotSzdaZ2tvZ2xPWHdBbURta0ZZUHRwejZvSmpCVzQ5V2lKblRXZVY2bmxsMl8yMXZnTmc4eU1ROHdod0E?oc=5",
+      "source": "Pluang",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 23:14",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T23:14:15+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "e54dbeabf4c5",
+      "title": "Testing Meta Muse Glimmer 1.5 30B vs Alibaba Qwen 4 35B on Code",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lVVZBSlQ3dzBXNHdIakIxUXUtZjgzV215SkIzNEUyMTBuNVp4SUF6MllJeWxwbVFrQS1tVmM3OXVyMGdHMm1jcTNLSGZES0h4RGV1ZEZneUVIcGtzU0dpSzdxN1VHRzJWbnlQUmtOTDY?oc=5",
+      "source": "Geeky Gadgets",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 23:04",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T23:04:14+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "779813a9031b",
+      "title": "BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTmQ2YnhyYURBX2YyTThIQkItcmFaY3BwYjBPT3ZBUFE5MFNsRU11bUVUeFloY2dERnRKemR4WThPZHJnaTlONlc4cnJBbWQzVFREMTVmX1pHSHltUXFVTXNyWFBTcmdHcUlvZmd5cTFkRndDNUtPMTVLTUFCRlpWbWw0WE1LX2Nwa3RZMW1UaWNValN0N3lEMlhTdFRISnhaUjAzMllxd2ZjcVJYRVNYcUY5Y3QyTGtzdkVQWmJjYU1KOERWRklTMVJ4djRDaW5TOF9yc2dXREE0cDdZSl9ESkswU1lEWFV4ZnJvbWRIdjBTZzQwczdOb2tiTUR0aHdIZGJhY0VMU3ZEbjA?oc=5",
+      "source": "GlobeNewswire",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 22:51",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T22:51:01+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "410405d8e3bc",
+      "title": "Alibaba Doubles Down on the Second Half of AI: Beyond the 380 Billion Yuan Investment, Qwen Shifts Focus to \"Getting Things Done\"",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14VnZlT1hQaXNEdThMTDBFWlFNekQxazNxQ21KU0ZFV1BxdUw4TEZNOVBCbGhJT3d3eGMwUHJ3VXVOaVVXV3o2NkFCajk5b2xvS01fWU5sTzZvVXJKZ0hmUTB4LXI0ZzByZkoxNWFFN1lFdjM4QWc?oc=5",
+      "source": "BigGo Finance",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 22:35",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T22:35:00+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "bf1934ce57fe",
+      "title": "Brokers Suggest Investing in Alibaba (BABA): Read This Before Placing a Bet",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNamVvRExneVl2blZVN3pTcUwwTVFOZHlCZnV1NGJrVldkN25WRjF0cFVPQmloZjVoSU5MSlFVX21TM18xYjEwYWk4OVlmNnNiNVQzc3FldVQ3dXB0eHg0R1JvTDJhZzQ0TFFxUF95a3FaVU4xRmF1Wms5WjllQWIzYndLMzY1QzM4NnR1ZGJENW1QR3RuNm1tdHBGMU5xaXgyU2pFWURR?oc=5",
+      "source": "Yahoo Finance",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 21:30",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T21:30:03+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "1752d5fe8168",
+      "title": "A class action alleges Alibaba misled investors...",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOTJOUF9wdUJjODd3ejQ4dHQzNTY2NEc0NGJVYmhDV2NhRURlRUJFZjJ5N3FGeVdvd1B3bzVwRmI1QnJBZDZza3hTeHRpdjE1OFM3U19TQ0pEN20tR0tON3VOR1VxWGltNjFrbjljYms2MFlZOE5TSWVMbFNPTDZ0MVNNTEltbEp2OVlvU2djb1VqTDBsNHBDaTMyM29DeDRkaGlLanFR?oc=5",
+      "source": "Pluang",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 20:07",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T20:07:14+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "a95513aa07e9",
+      "title": "Key facts: Alibaba outflows persist; cloud rises, e-commerce falls; Arete downgrades, targets cut",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0lvWjEyU0hQX1ZRX09CSWlHOUExaEVzY204eFhIcEF0SnFuZzBueWx0T0w5VUNIRGtyTk1UVENHa1c5dXRsVzJ2ekNtMjJvdVRvSmhKSWYzY2lDaTV5WGh3a2lZNDFmTjBrX09HcktYSEtWRWk3TE9ScW9jY1RvQmRQNFc4YlhkS3JTZnVLMjhtQlVZMlZKNHJkSG5VTVQ1NkptcnNQMThaNW01RVRGMmtRNloyY0FieUhVRHgta3VibHNsM3pEN19wcURyNTkzMmF5aEgyWHR5dGhzaHVMYjJZcXYyNlJP?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 16:00",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T16:00:00+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "1ab60c4b75b4",
+      "title": "Datos clave: Persisten las salidas de efectivo de Alibaba; crece la nube, cae el comercio electrónico y Arete rebaja su recomendación mientras se reducen los precios objetivo",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZYzRsajZXYXFhVVpTTThZVTAydWhWa1lJcWJGeHJYRWtxa1ZHRHpDR0hINF8wdm5pblVvZmlMUk5uTHhoc3JFWGU4OGxXU2ZHUTJ3QzlXcDdUMVFYUktFNll0NHNjdDh6Y19sUg?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 16:00",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T16:00:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "b117a8b33e9d",
+      "title": "总经理空缺22个月后，“中国锅王”宣布：天猫前总裁靖捷担任公司总经理！股价今年涨超30%",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jaXNMakFVTXlFTXdMc3FRTFZfR3U2TjBBeFdfcXBZYjBVb0Y2Z1o0UVgxYjV1Z3FJUlpyX0pwV3Nqa3JfcUpYcVhhOXp0ODhPSWREaGRNeXNCUnRuV3VmMmNlYm8zZw?oc=5",
+      "source": "每日经济新闻",
+      "feed_name": "Google News 阿里财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 14:56",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T14:56:00+08:00",
+      "categories": [
+        {
+          "id": "ecommerce",
+          "label": "电商与零售"
+        },
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        }
+      ],
+      "category_ids": [
+        "ecommerce",
+        "buyback_earnings"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "bf4fd2996215",
+      "title": "急救中国业务 传LV破例登天猫推亲民货",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcXF0QjBJdkFJbk4zX1NxdWpEbnBpNUdFYjEwSk4tSUY1Rkg2dmM0azZ2Qkg1MjFIV2hFU255SE5ORW1OQ3Q4dnFsUTVOMVQzc1pLRThseXlFSkVjSXh1Z2RmSWdJQVNmWHdSQ085Rmh2ZUM0ZExlUTVGQnFSZGVIR1R2aUJnbk1MaG5oZ19LOGdUZDNMd2NxdWxFbHZtX1pieHQzOEY5aFREVmlIMmVLbXV5cGRpenVLT0FkRS0yU1ltUjRKRXBCTFlTYXFQdlUtbWF6V0V1MDFLSjVGRExpUUU1cVg4NktPczdlZktQN1FMbG94YVJzSkpEZ1dLcmFOZzNZVmN4MmZUNHJiMjd6aER4QUp3QQ?oc=5",
+      "source": "China Press",
+      "feed_name": "Google News 阿里财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 14:34",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T14:34:55+08:00",
+      "categories": [
+        {
+          "id": "ecommerce",
+          "label": "电商与零售"
+        }
+      ],
+      "category_ids": [
+        "ecommerce"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "04a39769cb16",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出30萬股，成交價$83.0，涉資2.49千萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MeGp2T05nS05mQnpCY0dKT2JtRVVxTUtEYnpqWmZMbklyMG1DQUI3ZTlkZVJfTG5lUnA4UGZFRzNtR3I4MVo4ejBwWFBhM3R3cUdNSFVHal9JdFhfRTRQdWl6eVZOb0oyRVZQVjJBV2FQZTA?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 13:19",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T13:19:34+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "1fcf39b52e68",
+      "title": "12月南向净流入超300亿！腾讯、阿里领涨，AI应用走向收入",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXVHa3pYOHRYRGFzUHF2VWZYLXlZVEZGaHR6SVRyMk9wNTVxRVpfNklYWGxmcXRuZ0xLSlNiTmo2UmVLaXBERm1qT3N3ME9JLXVvazBweklfZWw4ekdBZHBYRlc3bmc1X3FUSUg1WXU1dWlHMklCR0VLR0hfU3FqRng5VFlhVUlxVzdIZXZhR3lqS1BDbjh2aE1tTjRrc0pra1VBRA?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "feed_name": "Google News 阿里云/通义AI(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 13:15",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T13:15:00+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "b40ae3a90dc3",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入8.64萬股，成交價$83.45，涉資721.008萬",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSUTB2S0NockJpbVUxd1pTMXZvOG9YWXIwNEE2VHRmZlgyMVJRaVFjeFJicmZYcXJWSE1XM3NacnhIaUROa25RTDdTRnBGMm1ZQ3cxdHJSMFpMRlBVdGd3b0dzNWJwNHZYb3BUS3dkdzVOdw?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 13:04",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T13:04:47+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "956ed7103245",
+      "title": "Alibaba Group Holding Limited (BABA) 股票預測",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlVtdy1ILXlYcFJqa1V0UXZ2aURmN0laa2g0Rzc2c2UtU0RjTU5ldGRjaXdWeHNkTnNyQkxHYWxWejFhdldsclZZNGp0VUFwU2ZtTHJfbTlmWFJSOWloX0Y4SEZydGZsU0pyUGZYNHlKNHJuc0hCZE91cklnQ3F1U1MtMmJxb3RqX0hsRGZfVTY?oc=5",
+      "source": "Yahoo 財經",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:35",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:35:51+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "b62607e03cf5",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入8.55萬股，成交價$83.3，涉資712.215萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yelBwUXpaSHdVUWxJNWdINlFMRmtvVjhFQ2ZMbXliZGV5TlVuN29aY3hmNUhpcDBXbmw5bmNiV1k2Q3h5UTh3cUh0cjV4Zlh3MXVOTkZhN1BSaDY2UFA5U3FOUl9lRU1ETDExeWhhYnA1MWc?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:35",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:35:09+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "c6ffee7cb96e",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入6.59萬股，成交價$83.05，涉資547.3萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyY1V0VU9hTmRIWkhqeHVOMkpDbkpSNnYxRWNCalpLOFVWTW5acmpOXzRxb3g1c2hSVVo1TDBCaTMxdkhuTlhFOHJoaktsRHF1N3hzLXcwYmdCVFB5YXpVMmRia2ZFZzZBdlBYdlJLMXBwSHM?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:34",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:34:44+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "6a419a501349",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入7.89萬股，成交價$82.95，涉資654.476萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiMjdXUjRSYmllemUxTTE0YzBnVnlNT2lsc05uV3pVb0s2OUt2NmV0Mm5feVh6WVhMdzNkQ0xLT0h6YUxrRjRfV2szczZqU2xOM0w0Rng3VDRPcEIydWxZR0I2WVRyRlU2YndSOWF3RTZMVkk?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:34",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:34:39+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "f0d37ab52d5a",
+      "title": "让重估阿里的子弹，再飞一会儿",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UNWYzRHJxZGlxR1VHRWZaUV8yZ3h6VUFPV3d1SDhzZzh2Mkp1ZThsUTV4YXJBZHM1WWlQclN2QlV0S1U1NkdrS204QUJ6TjNCYk9jRl91M1g4SkVMcnRWNzhyeHg3eXlpdTc0bkE3LXctRzN0?oc=5",
+      "source": "风闻",
+      "feed_name": "Google News 阿里云/通义AI(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 12:26",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:26:40+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "d3c2ce8a9861",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出7.35萬股，成交價$83.6，涉資614.46萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUXh5YTBlb3Zfb3RIOXczcnFyR3NsbmNLa2ZrdHVfaEpLclNZUjlteTlpZERzR2VRSWFydnZLX0JHYlo2a1BJTHp3bXdpSU9QdjVib05qZVhNTnY5YlA5S05UU1hjaW1FSDZiQjVKbGcxUU0?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:18",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:18:40+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "a2f6ab295148",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入7.34萬股，成交價$83.65，涉資613.991萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SOHJxR0ZtV1dLT0VtOWZQODRGdTc4SzZnQ3ZjdW9OQjRZUl9nS1pDbFV6TU0wbGZkYXkwNFZEbkR3SzlPaHZTa24tYlB4MUhaaC0xUkVoaGVvb3ZlUTlBZGc3NmxzY19Hb0hMNXJWUXI2SlE?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:18",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:18:34+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "859dd2636172",
+      "title": "【港股收市】平安夜半日市 恒指倒升103點 聯想升逾4% 騰訊阿里巴巴逆市軟（不斷更新）",
+      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPR09oYld6M2RxaURUNmU1dVlIQi1ldm0zXzJyNTlIcXoxVmt2UVQzZjRNUmFsS0d3bk1lbTM2dDN1aXpUd1pCT0IycWlsczNmdmsta3ppaks2dGZRY0ZmbU93T0NmTFZRazlNQzhNVEVLRmNOUzlORTI1Skp1V2F3b1gxZUxJZmhwUGRVZWZSQmYzWW5HWnhvRFRLZnhEQzVZTjhlby05WWlOMFZZY2xMNzBfZ3JSTThzdGtCR3NwcXNvSTNfU1MwZllIWTNnN3I4T2N3MlhkMnNWdFdPQUxDN2VhUFo5Nlk3RkVvUUFiY1NsdHFUUmFNTjRvMGZtdDRVVWtMN2VESVRVeXlDeFcwV0h1VFN3cVNqME1Rd1JZUmpMVmZGZVdGeWlLeDFoTU9ud3pfMFY3ZjlSSllpNWxlZExlYTJvVnZSV0diSmx4WVlZcmpUOWlwLWowNWV2QU1qcTJacDNsTE1XZ21rS210bE9XTEQydlF0Q29DSFhLc2dtLXhtUk5oYmZIQldFV1g3X2dhMFZLV1hxQTc5Nm5CR255MXZ3ZzVhWWNPOUhSRUQwby1Ha3ZGR2o5eTg1ZXREWDk0ZXpBQkRoeF9oczVLdURlZ0ZZWC1UbUsxNkV4VTB0WEI3TEtUZ3k0Q3JWakRPT0RfN0xnc0JlYmcyMW1uSjFBVTc2eThXRXhLeC1WdVQ2UlBBWGJTTTJIZnBUdlQxUFloc0ZVU2QzNkk?oc=5",
+      "source": "香港經濟日報HKET",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:12",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:12:36+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "88a240aebc03",
+      "title": "阿里巴巴股价在动能信号分化、波动率低迷的情况下会进一步盘整吗？",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWHY4c0hrSUxuQnhZODRmTzhZMTU4MWhJdnBQN0kycUx5Q3lrNllVdFloMWpwNUZVT3BZUTFWQThpNkEzYWU1eXBzTkF3WWhFek1rOEtlSHNpQWItcDEyZER4OUp0OWt2c1pjeE5iUmRiYjVlck5VTXFMcGFZM1lQdWRKT0VuaDBsRFVkUVg3YlRKa18wQkFz?oc=5",
+      "source": "Traders Union",
+      "feed_name": "Google News 阿里财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 10:07",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T10:07:31+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ce1fc428fc9e",
+      "title": "AI代理人發現阿里巴巴模型文件中，包含美國禁止出口至中國的Nvidia高階晶片",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vZkM3dFhoYWlfUG51Q09FMHpxTjhEVTNZNm10TjlEQVQ5VENLTFVjZVNxUEpKSlozejVFYTJZUTlsdEw2YU5xVnhzQTFSQQ?oc=5",
+      "source": "iThome",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 09:54",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T09:54:41+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "f1cd7ef2a024",
+      "title": "AI抓包阿里巴巴改名偽裝 遭禁輝達高階晶片疑現身內蒙數據中心",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSVjl4RzRmc1dSWmZoS2VfR2EwUFlYUGhDS0N5VnpReE56VnpTSmF0bzNzN2EwMG9RT29nS2JtMXFqY2ZlU1ZJY3hsUQ?oc=5",
+      "source": "樂聯網",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 09:16",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T09:16:55+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "81c6639c459f",
+      "title": "Alibaba Group (BABA) Fell While Profit Rose",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenVnRHFWM0pncUpZTURMWmE4WWtWNDl3VzJZWGZjZDVEVW5YN0J5aExnTy14Vi1vRVVPNzVnS0MxNWRFQVo3enFJWFlTN29pUWlySzJSZlg5RllsQ1RzVW1za1BkRzV2UjlyTDFBVG1vdk43Sk15cVRxamRSVkZmWFp4VTVwOTBsTXhTMHIwVzUxQUMtTmdBWDdfMUZXODJoTE8td2huZUxtN1lzVnlWV0EyWnQzZnNj0gG-AUFVX3lxTE5xbGRQOFN5VnJFVVZ6UVp3UEhZdDBGYzNudjRPTXZKYVBjNV9hbUlLYTBkSmVLWVFkMGlzSXpTNmpQUHp4YVd6dlNhNG1CWW1TSFNPS0t2alVhTjJGTEJkUmFKcFFCdGRCalZrZjZtMmx0QmxVQ0xBa3BNMXd5LXJnclpGZUZkT1Y5NzRnSXI0Zzh1cW9uQk9OMmR3WXVDZXl5MzYtc1JqTk43cUlpWFl1MmlNMDlydm9mTTdEWFE?oc=5",
+      "source": "Simply Wall St",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 08:13",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T08:13:09+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "8b48157f0231",
+      "title": "Alibaba investors have until Jan. 19, 2027, to ...",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd2xpdmtyaXdjUng0TFBlUjk0aU1XaHBRV3RTSkZ0RUwtM2FiX0E5UmswMGVUWGNkNUdnMG1IMnNJSW9zSHE2NEUxU0xFSzNHYVotYzU1aXdfT0VrTjd3WUNndXF6UERhXzVuQnlhOHFjY0l4emFjbmJrVF9XUkxWVkU1OTdoMGJ1U0pUM0ptY1F6QQ?oc=5",
+      "source": "Pluang",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 05:52",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T05:52:14+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "4dadba71ea4a",
+      "title": "Alibaba Group Holding Limited Market Cap – BX:9988",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGSlM4U2NYZzdUcjEtMG1fSy1ZeWpBMUYwMkpEYk5HS3Iyc2RMZFNWTElDWmUxRjkxNjFKMFI0VzFtSVhRMHRSeDZPWVNnZ2hNc1IxSUJUSk9sWmJTZldXUXExTXNXaVJnTkxvLUtSdU56dzM5?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 03:43",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T03:43:58+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "856ecfb839fc",
+      "title": "An analysis favors Target over Alibaba for 2027, citing Alibaba’s risks and Target’s returning sales growth.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObklPZUM2Q0ROcUtqS1pXLVlTeXU0eUhrOEFYa2UwemVOa2NUa29VTkZqT0UwYU5TckxmSXhqdV9nclVqZDFQVDkzRnZmRjdPWGpUTHUyS3I3MU54U3l1X2w2LWJPRHVDRHhWSDRLNVdkcHo5NnZ3RTg3aXdkTDhLdmZ1MDNhT0I0UlZB?oc=5",
+      "source": "Pluang",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 01:40",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T01:40:07+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "304b4fa83661",
+      "title": "Rosen Law Firm Provides Update to Alibaba Group Holding Limited Investors – BABA",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMEM5UHdpSkZmV3loNnFjbGpBQWN3YnlSQTEtUGY5VDJ6bW9hcGdodWZMbEZqSEo2SUZwSGZyR0pLTW5qeTl1Zm5SNjVzWFFCZkFCemNrZUs1MEVBN3RIalRjLXlHZ3hxdUxpQU1nRW53aEZDZy1kcVgtSGQtRk1QdTAzTHNKUWx2cHJhLUNzQUdhMFZsMnJzcUYtUF9EY0QtLWF3SGlfdUxpblJYdWN1d1JTdjZUYWJSQTR1NGNQazBWMklVUXpPR3Bja25icXN4?oc=5",
+      "source": "Business Wire",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 01:00",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T01:00:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "e72e8a5235cb",
+      "title": "Leverage Shares -3x Short Alibaba (BABA) ETP Securities (SBA3.L) Seasonal returns chart",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94Q0NtdXI5aDFrOHpSaTVVSjJna3VPa3FPMWQtWUFzNFdNV21xQTYyWFFuN19TTWpOWTg3eE5VcmdfdGQ1aTFGc1dJSTNpZUw3RTNpRE90REZZYy1jR1hkQUZlUDY?oc=5",
+      "source": "Yahoo Finance Australia",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-23 23:20",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T23:20:34+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    }
+  ],
+  "feed_statuses": [
+    {
+      "name": "东方财富港股核心资讯",
+      "status": "ok",
+      "fetched": 5
+    },
+    {
+      "name": "Google News 阿里财经/回购(简中)",
+      "status": "ok",
+      "fetched": 50
+    },
+    {
+      "name": "Google News 阿里云/通义AI(简中)",
+      "status": "ok",
+      "fetched": 40
+    },
+    {
+      "name": "Google News 港股(繁中)",
+      "status": "ok",
+      "fetched": 100
+    },
+    {
+      "name": "Google News 国际(EN)",
+      "status": "ok",
+      "fetched": 62
+    }
+  ],
+  "warnings": [],
+  "ai_brief": {
+    "status": "ready",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "generated_at": "2026-12-26 16:06 HKT",
+    "headline": "阿里巴巴港股震荡收平，南向资金温和流入，AI与业务整合持续推进",
+    "stance": "中性观察",
+    "top_events": [
+      {
+        "title": "阿里B2B深化整合与阿里云业务动态",
+        "impact": "基本面",
+        "summary": "阿里B2B将进一步打通1688和阿里国际站；横琴影视城携手阿里云办AI视频课，同时阿里云相关服务进行迁移与更新。"
+      },
+      {
+        "title": "南向资金温和流入与大宗交易动态",
+        "impact": "资金催化",
+        "summary": "南向港股通近20日净流向11.79亿港元，北水保持温和流入；盘面出现多笔大手买卖交易，12月25日收盘报83.75港元。"
+      },
+      {
+        "title": "海外证券诉讼与机构评级分歧舆情",
+        "impact": "短期噪音",
+        "summary": "近期海外市场出现针对阿里巴巴的证券欺诈集体诉讼相关动态，同时有部分机构调整目标价及评级，引发市场关注。"
+      }
+    ],
+    "bull_points": [
+      "南向港股通近20日净流入11.79亿港元，北水持续温和流入",
+      "持续推进AI大模型与各项业务深度融合，多项评测及应用受到市场关注"
+    ],
+    "risk_points": [
+      "近期海外面临证券集体诉讼及相关合规审查压力",
+      "部分海外机构近期下调评级及目标价，市场存在分歧"
+    ]
+  },
+  "alerts_detected": []
+}

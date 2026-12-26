@@ -1,32 +1,267 @@
 {
   "site": {
     "name": "Too Radar",
-    "tagline": "个人多主题财经与热度信号雷达",
+    "tagline": "个人港股多标的财经与热度信号雷达",
     "timezone": "Asia/Hong_Kong",
-    "default_topic": "xiaomi",
+    "default_topic": "overview",
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2026-12-26 14:58 HKT",
-  "updated_iso": "2026-12-26T14:58:03.818491+08:00",
+  "updated_at": "2026-12-26 16:06 HKT",
+  "updated_iso": "2026-12-26T16:06:13.502208+08:00",
+  "benchmarks": [
+    {
+      "display_symbol": "HSI",
+      "name": "恒生指数",
+      "price": 22697.41,
+      "change_pct": 0.46,
+      "return_5d_pct": 3.77
+    },
+    {
+      "display_symbol": "HSTECH",
+      "name": "恒生科技",
+      "price": 3621.78,
+      "change_pct": 0.81,
+      "return_5d_pct": 1.91
+    }
+  ],
+  "push_summary": {
+    "configured_channels": [
+      "ntfy"
+    ],
+    "last_kind": "evening",
+    "sent_channels": [
+      "ntfy"
+    ]
+  },
   "topics": [
     {
       "id": "xiaomi",
       "name": "小米集团",
-      "short_name": "小米 1810.HK",
+      "short_name": "小米 1810",
+      "role": "核心重仓",
       "subtitle": "1810.HK 港股行情 · 回购追踪 · 披露易公告 · 财经热度雷达",
       "accent": "#e05a2b",
       "display_symbol": "1810.HK",
       "price": 25.28,
       "change_pct": 2.35,
-      "heat_score": 72,
-      "heat_label": "升温活跃",
+      "alpha_hstech_1d_pct": 1.54,
+      "returns_5d_pct": 4.64,
+      "returns_20d_pct": -4.96,
+      "turnover_yi": 16.49,
+      "pe_ttm": 14.11,
+      "market_cap_yi": 6507.3656,
+      "buybacks_30d_count": 12,
+      "buybacks_30d_yi": 6.14,
+      "buybacks_vs_price_pct": -3.51,
       "southbound_ratio_pct": 18.81,
+      "southbound_5d_yi": 5.07,
+      "southbound_trend": "北水温和流入",
+      "heat_score": 62,
+      "heat_label": "升温活跃",
+      "heat_level": "warm",
+      "hot_keywords": [
+        "雷军",
+        "中创新航",
+        "电池",
+        "手机"
+      ],
+      "ai_status": "ready",
+      "ai_headline": "小米汽车销量表现强劲并加码电池链，资金温和流入支撑估值",
+      "ai_stance": "偏多催化",
+      "latest_filing": {
+        "date": "2026-12-11",
+        "title": "翌日披露報表",
+        "tag_label": "回购/股本变动"
+      },
+      "alerts_count": 0,
       "news_count": 60,
-      "updated_at": "2026-12-26 14:58 HKT",
+      "updated_at": "2026-12-26 16:06 HKT",
       "available_dates": [
         "2026-12-26",
         "2026-12-25"
+      ]
+    },
+    {
+      "id": "kingsoft",
+      "name": "金山软件",
+      "short_name": "金山 3888",
+      "role": "重点研究",
+      "subtitle": "3888.HK 港股行情 · 雷军增持与股权 · WPS AI / 金山云 · 披露易公告与北水",
+      "accent": "#2563eb",
+      "display_symbol": "3888.HK",
+      "price": 19.86,
+      "change_pct": -1.97,
+      "alpha_hstech_1d_pct": -2.78,
+      "returns_5d_pct": -2.65,
+      "returns_20d_pct": -0.5,
+      "turnover_yi": 1.17,
+      "pe_ttm": 12.3,
+      "market_cap_yi": 272.9638,
+      "buybacks_30d_count": 0,
+      "buybacks_30d_yi": 0.0,
+      "buybacks_vs_price_pct": null,
+      "southbound_ratio_pct": 15.23,
+      "southbound_5d_yi": 0.1,
+      "southbound_trend": "北水温和流出",
+      "heat_score": 15,
+      "heat_label": "冷静观望",
+      "heat_level": "cool",
+      "hot_keywords": [
+        "金山办公",
+        "AI",
+        "增持",
+        "南向资金"
+      ],
+      "ai_status": "ready",
+      "ai_headline": "金山软件股价窄幅调整，南向资金整体温和流出",
+      "ai_stance": "中性观察",
+      "latest_filing": {
+        "date": "2026-12-04",
+        "title": "截至二零二六年十一月三十日止月份之股份發行人的證券變動月報表",
+        "tag_label": "月度股本报表"
+      },
+      "alerts_count": 0,
+      "news_count": 11,
+      "updated_at": "2026-12-26 16:06 HKT",
+      "available_dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "id": "alibaba",
+      "name": "阿里巴巴",
+      "short_name": "阿里 9988",
+      "role": "核心关注",
+      "subtitle": "9988.HK 港股行情 · 阿里云与通义 AI · 电商与回购 · 披露易公告与北水",
+      "accent": "#ea580c",
+      "display_symbol": "9988.HK",
+      "price": 83.75,
+      "change_pct": -0.12,
+      "alpha_hstech_1d_pct": -0.93,
+      "returns_5d_pct": 2.13,
+      "returns_20d_pct": 1.52,
+      "turnover_yi": 16.56,
+      "pe_ttm": 14.22,
+      "market_cap_yi": 16679.7849,
+      "buybacks_30d_count": 0,
+      "buybacks_30d_yi": 0.0,
+      "buybacks_vs_price_pct": null,
+      "southbound_ratio_pct": 9.82,
+      "southbound_5d_yi": -1.94,
+      "southbound_trend": "北水温和流入",
+      "heat_score": 43,
+      "heat_label": "常规关注",
+      "heat_level": "normal",
+      "hot_keywords": [
+        "AI",
+        "Qwen",
+        "天猫",
+        "阿里云"
+      ],
+      "ai_status": "ready",
+      "ai_headline": "阿里巴巴港股震荡收平，南向资金温和流入，AI与业务整合持续推进",
+      "ai_stance": "中性观察",
+      "latest_filing": {
+        "date": "2026-12-16",
+        "title": "董事會提名及公司治理委員會章程",
+        "tag_label": "官方公告"
+      },
+      "alerts_count": 0,
+      "news_count": 45,
+      "updated_at": "2026-12-26 16:06 HKT",
+      "available_dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "id": "jd",
+      "name": "京东集团",
+      "short_name": "京东 9618",
+      "role": "核心关注",
+      "subtitle": "9618.HK 港股行情 · 零售与即时零售 · 回购派息 · 披露易公告与大行研报",
+      "accent": "#dc2626",
+      "display_symbol": "9618.HK",
+      "price": 107.2,
+      "change_pct": 0.19,
+      "alpha_hstech_1d_pct": -0.62,
+      "returns_5d_pct": 3.68,
+      "returns_20d_pct": 6.35,
+      "turnover_yi": 5.55,
+      "pe_ttm": 13.27,
+      "market_cap_yi": 2884.752,
+      "buybacks_30d_count": 0,
+      "buybacks_30d_yi": 0.0,
+      "buybacks_vs_price_pct": null,
+      "southbound_ratio_pct": null,
+      "southbound_5d_yi": null,
+      "southbound_trend": null,
+      "heat_score": 58,
+      "heat_label": "升温活跃",
+      "heat_level": "warm",
+      "hot_keywords": [
+        "刘强东",
+        "国补",
+        "京东物流",
+        "回购"
+      ],
+      "ai_status": "ready",
+      "ai_headline": "京东收盘微涨，年终奖政策发布及供应链布局持续推进",
+      "ai_stance": "偏多催化",
+      "latest_filing": {
+        "date": "2026-12-15",
+        "title": "內幕消息 - JD.COM向CECONOMY AG作出公開退市收購要約",
+        "tag_label": "重大交易/资本"
+      },
+      "alerts_count": 0,
+      "news_count": 45,
+      "updated_at": "2026-12-26 16:06 HKT",
+      "available_dates": [
+        "2026-12-26"
+      ]
+    },
+    {
+      "id": "cnooc",
+      "name": "中国海洋石油",
+      "short_name": "中海油 0883",
+      "role": "高息能源",
+      "subtitle": "0883.HK 港股行情 · 国际油价与产量 · 高股息派息 · 披露易公告与北水",
+      "accent": "#0d9488",
+      "display_symbol": "0883.HK",
+      "price": 21.78,
+      "change_pct": -1.27,
+      "alpha_hstech_1d_pct": -2.08,
+      "returns_5d_pct": 1.97,
+      "returns_20d_pct": 2.16,
+      "turnover_yi": 5.11,
+      "pe_ttm": 7.66,
+      "market_cap_yi": 10352.024,
+      "buybacks_30d_count": 0,
+      "buybacks_30d_yi": 0.0,
+      "buybacks_vs_price_pct": null,
+      "southbound_ratio_pct": 22.31,
+      "southbound_5d_yi": -2.76,
+      "southbound_trend": "北水温和流出",
+      "heat_score": 20,
+      "heat_label": "冷静观望",
+      "heat_level": "cool",
+      "hot_keywords": [
+        "油价",
+        "增持"
+      ],
+      "ai_status": "ready",
+      "ai_headline": "中海油收盘微跌，北水延续温和流出，联合挺进哈萨克斯坦项目",
+      "ai_stance": "中性观察",
+      "latest_filing": {
+        "date": "2026-12-23",
+        "title": "海外監管公告 2026年第九次董事會決議公告",
+        "tag_label": "官方公告"
+      },
+      "alerts_count": 0,
+      "news_count": 29,
+      "updated_at": "2026-12-26 16:06 HKT",
+      "available_dates": [
+        "2026-12-26"
       ]
     }
   ]

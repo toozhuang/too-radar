@@ -1,0 +1,1762 @@
+{
+  "topic": {
+    "id": "cnooc",
+    "name": "中国海洋石油",
+    "short_name": "中海油 0883",
+    "role": "高息能源",
+    "subtitle": "0883.HK 港股行情 · 国际油价与产量 · 高股息派息 · 披露易公告与北水",
+    "accent": "#0d9488"
+  },
+  "updated_at": "2026-12-26 16:06 HKT",
+  "updated_iso": "2026-12-26T16:06:13.502208+08:00",
+  "date": "2026-12-26",
+  "market": {
+    "display_symbol": "0883.HK",
+    "currency": "HKD",
+    "quote": {
+      "symbol": "hk00883",
+      "name": "中国海洋石油",
+      "code": "00883",
+      "price": 21.78,
+      "prev_close": 22.06,
+      "open": 21.84,
+      "high": 22.0,
+      "low": 21.78,
+      "change": -0.28,
+      "change_pct": -1.27,
+      "volume": 23380942.0,
+      "turnover_hkd": 511006376.96,
+      "turnover_yi": 5.11,
+      "pe_ttm": 7.66,
+      "amplitude_pct": 1.0,
+      "float_cap_yi": 9700.802,
+      "market_cap_yi": 10352.024,
+      "english_name": "CNOOC",
+      "high_52w": 29.49,
+      "low_52w": 18.97,
+      "position_52w_pct": 26.7,
+      "drawdown_52w_pct": -26.14,
+      "quote_time": "2026-12-24 11:59:59"
+    },
+    "returns": {
+      "d5_pct": 1.97,
+      "d20_pct": 2.16,
+      "d60_pct": -9.1
+    },
+    "turnover": {
+      "latest_yi": 5.11,
+      "avg_5d_yi": 14.58,
+      "avg_20d_yi": 11.1,
+      "ratio_5d": 0.35,
+      "ratio_20d": 0.46
+    },
+    "benchmarks": [
+      {
+        "symbol": "hkHSI",
+        "display_symbol": "HSI",
+        "name": "恒生指数",
+        "price": 22697.41,
+        "change": 103.92,
+        "change_pct": 0.46,
+        "return_5d_pct": 3.77,
+        "return_20d_pct": 2.12,
+        "alpha_1d_pct": -1.73,
+        "alpha_5d_pct": -1.8,
+        "alpha_20d_pct": 0.04
+      },
+      {
+        "symbol": "hkHSTECH",
+        "display_symbol": "HSTECH",
+        "name": "恒生科技",
+        "price": 3621.78,
+        "change": 29.2,
+        "change_pct": 0.81,
+        "return_5d_pct": 1.91,
+        "return_20d_pct": 5.98,
+        "alpha_1d_pct": -2.08,
+        "alpha_5d_pct": 0.06,
+        "alpha_20d_pct": -3.82
+      }
+    ],
+    "buybacks_30d": {
+      "window_trading_days": 30,
+      "count": 0,
+      "total_shares_wan": 0.0,
+      "total_amount_hkd_yi": 0.0,
+      "weighted_avg_price": null,
+      "vs_current_pct": null,
+      "latest_date": null,
+      "items": []
+    },
+    "buybacks_60d": {
+      "window_trading_days": 60,
+      "count": 0,
+      "total_shares_wan": 0.0,
+      "total_amount_hkd_yi": 0.0,
+      "weighted_avg_price": null,
+      "vs_current_pct": null,
+      "latest_date": null,
+      "items": []
+    },
+    "kline_30d": [
+      {
+        "date": "2026-11-13",
+        "open": 23.02,
+        "close": 22.84,
+        "high": 23.18,
+        "low": 22.82,
+        "volume": 36759642.0,
+        "turnover_yi": 8.45,
+        "change_pct": 0.0,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-16",
+        "open": 22.9,
+        "close": 23.12,
+        "high": 23.24,
+        "low": 22.68,
+        "volume": 47834650.0,
+        "turnover_yi": 11.02,
+        "change_pct": 1.23,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-17",
+        "open": 22.66,
+        "close": 22.62,
+        "high": 22.84,
+        "low": 22.24,
+        "volume": 59314635.0,
+        "turnover_yi": 13.42,
+        "change_pct": -2.16,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-18",
+        "open": 22.62,
+        "close": 22.28,
+        "high": 22.96,
+        "low": 22.22,
+        "volume": 61428385.0,
+        "turnover_yi": 13.89,
+        "change_pct": -1.5,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-19",
+        "open": 22.1,
+        "close": 22.12,
+        "high": 22.18,
+        "low": 21.9,
+        "volume": 89226757.0,
+        "turnover_yi": 19.64,
+        "change_pct": -0.72,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-20",
+        "open": 21.72,
+        "close": 21.7,
+        "high": 22.12,
+        "low": 21.56,
+        "volume": 107054344.0,
+        "turnover_yi": 23.29,
+        "change_pct": -1.9,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-23",
+        "open": 21.5,
+        "close": 21.28,
+        "high": 21.68,
+        "low": 21.16,
+        "volume": 93517679.0,
+        "turnover_yi": 19.98,
+        "change_pct": -1.94,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-24",
+        "open": 21.12,
+        "close": 20.86,
+        "high": 21.28,
+        "low": 20.68,
+        "volume": 155819517.0,
+        "turnover_yi": 32.52,
+        "change_pct": -1.97,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-25",
+        "open": 21.0,
+        "close": 20.64,
+        "high": 21.16,
+        "low": 20.64,
+        "volume": 66613846.0,
+        "turnover_yi": 13.91,
+        "change_pct": -1.05,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-26",
+        "open": 21.0,
+        "close": 21.32,
+        "high": 21.74,
+        "low": 20.98,
+        "volume": 83004718.0,
+        "turnover_yi": 17.82,
+        "change_pct": 3.29,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-27",
+        "open": 21.56,
+        "close": 21.42,
+        "high": 21.66,
+        "low": 21.2,
+        "volume": 65927632.0,
+        "turnover_yi": 14.12,
+        "change_pct": 0.47,
+        "buyback": null
+      },
+      {
+        "date": "2026-11-30",
+        "open": 21.28,
+        "close": 21.34,
+        "high": 21.44,
+        "low": 21.08,
+        "volume": 68089077.0,
+        "turnover_yi": 14.48,
+        "change_pct": -0.37,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-01",
+        "open": 21.34,
+        "close": 21.44,
+        "high": 21.54,
+        "low": 21.22,
+        "volume": 41177219.0,
+        "turnover_yi": 8.79,
+        "change_pct": 0.47,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-02",
+        "open": 21.7,
+        "close": 21.32,
+        "high": 21.76,
+        "low": 21.3,
+        "volume": 52031454.0,
+        "turnover_yi": 11.15,
+        "change_pct": -0.56,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-03",
+        "open": 21.4,
+        "close": 21.36,
+        "high": 21.58,
+        "low": 21.3,
+        "volume": 27637474.0,
+        "turnover_yi": 5.91,
+        "change_pct": 0.19,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-04",
+        "open": 21.24,
+        "close": 21.14,
+        "high": 21.42,
+        "low": 21.12,
+        "volume": 44046811.0,
+        "turnover_yi": 9.36,
+        "change_pct": -1.03,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-07",
+        "open": 21.28,
+        "close": 21.3,
+        "high": 21.52,
+        "low": 21.22,
+        "volume": 22517550.0,
+        "turnover_yi": 4.81,
+        "change_pct": 0.76,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-08",
+        "open": 21.38,
+        "close": 21.34,
+        "high": 21.46,
+        "low": 21.22,
+        "volume": 30304478.0,
+        "turnover_yi": 6.47,
+        "change_pct": 0.19,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-09",
+        "open": 21.36,
+        "close": 21.52,
+        "high": 21.56,
+        "low": 21.22,
+        "volume": 36346265.0,
+        "turnover_yi": 7.78,
+        "change_pct": 0.84,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-10",
+        "open": 21.48,
+        "close": 21.48,
+        "high": 21.56,
+        "low": 21.3,
+        "volume": 28791741.0,
+        "turnover_yi": 6.17,
+        "change_pct": -0.19,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-11",
+        "open": 21.3,
+        "close": 21.04,
+        "high": 21.32,
+        "low": 20.92,
+        "volume": 64670748.0,
+        "turnover_yi": 13.63,
+        "change_pct": -2.05,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-14",
+        "open": 20.82,
+        "close": 21.18,
+        "high": 21.26,
+        "low": 20.76,
+        "volume": 55490871.0,
+        "turnover_yi": 11.71,
+        "change_pct": 0.67,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-15",
+        "open": 21.16,
+        "close": 21.36,
+        "high": 21.54,
+        "low": 21.1,
+        "volume": 45652509.0,
+        "turnover_yi": 9.76,
+        "change_pct": 0.85,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-16",
+        "open": 21.3,
+        "close": 21.32,
+        "high": 21.48,
+        "low": 21.12,
+        "volume": 33681452.0,
+        "turnover_yi": 7.19,
+        "change_pct": -0.19,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-17",
+        "open": 21.4,
+        "close": 21.36,
+        "high": 21.6,
+        "low": 21.32,
+        "volume": 46085659.0,
+        "turnover_yi": 9.9,
+        "change_pct": 0.19,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-18",
+        "open": 21.56,
+        "close": 21.66,
+        "high": 21.9,
+        "low": 21.56,
+        "volume": 40925622.0,
+        "turnover_yi": 8.88,
+        "change_pct": 1.4,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-21",
+        "open": 21.7,
+        "close": 21.46,
+        "high": 21.82,
+        "low": 21.34,
+        "volume": 55991900.0,
+        "turnover_yi": 12.03,
+        "change_pct": -0.92,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-22",
+        "open": 21.4,
+        "close": 21.6,
+        "high": 21.66,
+        "low": 21.32,
+        "volume": 68769004.0,
+        "turnover_yi": 14.79,
+        "change_pct": 0.65,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-23",
+        "open": 21.82,
+        "close": 22.06,
+        "high": 22.54,
+        "low": 21.82,
+        "volume": 123209093.0,
+        "turnover_yi": 27.31,
+        "change_pct": 2.13,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-24",
+        "open": 21.84,
+        "close": 21.78,
+        "high": 22.0,
+        "low": 21.78,
+        "volume": 23380942.0,
+        "turnover_yi": 5.11,
+        "change_pct": -1.27,
+        "buyback": null
+      }
+    ]
+  },
+  "southbound": {
+    "latest_date": "2026-12-24",
+    "total_shares_yi": 106.08,
+    "sh_shares_yi": 74.7,
+    "sz_shares_yi": 31.38,
+    "ratio_pct": 22.31,
+    "market_cap_yi": 2310.38,
+    "trend_label": "北水温和流出",
+    "trend_key": "outflow",
+    "flow_1d": {
+      "days": 1,
+      "net_shares_wan": 0.0,
+      "est_net_flow_yi": 0.0,
+      "ratio_delta_pct": 0.0
+    },
+    "flow_5d": {
+      "days": 5,
+      "net_shares_wan": -1244.27,
+      "est_net_flow_yi": -2.76,
+      "ratio_delta_pct": -0.03
+    },
+    "flow_20d": {
+      "days": 20,
+      "net_shares_wan": -108.19,
+      "est_net_flow_yi": -0.33,
+      "ratio_delta_pct": 0.0
+    },
+    "history": [
+      {
+        "date": "2026-11-13",
+        "total_shares_yi": 106.45,
+        "sh_shares_yi": 73.58,
+        "sz_shares_yi": 32.86,
+        "ratio_pct": 22.39,
+        "market_cap_yi": 2431.23,
+        "close_price": 22.84,
+        "net_shares_wan": -552.49,
+        "est_net_flow_yi": -1.262
+      },
+      {
+        "date": "2026-11-16",
+        "total_shares_yi": 106.61,
+        "sh_shares_yi": 73.71,
+        "sz_shares_yi": 32.9,
+        "ratio_pct": 22.42,
+        "market_cap_yi": 2464.85,
+        "close_price": 23.12,
+        "net_shares_wan": 1647.72,
+        "est_net_flow_yi": 3.81
+      },
+      {
+        "date": "2026-11-17",
+        "total_shares_yi": 106.67,
+        "sh_shares_yi": 73.76,
+        "sz_shares_yi": 32.91,
+        "ratio_pct": 22.43,
+        "market_cap_yi": 2412.78,
+        "close_price": 22.62,
+        "net_shares_wan": 548.16,
+        "est_net_flow_yi": 1.24
+      },
+      {
+        "date": "2026-11-18",
+        "total_shares_yi": 106.74,
+        "sh_shares_yi": 73.86,
+        "sz_shares_yi": 32.89,
+        "ratio_pct": 22.44,
+        "market_cap_yi": 2378.21,
+        "close_price": 22.28,
+        "net_shares_wan": 759.3,
+        "est_net_flow_yi": 1.692
+      },
+      {
+        "date": "2026-11-19",
+        "total_shares_yi": 106.76,
+        "sh_shares_yi": 73.97,
+        "sz_shares_yi": 32.79,
+        "ratio_pct": 22.45,
+        "market_cap_yi": 2361.48,
+        "close_price": 22.12,
+        "net_shares_wan": 161.26,
+        "est_net_flow_yi": 0.357
+      },
+      {
+        "date": "2026-11-20",
+        "total_shares_yi": 106.7,
+        "sh_shares_yi": 74.03,
+        "sz_shares_yi": 32.66,
+        "ratio_pct": 22.44,
+        "market_cap_yi": 2315.34,
+        "close_price": 21.7,
+        "net_shares_wan": -600.85,
+        "est_net_flow_yi": -1.304
+      },
+      {
+        "date": "2026-11-23",
+        "total_shares_yi": 106.69,
+        "sh_shares_yi": 74.18,
+        "sz_shares_yi": 32.51,
+        "ratio_pct": 22.44,
+        "market_cap_yi": 2270.42,
+        "close_price": 21.28,
+        "net_shares_wan": -50.78,
+        "est_net_flow_yi": -0.108
+      },
+      {
+        "date": "2026-11-24",
+        "total_shares_yi": 106.56,
+        "sh_shares_yi": 74.25,
+        "sz_shares_yi": 32.32,
+        "ratio_pct": 22.41,
+        "market_cap_yi": 2222.88,
+        "close_price": 20.86,
+        "net_shares_wan": -1307.43,
+        "est_net_flow_yi": -2.727
+      },
+      {
+        "date": "2026-11-25",
+        "total_shares_yi": 106.34,
+        "sh_shares_yi": 74.31,
+        "sz_shares_yi": 32.02,
+        "ratio_pct": 22.36,
+        "market_cap_yi": 2194.83,
+        "close_price": 20.64,
+        "net_shares_wan": -2232.98,
+        "est_net_flow_yi": -4.609
+      },
+      {
+        "date": "2026-11-26",
+        "total_shares_yi": 106.09,
+        "sh_shares_yi": 74.3,
+        "sz_shares_yi": 31.79,
+        "ratio_pct": 22.31,
+        "market_cap_yi": 2261.81,
+        "close_price": 21.32,
+        "net_shares_wan": -2499.9,
+        "est_net_flow_yi": -5.33
+      },
+      {
+        "date": "2026-11-27",
+        "total_shares_yi": 106.08,
+        "sh_shares_yi": 74.39,
+        "sz_shares_yi": 31.69,
+        "ratio_pct": 22.31,
+        "market_cap_yi": 2272.25,
+        "close_price": 21.42,
+        "net_shares_wan": -80.16,
+        "est_net_flow_yi": -0.172
+      },
+      {
+        "date": "2026-11-30",
+        "total_shares_yi": 105.99,
+        "sh_shares_yi": 74.32,
+        "sz_shares_yi": 31.68,
+        "ratio_pct": 22.29,
+        "market_cap_yi": 2261.9,
+        "close_price": 21.34,
+        "net_shares_wan": -873.79,
+        "est_net_flow_yi": -1.865
+      },
+      {
+        "date": "2026-12-01",
+        "total_shares_yi": 106.12,
+        "sh_shares_yi": 74.43,
+        "sz_shares_yi": 31.68,
+        "ratio_pct": 22.32,
+        "market_cap_yi": 2275.12,
+        "close_price": 21.44,
+        "net_shares_wan": 1226.01,
+        "est_net_flow_yi": 2.629
+      },
+      {
+        "date": "2026-12-02",
+        "total_shares_yi": 106.04,
+        "sh_shares_yi": 74.44,
+        "sz_shares_yi": 31.6,
+        "ratio_pct": 22.3,
+        "market_cap_yi": 2260.79,
+        "close_price": 21.32,
+        "net_shares_wan": -750.65,
+        "est_net_flow_yi": -1.6
+      },
+      {
+        "date": "2026-12-03",
+        "total_shares_yi": 106.02,
+        "sh_shares_yi": 74.41,
+        "sz_shares_yi": 31.61,
+        "ratio_pct": 22.29,
+        "market_cap_yi": 2264.5,
+        "close_price": 21.36,
+        "net_shares_wan": -248.99,
+        "est_net_flow_yi": -0.532
+      },
+      {
+        "date": "2026-12-04",
+        "total_shares_yi": 105.94,
+        "sh_shares_yi": 74.42,
+        "sz_shares_yi": 31.53,
+        "ratio_pct": 22.28,
+        "market_cap_yi": 2239.68,
+        "close_price": 21.14,
+        "net_shares_wan": -709.7,
+        "est_net_flow_yi": -1.5
+      },
+      {
+        "date": "2026-12-07",
+        "total_shares_yi": 105.97,
+        "sh_shares_yi": 74.44,
+        "sz_shares_yi": 31.54,
+        "ratio_pct": 22.29,
+        "market_cap_yi": 2257.22,
+        "close_price": 21.3,
+        "net_shares_wan": 278.13,
+        "est_net_flow_yi": 0.592
+      },
+      {
+        "date": "2026-12-08",
+        "total_shares_yi": 106.03,
+        "sh_shares_yi": 74.48,
+        "sz_shares_yi": 31.55,
+        "ratio_pct": 22.29,
+        "market_cap_yi": 2262.67,
+        "close_price": 21.34,
+        "net_shares_wan": 568.15,
+        "est_net_flow_yi": 1.212
+      },
+      {
+        "date": "2026-12-09",
+        "total_shares_yi": 106.04,
+        "sh_shares_yi": 74.51,
+        "sz_shares_yi": 31.53,
+        "ratio_pct": 22.3,
+        "market_cap_yi": 2282.04,
+        "close_price": 21.52,
+        "net_shares_wan": 131.0,
+        "est_net_flow_yi": 0.282
+      },
+      {
+        "date": "2026-12-10",
+        "total_shares_yi": 106.14,
+        "sh_shares_yi": 74.59,
+        "sz_shares_yi": 31.55,
+        "ratio_pct": 22.32,
+        "market_cap_yi": 2279.85,
+        "close_price": 21.48,
+        "net_shares_wan": 954.1,
+        "est_net_flow_yi": 2.049
+      },
+      {
+        "date": "2026-12-11",
+        "total_shares_yi": 106.26,
+        "sh_shares_yi": 74.72,
+        "sz_shares_yi": 31.55,
+        "ratio_pct": 22.34,
+        "market_cap_yi": 2235.81,
+        "close_price": 21.04,
+        "net_shares_wan": 1266.4,
+        "est_net_flow_yi": 2.665
+      },
+      {
+        "date": "2026-12-14",
+        "total_shares_yi": 106.27,
+        "sh_shares_yi": 74.71,
+        "sz_shares_yi": 31.56,
+        "ratio_pct": 22.34,
+        "market_cap_yi": 2250.78,
+        "close_price": 21.18,
+        "net_shares_wan": 44.0,
+        "est_net_flow_yi": 0.093
+      },
+      {
+        "date": "2026-12-15",
+        "total_shares_yi": 106.1,
+        "sh_shares_yi": 74.73,
+        "sz_shares_yi": 31.37,
+        "ratio_pct": 22.31,
+        "market_cap_yi": 2266.19,
+        "close_price": 21.36,
+        "net_shares_wan": -1738.31,
+        "est_net_flow_yi": -3.713
+      },
+      {
+        "date": "2026-12-16",
+        "total_shares_yi": 106.11,
+        "sh_shares_yi": 74.8,
+        "sz_shares_yi": 31.32,
+        "ratio_pct": 22.31,
+        "market_cap_yi": 2262.35,
+        "close_price": 21.32,
+        "net_shares_wan": 185.1,
+        "est_net_flow_yi": 0.395
+      },
+      {
+        "date": "2026-12-17",
+        "total_shares_yi": 106.2,
+        "sh_shares_yi": 74.86,
+        "sz_shares_yi": 31.34,
+        "ratio_pct": 22.34,
+        "market_cap_yi": 2268.48,
+        "close_price": 21.36,
+        "net_shares_wan": 884.79,
+        "est_net_flow_yi": 1.89
+      },
+      {
+        "date": "2026-12-18",
+        "total_shares_yi": 106.23,
+        "sh_shares_yi": 74.89,
+        "sz_shares_yi": 31.34,
+        "ratio_pct": 22.34,
+        "market_cap_yi": 2300.85,
+        "close_price": 21.66,
+        "net_shares_wan": 236.63,
+        "est_net_flow_yi": 0.513
+      },
+      {
+        "date": "2026-12-21",
+        "total_shares_yi": 106.21,
+        "sh_shares_yi": 74.86,
+        "sz_shares_yi": 31.35,
+        "ratio_pct": 22.33,
+        "market_cap_yi": 2279.16,
+        "close_price": 21.46,
+        "net_shares_wan": -207.5,
+        "est_net_flow_yi": -0.445
+      },
+      {
+        "date": "2026-12-22",
+        "total_shares_yi": 106.24,
+        "sh_shares_yi": 74.9,
+        "sz_shares_yi": 31.35,
+        "ratio_pct": 22.34,
+        "market_cap_yi": 2294.87,
+        "close_price": 21.6,
+        "net_shares_wan": 390.4,
+        "est_net_flow_yi": 0.843
+      },
+      {
+        "date": "2026-12-23",
+        "total_shares_yi": 106.08,
+        "sh_shares_yi": 74.7,
+        "sz_shares_yi": 31.38,
+        "ratio_pct": 22.31,
+        "market_cap_yi": 2340.08,
+        "close_price": 22.06,
+        "net_shares_wan": -1663.8,
+        "est_net_flow_yi": -3.67
+      },
+      {
+        "date": "2026-12-24",
+        "total_shares_yi": 106.08,
+        "sh_shares_yi": 74.7,
+        "sz_shares_yi": 31.38,
+        "ratio_pct": 22.31,
+        "market_cap_yi": 2310.38,
+        "close_price": 21.78,
+        "net_shares_wan": 0.0,
+        "est_net_flow_yi": 0.0
+      }
+    ]
+  },
+  "fundamentals": {
+    "report_note": "相关数据根据2026三季报计算所得，股本数据取最新披露数据，周息率根据最近一年累计股息计算所得",
+    "eps_rmb": "2.5100",
+    "bps_rmb": "0.9675",
+    "operating_cf_per_share": "0.2279"
+  },
+  "heat": {
+    "score": 20,
+    "level": "cool",
+    "label": "冷静观望",
+    "components": {
+      "news_heat": 15,
+      "volume_heat": 30,
+      "catalyst_heat": 14
+    },
+    "news_metrics": {
+      "count_24h": 1,
+      "count_48h": 4,
+      "count_7d": 29,
+      "avg_daily_7d": 4.1
+    },
+    "sentiment": {
+      "positive": 5,
+      "neutral": 23,
+      "negative": 1,
+      "total": 29,
+      "positive_pct": 17.2,
+      "negative_pct": 3.4,
+      "bias_label": "偏暖"
+    },
+    "daily_buzz": [
+      {
+        "date": "12-20",
+        "full_date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "12-21",
+        "full_date": "2026-12-21",
+        "count": 0
+      },
+      {
+        "date": "12-22",
+        "full_date": "2026-12-22",
+        "count": 0
+      },
+      {
+        "date": "12-23",
+        "full_date": "2026-12-23",
+        "count": 16
+      },
+      {
+        "date": "12-24",
+        "full_date": "2026-12-24",
+        "count": 8
+      },
+      {
+        "date": "12-25",
+        "full_date": "2026-12-25",
+        "count": 2
+      },
+      {
+        "date": "12-26",
+        "full_date": "2026-12-26",
+        "count": 0
+      }
+    ],
+    "hot_keywords": [
+      {
+        "keyword": "油价",
+        "count": 1
+      },
+      {
+        "keyword": "增持",
+        "count": 1
+      }
+    ],
+    "analyst_signals": [],
+    "category_counts": [
+      {
+        "id": "dividend_earnings",
+        "label": "高息与财报",
+        "count": 1
+      },
+      {
+        "id": "oil_macro",
+        "label": "油价与宏观",
+        "count": 2
+      },
+      {
+        "id": "production_fields",
+        "label": "油田与产量",
+        "count": 0
+      },
+      {
+        "id": "analyst_rating",
+        "label": "大行研报",
+        "count": 3
+      },
+      {
+        "id": "general",
+        "label": "其他动态",
+        "count": 23
+      }
+    ],
+    "summary_lines": [
+      "最新收盘 21.78 港元（-1.27%），成交额 5.11 亿港元，当日跑输恒生科技 2.08%。",
+      "南向港股通合计持股 106.08 亿股（占总股本 22.31%），近 5 日估算净流向 -2.76 亿、近 20 日 -0.33 亿港元（北水温和流出）。",
+      "近 7 日收录高相关财经资讯 29 条，当前雷达热度 20/100（冷静观望），焦点集中在「油价、增持」，舆情情绪偏暖。"
+    ]
+  },
+  "filings": [
+    {
+      "id": "12463814",
+      "title": "海外監管公告 2026年第九次董事會決議公告",
+      "published_at": "2026-12-23 16:59",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "250KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1223/2026122300486_c.pdf"
+    },
+    {
+      "id": "12451597",
+      "title": "海外監管公告 北京市金杜律師事務所關於中國海洋石油有限公司實際控制人增持公司股份之法律意見書",
+      "published_at": "2026-12-11 18:30",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "545KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101107_c.pdf"
+    },
+    {
+      "id": "12451586",
+      "title": "自願公告 實際控制人完成增持本公司股份",
+      "published_at": "2026-12-11 18:27",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "161KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101096_c.pdf"
+    },
+    {
+      "id": "12439528",
+      "title": "股份發行人證券變動的月報表2026年11月",
+      "published_at": "2026-12-03 14:37",
+      "tag": "monthly",
+      "tag_label": "月度股本报表",
+      "file_type": "PDF",
+      "file_size": "473KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120300396_c.pdf"
+    },
+    {
+      "id": "12437789",
+      "title": "海外監管公告 2026年第八次董事會決議公告",
+      "published_at": "2026-12-02 17:20",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "235KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201320_c.pdf"
+    },
+    {
+      "id": "12392776",
+      "title": "截至二零二六年十月三十一日止股份發行人的證券變動月報表",
+      "published_at": "2026-11-02 14:31",
+      "tag": "monthly",
+      "tag_label": "月度股本报表",
+      "file_type": "PDF",
+      "file_size": "146KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1102/2026110200952_c.pdf"
+    },
+    {
+      "id": "12390668",
+      "title": "海外監管公告 關於2026年度&ldquo;提質增效重回報&rdquo;2.0行動方案的公告",
+      "published_at": "2026-10-30 18:10",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "752KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001542_c.pdf"
+    },
+    {
+      "id": "12390640",
+      "title": "海外監管公告 關於開展套期保值業務的可行性分析報告",
+      "published_at": "2026-10-30 18:07",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "474KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001500_c.pdf"
+    },
+    {
+      "id": "12390614",
+      "title": "海外監管公告 關於開展套期保值業務的公告",
+      "published_at": "2026-10-30 18:05",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "748KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001474_c.pdf"
+    },
+    {
+      "id": "12390586",
+      "title": "海外監管公告 2026年第七次董事會決議公告",
+      "published_at": "2026-10-30 18:03",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "253KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103001446_c.pdf"
+    },
+    {
+      "id": "12389763",
+      "title": "公告 2026年第三季度報告",
+      "published_at": "2026-10-30 16:31",
+      "tag": "earnings",
+      "tag_label": "业绩与财报",
+      "file_type": "PDF",
+      "file_size": "363KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000587_c.pdf"
+    }
+  ],
+  "news": [
+    {
+      "id": "76ff1c0092a0",
+      "title": "股票行情快报：中海油服（601808）12月25日主力资金净卖出1361.39万元",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcERDS1l3eWhONVZLTXFqbldFNXp4SGpaMUV4X3VoVGhuamxFWDg2NnBWUnB1QXNQVmFCVF9ONXFZaFQ1SldCdTR3dmlDT3ZwSDVaT19lYVA5OUdiR1NTMEVMT3VtVHVSRDFqaXhJNktQTkpMZEY2MjRKXzZRZ3hwV2ZmUnVrSnVnS2o1dA?oc=5",
+      "source": "搜狐网",
+      "feed_name": "Google News 中海油财经/派息(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-25 20:32",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T20:32:14+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "c580b19dad26",
+      "title": "中海油中石化雪佛龙壳牌联袂挺进哈萨克斯坦",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12aktnNjg5X1dHWjdteDdpVnd5d2JCczNmMG1iTjBpNzVERmtjUnNka3pCYzZyODdmME9FSUF0WWthV1hGOE1LWHR6RHIwT1IyMWY1RQ?oc=5",
+      "source": "见道网",
+      "feed_name": "Google News 中海油油田/产量/油价(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-25 09:25",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T09:25:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "90d24b645cf1",
+      "title": "中海油服(601808.SH)：2027年度委託理財單日最高餘額上限爲50億元",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzJPd2dOU2hqcjNVT0kyZG5UTGNqVi1CRzN5WHpxS0thUDdCWnBMREx6WjhtaXFoZmIyUmlKV2FNb29MUXdreHBGLXctVFpqaGY5SmVYMncwV1ZnQ2p3LTYwTl9tTEJnQmwtOTd5UU92RFVwdE9BOTlRbHRvSVZvUnlITjkta0FvdjhKUGVfQVZkM1BLMDlFY0FKOC1KZ1BFeVA4?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 16:41",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T16:41:48+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "586e46ff9efd",
+      "title": "2026 年最后一次降价，92 号汽油回到7 字头了|国家发展改革委|中石油|中石化|中海油|92 号汽油|油价_新浪新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6dDVrNzM2dEtVWllvb042b3k5ZVhqQlgxVjFoclg1NDdrdHYwVDEwTWl1aGg0R3VjODBjWjcxQUhQMEM0WFRVUzlHcDhlOE9lY3cyZnB0XzJZUzJ6WUkyNldfQQ?oc=5",
+      "source": "新浪网",
+      "feed_name": "Google News 中海油油田/产量/油价(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 16:14",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T16:14:00+08:00",
+      "categories": [
+        {
+          "id": "oil_macro",
+          "label": "油价与宏观"
+        }
+      ],
+      "category_ids": [
+        "oil_macro"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "3dc2696cd07b",
+      "title": "中國海洋石油(00883)出現大手賣出23.4萬股，成交價$21.86，涉資511.524萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3U3NHWFVSTFhRbVN1VDl3ZEE2bnA3OVBNclF2ajlocUllVHpmV3UwZER0NUxyWlhENG9hNy1sdGt5MnRYRUY0Nm1EVVhtQ1BaQVpVT1RHMmpKcnpnczZSZlNNUW5OejJZVUlqNHF0bmtYNTg?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 13:11",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T13:11:10+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "f106eb96dfbb",
+      "title": "中國海洋石油(00883)出現大手買入33萬股，成交價$21.84，涉資720.72萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56YjdKM0hEZGF5WHIxRG5GOUVYZlJRN1pHODJ1NkZKOXVJcDI0dUZlR0NESWhCRnB6MkRxUzRONHVFVWN3R0ZuQUJ0Rk5USDBfUUZLQkpzVWdwMmswSXU0Rzc0LURlLUtBaHFEWGdONVFxalk?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:40",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:40:04+08:00",
+      "categories": [
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "f8683c6b613e",
+      "title": "中國海洋石油(00883)出現大手買入37.6萬股，成交價$21.86，涉資821.936萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmX0RrOGpQSVJGZHZCZ1lnV1hRN3hZUk1VeTgyakQ3MU4yeHJKWHZmMlBXMFVNX2d2c21TTC1fN0xJM2Z4LUF1aXppTEM1WjB0Tm5GeFdtTWgwYWd3eEI3cUhiaEhmUHVsZXhJOVl5cGs3cG8?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:39",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:39:40+08:00",
+      "categories": [
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "0d1a79526fa8",
+      "title": "中國海洋石油(00883)出現大手賣出100萬股，成交價$21.78，涉資2.178千萬",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0RXQVJWM1UxSWlCUmhRbG9STDRVWGRrSEZ5bTF6anRxOWtQUGxOZmJTeWgwQkZhTElPdFoySXdrTlZrRUZCdWFRY1dhM1BOSTNZZVl2eGs0OXFFNldMU085bHJhemExeHRQM3FCRjJUSDFON3RSdnhvNnBtbnFQaWhnLUZEQQ?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 12:08",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T12:08:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "6acbac8c9f13",
+      "title": "中海油服（601808）12月23日主力资金净卖出468.17万元",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcnN6Nl9neWJCVnFyT1JJdVE2N0tkSmtkMFZ3aFRYSkVHV3dMaURtVEdEMVh0YVhWdDVzNVU4SG9NTzhwLW1CX3REVW1iZmJLeGtkWlRacWJ6czVHSlFEczRBWHVQZ3BUTldWQW9RSlEtNmU2X1c0RjhhRkdWUTJZck4tUENQckVf?oc=5",
+      "source": "搜狐网",
+      "feed_name": "Google News 中海油财经/派息(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-24 08:16",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T08:16:20+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "20aac4cc38bb",
+      "title": "CNOOC Energy Technology & Services Ltd. Class A Market Cap – SSE:600968",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lS2dIVExNWEMyckdGTlUtWThPWEdrd2VTN3RPMDE3amNrejRCMmF6RFNPQ2xmelVFamVjZGkxamlIZU8tM1hBbm51UjB3QnBOUl9kT2p2YlZyTEl6Y3JSYXdVWThUTVN5ZGZ6YmJZYk0yOEdEbFJsLQ?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 00:43",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T00:43:14+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "4eba323dd220",
+      "title": "赵春明升任中海油集团副总经理 从内部提拔而来！",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFlvQlpHVmxhUElRbjMyWUxwbFlXTkdmY3N5OGFIZVNDanJ1RWVLTkpBRjBHMmZQUmk3ZHN4UlZTd2tLc2RSeHZZbHNQTVNQNVVfb2JfRjI4YVZERkR3VlFJOGMzYk9LLXl4R3lHVU0xS3RfWml3MnlTbHdSWE5ZX1RLdUxRdVVfUGluNw?oc=5",
+      "source": "搜狐网",
+      "feed_name": "Google News 中海油油田/产量/油价(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-23 21:48",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T21:48:54+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ed6ca052904d",
+      "title": "Chevron, Shell, CNOOC and Sinopec to join oil and gas exploration in Kazakhstan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjVkZjhXWDhHeDA4REJxNjNoRFJnQlpYdUlIVVlpRm5WVVF4SUpHZE9sbkR3RklVNXp6eXlTQklDUl9yQVViZjFDaDQ0cGtyMFNvaGNqWlhkdWtLSnNUalNCWnEtelF6WUtMTGJaMFRDelpwa3FfZlYzN25MRXZlWjROdHMzOFlJWF9kb19GcnFOZmlTeG5nZkpFbE9qdnRvako2LTRVbmhWanUyN2c?oc=5",
+      "source": "EXPRO Consulting",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-23 21:40",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T21:40:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ad9eece10c30",
+      "title": "【恒指夜期+北水】北水周三吸19億買Minimax建行、大手沽中芯中海油恒指夜期升16點（不斷更新）",
+      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPUFdqbHhUeGt4d1Mwc3NoeWU5eGlFMFp2RXBVTnBXOWo1ekgxNzJUNjJsTWR6SVRNQ2dfaDZoSUxma0N1b2xkMG5GU0hKMEp6aWhSWFVNVHBqOXVmOXk4aUpvcHhVdWhjbkVFQ3Q2VHctbW1aejJTSk50QnRvQ3JUMWxmZlhraTM0b3ZDZTNlMjFMU19vRjVpRDF2MHQ4RW9OUWozeUZZcXRCYU9WVUd4cVRJRkNldzFGVmVNQjBBcmlWNmFnOWRBOUZsb0gtMjAzX0tPZmZJOTVjaUhtenctVHIwWG5DRFBKQXI5TzV4U3pNLVY3eFZ4bnZVSllmenk3VzMzM0VSbjk3MG5jRmQ3d3c0Q3FMTUZWREZvTEdLcFROcDJ2dDFpaFFYaDhDeWFvUl9zQ20xWVd2RDdXVHNXSHFEWUsxZEJrQk91MTRlaWp3ZVVkNkpiQzRKQlFRYXV6N24xN1VxcjFYSXZCS1VueDF3TGdfbEtONmFtYlN3SldaUkV3cTNMYkI5am5EbndJbXBOQ0NkS1l3bEJvNWdhd1lLV2RsTU9wNTRoQlNYdmh3a2ZGR1hJYmQyQ1k2YmpVc0RJQ3BPVFdabEl1dWNtQnRLQUZPdkJ2TEQ5UXhaVDFNSFZFeWc5RFoteEJlVWpIdmI4NURWcFJ6NzVvMGNMNnljeXVnVTVUT2lrUHN1NHVULW5NVUJ5STMwMFF4Y0dzRlE5LW9lLXFiN3JkUFBic09ueXE0Vl9xaHgwZWRHLXFYS3N5MmsxRTQ5NzVzQQ?oc=5",
+      "source": "香港經濟日報HKET",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 19:50",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T19:50:07+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "baab2b56de7e",
+      "title": "资金动向 | 北水持续加仓MiniMax，抛售中芯国际、中国海洋石油",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80WlZGVlFoXzBycjdDa2JqNW0zaVRLVUROTGo5bmRodXdJYXFQUnV4eTIxNWMwVWZoTGdQUEZ3M0R6dXR4dWsxQ2s0MHJhTnlMQk1DWHpFMG9XUVZqMjExdklodzgtZEVjQVZr?oc=5",
+      "source": "财富号",
+      "feed_name": "Google News 中海油油田/产量/油价(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-23 18:24",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T18:24:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "62372cc39bbf",
+      "title": "中國海洋石油(00883)出現大手賣出35.8萬股，成交價$22.0，涉資787.6萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSWmdveDY2VFJXV0U4Y25FR3Z2QXRUeUFmWlJTQjB0UnVvYXlhclBwNFdiTWp3WmJQOFhLTFc0ZWpOYnRUUFlMSFhndFZYMVhHc0Jyb25yRVBEZ2pXTVZJcklEWjJMUmZRWWpWa3kweHlRb0E?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 18:17",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T18:17:15+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "efaf144e1d55",
+      "title": "中國海洋石油(00883)出現大手買入25.7萬股，成交價$22.02，涉資565.914萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yMXFUcEU3NnhJeHVSUHRWZjAwVnNQem5lemtyS2RWemlwblRhSFdCVl9RRnBiQy1ISy1QcnhlOWtqajFPVzZtLUxoNE81NjdtdHdsVGRCdEdoNWRuNU9uSl9Iczhsa3hZZGEzTUJQNkozOFU?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 18:17",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T18:17:09+08:00",
+      "categories": [
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "7d3991d54c67",
+      "title": "中國海洋石油(00883)出現大手賣出35.4萬股，成交價$22.06，涉資780.924萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZWFBxOTloUEE5MGZnS05Zc29PNFpGTFhJV2tqTThkVklMS1BzX3N0MFhLUlFqM3UxNXp5SXpNRlZVaUNJOF9Sc0ZyeklhdFQzY3M3RHV3NDBCN0M5V05oODRUU0RVdVlhTXkyX1hyR0UwS1k?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 17:54",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T17:54:58+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "275249446966",
+      "title": "圖解丨南下資金淨賣出港股19.23億港元，減持中芯國際和中國海洋石油",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JcUp2ZU9QMUV2d2tvUEI2VDh3N3hFWkNtM1c0aEt0MkhKMHpPUWFYSWFwUzhVTzVhUnhxZ0VfSkVJUDFsRUFHcmtDb0dfV2VHb2dsUFpncFQ5Mkw4OEVHZ251SVNPNGlYNkE?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 17:49",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T17:49:45+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "negative",
+      "sentiment_label": "需关注风险",
+      "sentiment_signals": [
+        "减持"
+      ]
+    },
+    {
+      "id": "0bd6c930f23a",
+      "title": "南向資金今日淨賣出19.23億元。港股通（滬）方面，中國海洋石油、騰訊控股分別獲淨賣出7.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbS1yMUs2OTRac2M2UUlXbmRWUXF3QWc1c1p4Rnc2T2tadEtOTkZHRDJiSF85SFctMWVQNHJtQlVPOElVR05uN29YMzJEUHVGM2VsWlVKTVcwMXY5ODE1N0FsMTBZcExWZXJERHVtQkNBTmJLZEZVTjRXRHJ0N3F1Y25XZ2pNZW4tWk14VzRnVHRIV3pzOXpJNThrNXhiMWVhS2Fmbg?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 17:46",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T17:46:05+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "42dd4f155a5d",
+      "title": "中國海洋石油(00883)出現大手賣出31.5萬股，成交價$21.92，涉資690.48萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KZWFqUG5PQXJMUXFoejgxYW1lNlRocFpnLXQ0djVWckRmUmlwaEF6ZDExRFNsMnFVTF81WTdJOWxjS2JOVW40VlRKMzdlUnZZLW5NblFGT2dWT1MyRGc2aldNTU1mSGptTXhhd3Q0NnZDSmc?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 17:36",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T17:36:40+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "08dcd35b0065",
+      "title": "中國海洋石油(00883)出現大手賣出38.2萬股，成交價$21.94，涉資838.108萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54X0VLU0hNNHp0bWNFdlVTN1A4VE9pR3FEdGlSZFIxdjAtUDVwblUwQzJhU1hMU3ppX2xMbEdmS2p1aEV5b2RJc0FuS1lQNUtqY29YVl84dTFLMU5tWktnbXZHMV8zSjMxaUhWclU1Y2R5ZFU?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 17:36",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T17:36:33+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "a8a4cf87c851",
+      "title": "CNOOC Limited Class A Market Cap – SSE:600938",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LOXh5R2R5VnBtdHZCZmtnVTdkMlFzNG93cGtsa2k1cXpWRW9lZjgzNnpOYXBqYy1SYUUzQU5NajJ2N3VHVkxyNW5CbFNpZ3dNVXlkWmh0bFhRbmd5Q2dNejM4UlFoZDI4VWRRRTRXcG14MUl5WF9ROQ?oc=5",
+      "source": "TradingView",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-23 14:52",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T14:52:31+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "5216f6302e99",
+      "title": "Kazakhstan's Kazmunaigaz agrees to form exploration consortium with Chevron, Shell, CNOOC and Sinopec",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYkVvak4yYUM0NEFIT1VWTzltdXhDYkNtMEFZMTk5a3BjNk5LcFR1elhvQnZHWHkxOHBmOEpGdW94Z1hzNi12Ny01ZjF0TWdGc3VfMThEVUpGWnJVMzRDekNKbXZ0QnVjaEJqalY1M0dZdTByMnpDT255OXloSGNhVnowWExlamxUZkxWeUdEWmxEQVRWMVdWdVNaX0hWWktZQWlIWFZ4Szk3N0VMWHBINDVVMk90V1pCOUk0YjBxUEdUeDNYNm81SWxyZ0dJVWY1dHo1eHhqaFhJVE8yb2VmWHFXRkhUdw?oc=5",
+      "source": "marketscreener.com",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-23 14:34",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T14:34:48+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "3e9da4fd84d4",
+      "title": "港股午評| 三大指數表現亮眼，均漲超2%；科網、石油股齊漲，騰訊漲近5%，阿里、美團漲近4%，中國石油股份漲近3%，中國海洋石油漲超2%；深演智能大漲近26%，連續四日上漲",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY29oMl9sVXNqWkNnZ0xwZFlHQlI1RGFlMjdPTUw4aU9yd01LbHotcUU4VHlkM1ktMDRycDBMNS1zUDR1Wk9EUUFfa0QyczhPUHdlclVMWTQ4d0ItRG00b1dfX2JEUU9XYWhPazAybnZCdDh1cXMwWnpQMXR3ZmJYdVFqMUxmLVVFSkREalkzbFV2NG9TaHoyaXNXUFFhNDRBcmp5STNoUU5OQQ?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 12:14",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T12:14:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "大涨"
+      ]
+    },
+    {
+      "id": "c36901ee069c",
+      "title": "中海油能源技術服務有限公司批准「十五五」規劃",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2Jhb18zU1EtWHVEWGxISDhneXhhbE8tazNpSXg2Qkd0Vzc5dmtXZW9BZlR6cjFzYXAwMm8zNUpYTjdRLVZtNVJ0M2k4ajdLRWEtVU5JdnZmTl9OUkIzX1dyemZuVXVQMXBla1k0MWR1YjEyc1p0Qk9WVGtMWWlwaWtqNzhGMWdJTXVvaGNJcHJ4MndOcWw5MTFQR3JRZzZyX194MzNhdw?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-23 12:05",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T12:05:11+08:00",
+      "categories": [
+        {
+          "id": "oil_macro",
+          "label": "油价与宏观"
+        }
+      ],
+      "category_ids": [
+        "oil_macro"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "db53133c4b69",
+      "title": "Bullish block trade of CNOOC(00883) 362K shares at $22.32, $8.08M turnover",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SZy1QWURpUmJpdkJHbk9kQ0tBbGVibmNvcDYzMnFIVGk3U0xGM0pLNUJtNzlzY3RyaWgtemUyR01oaFF0WjFFQjFBdk5UTXdaUm95U3FxdEFTdVR0LWV6UVBPZ3dMMFM1RmVkaFJHTk5IM28?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-23 11:19",
+      "published_date": "2026-12-23",
+      "published_iso": "2026-12-23T11:19:49+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "7addf1ca3ad0",
+      "title": "股票行情快报：中海油服（601808）12月16日主力资金净卖出1848.67万元",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KQXp3dDd6cUtqTlNUMFc5cE1Yc3hER2x4Um9EVi1HaEVPZkxRcVY3U201WXUzR0VLX3hYU2Z4cE1SekNZaEVEdWhyUE5wd0VGdjFwMHY1ai1uem1yT21fdkpaQ2dwSVF2MmJv?oc=5",
+      "source": "Sohu",
+      "feed_name": "Google News 中海油财经/派息(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-16 19:40",
+      "published_date": "2026-12-16",
+      "published_iso": "2026-12-16T19:40:47+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "cec3817b21a0",
+      "title": "Dangerous gas release at CNOOC North Sea platform caused by basic error",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNU0xRGN4eGVNNDlrQ1pWcjhIUnpaajd3N3JTdWRHRm4wX21nZUtZWnJhdnNNQV8yVzQyYmJ5S2NMeks3VUlyTXFTTG5CZVp6Z1U0Zkt2Zk5pWTYzZHpyMmFjYlNrQmxTVDFEVFhPd0FtVzlCcmpKQnZNMk1INC1hR2Z4VEVqWE5oTVpzQXlzanFCYUtHOUxRdXZydUNjWWgtZGh2Z0IzU1pMV1duZG5tWVpn?oc=5",
+      "source": "The Chemical Engineer",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-15 21:37",
+      "published_date": "2026-12-15",
+      "published_iso": "2026-12-15T21:37:35+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "d70ff2c0b98f",
+      "title": "中海油(00883.HK)完成增持股份 累斥20.1億元人幣",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOGdjVm1HbG55anc3bnV5dWQxTGhpMWxPYXlEMUdWZXJlczEyamQ1TG0tRFF6NDRuejFnVUJxbnZHNjFJbndKTTAzWEpLc3A5U2U4R1VNWDhjNzVrUGdzdmRwUmY3OVFBVHVMVE0tdjNyal9jN2R4QWdpNzIzdGJOVlFwNA?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-13 16:00",
+      "published_date": "2026-12-13",
+      "published_iso": "2026-12-13T16:00:00+08:00",
+      "categories": [
+        {
+          "id": "dividend_earnings",
+          "label": "高息与财报"
+        }
+      ],
+      "category_ids": [
+        "dividend_earnings"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "增持"
+      ]
+    }
+  ],
+  "feed_statuses": [
+    {
+      "name": "东方财富港股核心资讯",
+      "status": "ok",
+      "fetched": 5
+    },
+    {
+      "name": "Google News 中海油财经/派息(简中)",
+      "status": "ok",
+      "fetched": 11
+    },
+    {
+      "name": "Google News 中海油油田/产量/油价(简中)",
+      "status": "ok",
+      "fetched": 36
+    },
+    {
+      "name": "Google News 港股(繁中)",
+      "status": "ok",
+      "fetched": 43
+    },
+    {
+      "name": "Google News 国际(EN)",
+      "status": "ok",
+      "fetched": 29
+    }
+  ],
+  "warnings": [],
+  "ai_brief": {
+    "status": "ready",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "generated_at": "2026-12-26 16:06 HKT",
+    "headline": "中海油收盘微跌，北水延续温和流出，联合挺进哈萨克斯坦项目",
+    "stance": "中性观察",
+    "top_events": [
+      {
+        "title": "联袂挺进哈萨克斯坦油气勘探",
+        "impact": "基本面",
+        "summary": "中海油与中石化、雪佛龙、壳牌等跨国能源巨头合作，加入哈萨克斯坦油气勘探开发 consortium。"
+      },
+      {
+        "title": "北水延续温和流出与大额净卖出",
+        "impact": "资金催化",
+        "summary": "南向资金近5日净流出2.76亿港元，持股占比22.31%，盘面频现大手卖出动作。"
+      },
+      {
+        "title": "实际控制人完成增持与内部人事调整",
+        "impact": "基本面",
+        "summary": "港交所披露实际控制人已完成增持公司股份，同时赵春明升任中海油集团副总经理。"
+      }
+    ],
+    "bull_points": [
+      "PE(TTM)维持7.66倍的估值水平",
+      "联合雪佛龙、壳牌等推进海外油气勘探拓展业务增量",
+      "实际控制人此前已完成股份增持展现信心"
+    ],
+    "risk_points": [
+      "近5日及近20日南向资金呈持续温和流出态势",
+      "国内油价遭遇年内最后一次降价调整",
+      "盘面资金博弈加剧，不时出现大单净卖出记录"
+    ]
+  },
+  "alerts_detected": []
+}
