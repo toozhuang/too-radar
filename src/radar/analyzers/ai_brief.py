@@ -6,6 +6,7 @@ import datetime as dt
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from typing import Any
 
@@ -84,16 +85,44 @@ def build_prompt(snapshot: dict[str, Any]) -> str:
     )
 
 
-def _call_gemini(prompt: str, api_key: str, model: str) -> dict[str, Any]:
-    url = (
-        f"https://generativelanguage.googleapis.com/v1beta/models/"
-        f"{model}:generateContent?key={api_key}"
+DEFAULT_GEMINI_CANDIDATES = (
+    "gemini-3.5-flash-lite",
+    "gemini-helium",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash",
+    "gemini-2.5-flash",
+)
+
+
+def _discover_gemini_models(api_key: str) -> list[str]:
+    """Query /v1beta/models to find available generateContent text models."""
+    req = urllib.request.Request(
+        "https://generativelanguage.googleapis.com/v1beta/models",
+        headers={"x-goog-api-key": api_key},
     )
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        data = json.loads(resp.read().decode("utf-8", errors="replace"))
+    candidates: list[str] = []
+    skip_tokens = ("embed", "imagen", "veo", "tts", "audio", "live", "image", "omni", "robotics", "computer-use")
+    for m in data.get("models") or []:
+        methods = m.get("supportedGenerationMethods") or []
+        if "generateContent" not in methods:
+            continue
+        name = str(m.get("name") or "").removeprefix("models/")
+        low = name.lower()
+        if not name or any(tok in low for tok in skip_tokens):
+            continue
+        if any(k in low for k in ("flash-lite", "helium", "flash")):
+            candidates.append(name)
+    return candidates
+
+
+def _call_gemini_single(prompt: str, api_key: str, model: str) -> dict[str, Any]:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = json.dumps(
         {
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {
-                "temperature": 0.2,
                 "responseMimeType": "application/json",
             },
         }
@@ -101,15 +130,68 @@ def _call_gemini(prompt: str, api_key: str, model: str) -> dict[str, Any]:
     req = urllib.request.Request(
         url,
         data=body,
-        headers={"Content-Type": "application/json"},
+        headers={
+            "Content-Type": "application/json",
+            "x-goog-api-key": api_key,
+        },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=35) as resp:
-        data = json.loads(resp.read().decode("utf-8", errors="replace"))
+    try:
+        with urllib.request.urlopen(req, timeout=45) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="replace"))
+    except urllib.error.HTTPError as exc:
+        detail = ""
+        try:
+            detail = exc.read().decode("utf-8", errors="replace")[:260]
+        except Exception:
+            pass
+        raise RuntimeError(f"HTTP {exc.code} ({model}): {detail or exc.reason}") from exc
+
     candidates = data.get("candidates") or []
     parts = ((candidates[0].get("content") or {}).get("parts") or []) if candidates else []
-    text = "".join(p.get("text", "") for p in parts)
+    text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+    if not text:
+        text = "".join(p.get("text", "") for p in parts)
     return _extract_json_block(text)
+
+
+def _call_gemini(prompt: str, api_key: str, preferred_model: str = "") -> tuple[dict[str, Any], str]:
+    """Call Gemini with automatic fallback across current Flash models + live discovery."""
+    tried: list[str] = []
+    queue: list[str] = []
+    if preferred_model:
+        queue.append(preferred_model)
+    for m in DEFAULT_GEMINI_CANDIDATES:
+        if m not in queue:
+            queue.append(m)
+
+    last_err: Exception | None = None
+    for model in queue:
+        tried.append(model)
+        try:
+            return _call_gemini_single(prompt, api_key, model), model
+        except Exception as exc:
+            last_err = exc
+            # Retry next model on 404 (not found / retired) or 429 (quota)
+            if "HTTP 404" in str(exc) or "HTTP 429" in str(exc):
+                continue
+            raise
+
+    # Live model discovery fallback if all static candidates failed
+    try:
+        discovered = _discover_gemini_models(api_key)
+        for model in discovered:
+            if model in tried:
+                continue
+            try:
+                return _call_gemini_single(prompt, api_key, model), model
+            except Exception as exc:
+                last_err = exc
+                continue
+    except Exception:
+        pass
+
+    raise RuntimeError(str(last_err or "No available Gemini model found"))
 
 
 def _call_openai_compat(
@@ -208,9 +290,9 @@ def generate_ai_brief(
     prompt = build_prompt(snapshot)
     try:
         if gemini_key:
-            model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
-            raw = _call_gemini(prompt, gemini_key, model)
-            return normalize_ai_brief(raw, "gemini", model, generated_at)
+            preferred = os.environ.get("GEMINI_MODEL", "").strip()
+            raw, used_model = _call_gemini(prompt, gemini_key, preferred)
+            return normalize_ai_brief(raw, "gemini", used_model, generated_at)
         else:
             base_url = os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1").strip() or "https://api.openai.com/v1"
             model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini").strip() or "gpt-4o-mini"
