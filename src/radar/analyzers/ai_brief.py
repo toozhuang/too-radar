@@ -268,9 +268,10 @@ def generate_ai_brief(
     now_hkt: dt.datetime,
     previous_brief: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Generate AI research brief if GEMINI_API_KEY or OPENAI_API_KEY is configured."""
+    """Generate AI research brief with automatic failover across Gemini and OpenAI-compatible providers."""
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     openai_key = os.environ.get("OPENAI_API_KEY", "").strip()
+    provider_pref = os.environ.get("AI_PROVIDER", "auto").strip().lower() or "auto"
     generated_at = now_hkt.strftime("%Y-%m-%d %H:%M HKT")
 
     if not gemini_key and not openai_key:
@@ -287,32 +288,56 @@ def generate_ai_brief(
             "setup_hint": "在 GitHub 仓库 Settings → Secrets 中添加 GEMINI_API_KEY（或 OPENAI_API_KEY + OPENAI_BASE_URL），下次运行即自动生成 AI 投研简报。",
         }
 
-    prompt = build_prompt(snapshot)
-    try:
+    # Build ordered provider chain for failover
+    chain: list[str] = []
+    if provider_pref == "openai":
+        if openai_key:
+            chain.append("openai")
         if gemini_key:
-            preferred = os.environ.get("GEMINI_MODEL", "").strip()
-            raw, used_model = _call_gemini(prompt, gemini_key, preferred)
-            return normalize_ai_brief(raw, "gemini", used_model, generated_at)
-        else:
-            base_url = os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1").strip() or "https://api.openai.com/v1"
-            model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini").strip() or "gpt-4o-mini"
-            raw = _call_openai_compat(prompt, openai_key, base_url, model)
-            return normalize_ai_brief(raw, "openai_compat", model, generated_at)
-    except Exception as exc:
-        if previous_brief and previous_brief.get("status") == "ready":
-            return {
-                **previous_brief,
-                "stale_warning": f"本次 AI 简报刷新失败（已保留上次有效简报）：{exc}",
-            }
+            chain.append("gemini")
+    elif provider_pref == "gemini":
+        if gemini_key:
+            chain.append("gemini")
+        if openai_key:
+            chain.append("openai")
+    else:
+        if gemini_key:
+            chain.append("gemini")
+        if openai_key:
+            chain.append("openai")
+
+    prompt = build_prompt(snapshot)
+    errors: list[str] = []
+    for prov in chain:
+        try:
+            if prov == "gemini":
+                preferred = os.environ.get("GEMINI_MODEL", "").strip()
+                raw, used_model = _call_gemini(prompt, gemini_key, preferred)
+                return normalize_ai_brief(raw, "gemini", used_model, generated_at)
+            else:
+                base_url = os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1").strip() or "https://api.openai.com/v1"
+                model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini").strip() or "gpt-4o-mini"
+                raw = _call_openai_compat(prompt, openai_key, base_url, model)
+                return normalize_ai_brief(raw, "openai_compat", model, generated_at)
+        except Exception as exc:
+            errors.append(f"{prov}: {exc}")
+            continue
+
+    combined_err = " | ".join(errors)
+    if previous_brief and previous_brief.get("status") == "ready":
         return {
-            "status": "error",
-            "provider": "gemini" if gemini_key else "openai_compat",
-            "model": None,
-            "generated_at": generated_at,
-            "headline": "",
-            "stance": "暂不可用",
-            "top_events": [],
-            "bull_points": [],
-            "risk_points": [],
-            "error": str(exc),
+            **previous_brief,
+            "stale_warning": f"本次 AI 简报刷新失败（已保留上次有效简报）：{combined_err}",
         }
+    return {
+        "status": "error",
+        "provider": chain[0] if chain else None,
+        "model": None,
+        "generated_at": generated_at,
+        "headline": "",
+        "stance": "暂不可用",
+        "top_events": [],
+        "bull_points": [],
+        "risk_points": [],
+        "error": combined_err,
+    }
