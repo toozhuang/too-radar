@@ -7,9 +7,9 @@
     "subtitle": "3888.HK 港股行情 · 雷军增持与股权 · WPS AI / 金山云 · 披露易公告与北水",
     "accent": "#2563eb"
   },
-  "updated_at": "2026-12-26 16:10 HKT",
-  "updated_iso": "2026-12-26T16:10:26.252362+08:00",
-  "date": "2026-12-26",
+  "updated_at": "2026-12-27 19:01 HKT",
+  "updated_iso": "2026-12-27T19:01:42.545396+08:00",
+  "date": "2026-12-27",
   "market": {
     "display_symbol": "3888.HK",
     "currency": "HKD",
@@ -809,28 +809,23 @@
     "news_metrics": {
       "count_24h": 0,
       "count_48h": 0,
-      "count_7d": 10,
-      "avg_daily_7d": 1.4
+      "count_7d": 5,
+      "avg_daily_7d": 0.7
     },
     "sentiment": {
-      "positive": 1,
-      "neutral": 8,
+      "positive": 0,
+      "neutral": 4,
       "negative": 1,
-      "total": 10,
-      "positive_pct": 10.0,
-      "negative_pct": 10.0,
-      "bias_label": "中性均衡"
+      "total": 5,
+      "positive_pct": 0.0,
+      "negative_pct": 20.0,
+      "bias_label": "偏谨慎"
     },
     "daily_buzz": [
       {
-        "date": "12-20",
-        "full_date": "2026-12-20",
-        "count": 2
-      },
-      {
         "date": "12-21",
         "full_date": "2026-12-21",
-        "count": 3
+        "count": 2
       },
       {
         "date": "12-22",
@@ -845,7 +840,7 @@
       {
         "date": "12-24",
         "full_date": "2026-12-24",
-        "count": 2
+        "count": 1
       },
       {
         "date": "12-25",
@@ -856,24 +851,21 @@
         "date": "12-26",
         "full_date": "2026-12-26",
         "count": 0
+      },
+      {
+        "date": "12-27",
+        "full_date": "2026-12-27",
+        "count": 0
       }
     ],
     "hot_keywords": [
       {
         "keyword": "金山办公",
-        "count": 5
+        "count": 4
       },
       {
         "keyword": "AI",
-        "count": 3
-      },
-      {
-        "keyword": "增持",
-        "count": 1
-      },
-      {
-        "keyword": "南向资金",
-        "count": 1
+        "count": 2
       },
       {
         "keyword": "信创",
@@ -904,12 +896,12 @@
       {
         "id": "leijun_capital",
         "label": "雷军增持与回购",
-        "count": 1
+        "count": 0
       },
       {
         "id": "wps_ai",
         "label": "WPS与AI",
-        "count": 5
+        "count": 4
       },
       {
         "id": "kingsoft_cloud",
@@ -929,13 +921,13 @@
       {
         "id": "general",
         "label": "其他动态",
-        "count": 4
+        "count": 1
       }
     ],
     "summary_lines": [
       "最新收盘 19.86 港元（-1.97%），成交额 1.17 亿港元，当日跑输恒生科技 2.78%。",
       "南向港股通合计持股 2.09 亿股（占总股本 15.23%），近 5 日估算净流向 +0.10 亿、近 20 日 -2.49 亿港元（北水温和流出）。",
-      "近 7 日收录高相关财经资讯 10 条，当前雷达热度 15/100（冷静观望），焦点集中在「金山办公、AI、增持、南向资金」，舆情情绪中性均衡。"
+      "近 7 日收录高相关财经资讯 5 条，当前雷达热度 15/100（冷静观望），焦点集中在「金山办公、AI、信创、目标价」，舆情情绪偏谨慎。"
     ]
   },
   "filings": [
@@ -988,16 +980,6 @@
       "file_type": "PDF",
       "file_size": "150KB",
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1104/2026110400535_c.pdf"
-    },
-    {
-      "id": "12384651",
-      "title": "內幕消息：北京金山辦公軟件股份有限公司截至二零二六年九月三十日止九個月的主要財務資料及指標",
-      "published_at": "2026-10-27 18:52",
-      "tag": "earnings",
-      "tag_label": "业绩与财报",
-      "file_type": "PDF",
-      "file_size": "558KB",
-      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1027/2026102700911_c.pdf"
     }
   ],
   "news": [
@@ -1023,31 +1005,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "e4712962e54b",
-      "title": "金山软件（03888.HK）：12月23日南向资金增持1.26万股",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeXV5OW1RcUVSRGdBcHo3UDhROFZIVVI4Sm1BanA0T2ZNcUllU2VwTTlMUW85bFRVcWcxVlQzYWZsOVFsTWVoSkdURnQ4bGd5aWNaTE5IQS1yZFRLUjR1V3ZhUk4zd3k3LWRJNmd4Z21jbDJkdmpkLXZoblFQVTNOMjZHcGktZTlmakxUQg?oc=5",
-      "source": "搜狐网",
-      "feed_name": "Google News 雷军增持/股权(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 03:38",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T03:38:38+08:00",
-      "categories": [
-        {
-          "id": "leijun_capital",
-          "label": "雷军增持与回购"
-        }
-      ],
-      "category_ids": [
-        "leijun_capital"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "增持"
-      ]
     },
     {
       "id": "df5dc4be3ebe",
@@ -1090,29 +1047,6 @@
       ],
       "category_ids": [
         "wps_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "99662b06bd0f",
-      "title": "1989-Born Renmin University of China PhD Raises Tens of Millions Yuan Financing with Single 8-Gram Bean, Securing Investments from Shunwei Capital & Kingsoft Office",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80cGZhSER3aEJhaUh3R0V3LVRKeFN5MjFRcnpCQlY0dmRnV1I1bVZhb1pwdHoxQ0FtczZsREJvUVNSbnVPaGZCUXZGdUpTY3ZBVlBr?oc=5",
-      "source": "36Kr",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-21 08:53",
-      "published_date": "2026-12-21",
-      "published_iso": "2026-12-21T08:53:02+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1170,75 +1104,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "8e9c551bc4da",
-      "title": "Lei Jun’s 29.96% Problem: Why a Kingsoft Voting Pact Suddenly Ended",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHJwYjJZY3JmMG5wSGRybmdaSkF2eHJCMEtiVWc4ZHVSX094M25PUVBqYmRqQmdMcWRaVVFET002eVdzb3FjZFhxTG9PcE1SYkZKdEN6UUVTTUNlMS04aFQyd1FPSjU1TlFLTGtmcXRORFN5alJaQnhCTGhJZ2xKdVRWS0pEeDE1WmhZMWw4SQ?oc=5",
-      "source": "Vocal",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-13 17:33",
-      "published_date": "2026-12-13",
-      "published_iso": "2026-12-13T17:33:05+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "df45c1e6eb9a",
-      "title": "金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ndWFqSzlwWENCdTJ2SzdxbzdCUHJ5Q1RtX3F3Z2ZzRVNVOWpTRnlXaDU0YTF6QnEzSHdZR2pGckRfUXFnelMwNHdPQk1pTjJzS3I4eUFNemU?oc=5",
-      "source": "驱动之家",
-      "feed_name": "Google News WPS AI/金山云(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-13 16:00",
-      "published_date": "2026-12-13",
-      "published_iso": "2026-12-13T16:00:00+08:00",
-      "categories": [
-        {
-          "id": "wps_ai",
-          "label": "WPS与AI"
-        }
-      ],
-      "category_ids": [
-        "wps_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "1537f533ed40",
-      "title": "Zou Tao, Chief Executive Officer of Kingsoft Corporation (03888), was awarded the title of \"Best CEO.\"",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNNmFqUkVwYkN2ZmZ3bGMwbUdfMHFQb2wtUFlSSU5rR0laYVJUUjdMLXl3QjFzSnlYeG9hZllzZmxNTmJDcVV4OVRYR2ZnMFBEOGRKaXZCVnQtTWdUbXZ4MnBXTkljS29tQUtDNFhIUlZKZFdJUlhiUXIxVGFHdjlram52Q0UwNm92emQyMHQ3N2NaNkRpWTg2OWNUZUQ4c1JGUVpjNnYxYUxDeGRyaVRmUzVpMlU2bDQxREYybFUwd3RPTEdjaUFNNV9BS00wVEdyTlZ6NUJiNkdDcm1iT3lON2lRSk1qZDZVZ1hBdE1RUnV2Qm9ZZUdzRkozTjB5QzJnazdWbnJtM3NZYldKYmlOMVo3cXBWSjcxaVV0OEptWk1IdWxfMHNCY1FMN2JzREVoZ0E2RE5ncEFvTmpaNlRFM1hNTDJRaVRmUmV0QzFsTzdLYzhtT2txUDJaVWhELUU?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-13 16:00",
-      "published_date": "2026-12-13",
-      "published_iso": "2026-12-13T16:00:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
     }
   ],
   "feed_statuses": [
@@ -1250,12 +1115,12 @@
     {
       "name": "Google News 雷军增持/股权(简中)",
       "status": "ok",
-      "fetched": 9
+      "fetched": 7
     },
     {
       "name": "Google News WPS AI/金山云(简中)",
       "status": "ok",
-      "fetched": 11
+      "fetched": 9
     },
     {
       "name": "Google News 研报/西山居(简中)",
@@ -1265,12 +1130,13 @@
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 6
+      "fetched": 5
     },
     {
       "name": "Google News 国际(EN)",
-      "status": "ok",
-      "fetched": 6
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fetched": 0
     }
   ],
   "warnings": [],
@@ -1278,37 +1144,38 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-26 16:10 HKT",
-    "headline": "金山软件股价窄幅调整，南向资金近期呈现温和流出态势",
+    "generated_at": "2026-12-27 19:01 HKT",
+    "headline": "金山软件股价窄幅收跌，北水延续温和流出，机构评级与投融资动态呈现分化",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "金山办公与顺为资本联合投资智能硬件项目",
+        "title": "股价表现与资金面流向",
+        "impact": "短期噪音",
+        "summary": "金山软件收盘报19.86港元，跌1.97%，成交额1.17亿港元，PE(TTM)为12.3；南向资金近20日净流出2.49亿港元，北水呈温和流出态势。"
+      },
+      {
+        "title": "金山办公AI矩阵进展与机构评级",
         "impact": "基本面",
-        "summary": "金山办公联合顺为资本参与了WithEcho数千万元的天使轮融资，布局AI与创新硬件赛道。"
+        "summary": "高盛指出金山办公AI产品矩阵持续扩容但变现爬坡仍需时间，维持卖出评级并将目标价下调至196元；同时行业面临回款节奏不稳定等分歧。"
       },
       {
-        "title": "金山软件终止投票同意安排引发市场关注",
-        "impact": "短期噪音",
-        "summary": "公司于12月上旬发布自願公告宣布终止投票同意安排，引发相关治理结构与股权层面的讨论。"
-      },
-      {
-        "title": "高盛维持金山办公卖出评级并下调目标价",
-        "impact": "短期噪音",
-        "summary": "高盛指出其AI产品矩阵扩容但变现爬坡仍需时间，维持“卖出”评级并将目标价下调至196元。"
+        "title": "金山办公参与对外天使轮融资",
+        "impact": "资金催化",
+        "summary": "顺为资本与金山办公共同出手，参与AI相关项目WithEcho的数千万元天使轮融资，拓展业务边界。"
       }
     ],
     "bull_points": [
-      "PE(TTM)为12.3倍，估值具备一定安全边际",
-      "金山办公持续拓展AI产品矩阵并参与外部创投布局"
+      "金山办公AI产品矩阵持续扩容，积极布局前沿应用投资",
+      "当前估值对应PE(TTM)处于12.3倍，具备一定安全边际"
     ],
     "risk_points": [
-      "近20日南向资金累计净流出达2.49亿港元，北水呈温和流出",
-      "机构对AI产品商业化变现进度持审慎态度并下调目标价"
+      "南向港股通近20日呈持续流出态势，短期资金面承压",
+      "机构指出AI变现爬坡仍需时间，行业整体回款节奏不稳定"
     ]
   },
   "alerts_detected": [],
   "available_dates": [
+    "2026-12-27",
     "2026-12-26"
   ]
 }

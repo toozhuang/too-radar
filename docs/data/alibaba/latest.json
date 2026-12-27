@@ -7,9 +7,9 @@
     "subtitle": "9988.HK 港股行情 · 阿里云与通义 AI · 电商与回购 · 披露易公告与北水",
     "accent": "#ea580c"
   },
-  "updated_at": "2026-12-26 16:10 HKT",
-  "updated_iso": "2026-12-26T16:10:26.252362+08:00",
-  "date": "2026-12-26",
+  "updated_at": "2026-12-27 19:01 HKT",
+  "updated_iso": "2026-12-27T19:01:42.545396+08:00",
+  "date": "2026-12-27",
   "market": {
     "display_symbol": "9988.HK",
     "currency": "HKD",
@@ -798,35 +798,30 @@
     "operating_cf_per_share": "0.8132"
   },
   "heat": {
-    "score": 44,
-    "level": "normal",
-    "label": "常规关注",
+    "score": 28,
+    "level": "cool",
+    "label": "冷静观望",
     "components": {
-      "news_heat": 64,
+      "news_heat": 29,
       "volume_heat": 20,
       "catalyst_heat": 42
     },
     "news_metrics": {
-      "count_24h": 5,
-      "count_48h": 22,
+      "count_24h": 3,
+      "count_48h": 10,
       "count_7d": 45,
       "avg_daily_7d": 6.4
     },
     "sentiment": {
-      "positive": 5,
-      "neutral": 39,
-      "negative": 1,
+      "positive": 4,
+      "neutral": 41,
+      "negative": 0,
       "total": 45,
-      "positive_pct": 11.1,
-      "negative_pct": 2.2,
+      "positive_pct": 8.9,
+      "negative_pct": 0.0,
       "bias_label": "偏暖"
     },
     "daily_buzz": [
-      {
-        "date": "12-20",
-        "full_date": "2026-12-20",
-        "count": 0
-      },
       {
         "date": "12-21",
         "full_date": "2026-12-21",
@@ -845,69 +840,81 @@
       {
         "date": "12-24",
         "full_date": "2026-12-24",
-        "count": 29
+        "count": 22
       },
       {
         "date": "12-25",
         "full_date": "2026-12-25",
-        "count": 12
+        "count": 13
       },
       {
         "date": "12-26",
         "full_date": "2026-12-26",
-        "count": 4
+        "count": 9
+      },
+      {
+        "date": "12-27",
+        "full_date": "2026-12-27",
+        "count": 1
       }
     ],
     "hot_keywords": [
       {
+        "keyword": "Qwen",
+        "count": 8
+      },
+      {
         "keyword": "AI",
         "count": 5
-      },
-      {
-        "keyword": "Qwen",
-        "count": 4
-      },
-      {
-        "keyword": "天猫",
-        "count": 2
       },
       {
         "keyword": "阿里云",
         "count": 1
       }
     ],
-    "analyst_signals": [],
+    "analyst_signals": [
+      {
+        "broker": "机构观点",
+        "action": "",
+        "stance": "",
+        "target_price_hkd": null,
+        "title": "Alibaba Group (NYSE:BABA) Cut to Hold (C-) at Weiss Ratings",
+        "source": "MarketBeat",
+        "published_at": "2026-12-26 19:24",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXUtSWtGLThZLWxNcUJEODdSZXVTUGFycHpnenZwTDZnSFNxQ0VJdFU5Z0xtcExXSDdCdzlpNWw2YWJybXZCQlJkTnZhRGV3X3FkbHBoZjlwcXdXM01IY2ljR21WZEFudXBFS0lQckZFU2ZiYldRUnk2ZWlXWXNGckdaUnhxc0V5OV9Rckl6N0VDZHJ3SHhJQjFZQW1OLUNJQV9RakVocU41bVNPd3RNVy1TWE4zcjQ?oc=5"
+      }
+    ],
     "category_counts": [
       {
         "id": "cloud_ai",
         "label": "阿里云与AI",
-        "count": 11
+        "count": 16
       },
       {
         "id": "ecommerce",
         "label": "电商与零售",
-        "count": 2
+        "count": 0
       },
       {
         "id": "buyback_earnings",
         "label": "回购与财报",
-        "count": 8
+        "count": 6
       },
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 5
+        "count": 4
       },
       {
         "id": "general",
         "label": "其他动态",
-        "count": 25
+        "count": 23
       }
     ],
     "summary_lines": [
       "最新收盘 83.75 港元（-0.12%），成交额 16.56 亿港元，当日跑输恒生科技 0.93%。",
       "南向港股通合计持股 19.58 亿股（占总股本 9.82%），近 5 日估算净流向 -1.94 亿、近 20 日 +11.79 亿港元（北水温和流入）。",
-      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 44/100（常规关注），焦点集中在「AI、Qwen、天猫、阿里云」，舆情情绪偏暖。"
+      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 28/100（冷静观望），焦点集中在「Qwen、AI、阿里云」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -994,15 +1001,153 @@
   ],
   "news": [
     {
-      "id": "640ce7b595ae",
-      "title": "阿里B2B将进一步打通1688和阿里国际站",
-      "url": "https://finance.eastmoney.com/a/202612263964913110.html",
-      "source": "东方财富网",
-      "feed_name": "东方财富港股核心资讯",
-      "lang": "zh-CN",
-      "published_at": "2026-12-26 11:11",
+      "id": "10789ac7cdca",
+      "title": "Alibaba (BABA) Keeps Making News. Can It Cover the AI Bill?",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa24zS2hkSmQ4WFJ6Qy1yUnVxYm9ha2dMNm1qX01weVhHUHJ2Y0ZjTmhWeV92SHVRdW90cURRcVVaOE1QX0RBc3NSTjZrQ1Y1cG9acFRPWmlicU5qM1VYYmo4TmI0eERvaldKU09md0VaSVBrcVV6R0hmandyYnlwYmtHVUpRUnZ6Ri1FX3J1eklxdS1HbVhuLThiaw?oc=5",
+      "source": "Yahoo Finance",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-27 05:30",
+      "published_date": "2026-12-27",
+      "published_iso": "2026-12-27T05:30:19+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "18f7bb6969a3",
+      "title": "Alibaba's HappyShrimp 2.0 clones singing voices for 10-minute songs",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUNxTWF2SGNpS2xWcUo4NTZ1aktNc01vRDFael81QTZsMkpGQzkwbjFEZUFfSk1kbXI0WEY2NDUwRmxHSDVwOEtYdTBiUEFEa3FLT21KSkFOODNwdnU4S2MwQXd4OVlXUXVKakYtS0JIUW1tZjRlY09DYVlOZzBFN3JPNTE5c1NBOWpucGlPNA?oc=5",
+      "source": "MLQ.ai",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-26 20:24",
       "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T11:11:50+08:00",
+      "published_iso": "2026-12-26T20:24:32+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ae93805462ca",
+      "title": "Alibaba Group (NYSE:BABA) Cut to Hold (C-) at Weiss Ratings",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXUtSWtGLThZLWxNcUJEODdSZXVTUGFycHpnenZwTDZnSFNxQ0VJdFU5Z0xtcExXSDdCdzlpNWw2YWJybXZCQlJkTnZhRGV3X3FkbHBoZjlwcXdXM01IY2ljR21WZEFudXBFS0lQckZFU2ZiYldRUnk2ZWlXWXNGckdaUnhxc0V5OV9Rckl6N0VDZHJ3SHhJQjFZQW1OLUNJQV9RakVocU41bVNPd3RNVy1TWE4zcjQ?oc=5",
+      "source": "MarketBeat",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-26 19:24",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T19:24:06+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "e13dcd5547e3",
+      "title": "Developers strip 97% of neurons from Alibaba’s Qwen model and keep its reasoning core",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmp4SXgtdEVhQWtHWF9YRG91OURJSjhBTlFnYndWWHRvSFhDYUhtVFZndWJGTUxLZFEwdWt4SVVVVGZiRXZUTC1hcURRdmNkLVRnSlRvSVVQaG1hNVk2STktanNRVzJFNXJ1N1BpSG9rN0lsRVloamJfY1pSZzJNcjlzVGNkVWt3VGl5NGt2bk8wdzFiRGhuNXUxSW5yV0V6NzhaTnZvYW9QVG5UTjAw?oc=5",
+      "source": "Arageek",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-26 18:30",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T18:30:45+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "70a2387ab12d",
+      "title": "Project Cale strips 97% of MoE neurons from Alibaba's Qwen model, says reasoning survives",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HZ0pRcnVSRDk2UXhLRFU3SExSelFVcGpRZi1ZWWgtR1ZhVWhHQng4ZGJkLUM1UUlUTkVMZUM2OUhOZGZsNjNsY1YwMXZKdE5tOVAzMWdta1l5ZUVRX3VVTXE2eVd0SFpGbDQtd3loM1ZIMnpxQkVJ?oc=5",
+      "source": "Crypto Briefing",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-26 16:04",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T16:04:33+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "64ae3d8e4fe3",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5",
+      "source": "The Decoder",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-26 16:00",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T16:00:06+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "2b0bf949ab83",
+      "title": "討論牆 | 阿里巴巴發表新音樂模型 能模仿唱腔且單曲長度達10分鐘",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TRHQ3UmFOcnFBamxMcXhhSWJqZEx3RTFJTHlvY2Y1clVMZjR1b2RPOXRCTHUwYkw1MVBJdUdya3ZmTFZ0WmpTTWZac09ldW1wVHRYbkdsM25tdmYzTF9wdlBnQWM?oc=5",
+      "source": "LINE TODAY",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-26 13:25",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T13:25:03+08:00",
       "categories": [
         {
           "id": "general",
@@ -1063,15 +1208,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "7d49d499a142",
-      "title": "监管风暴后的反思：阿里战略投入小气，下个五年能否逆风翻盘？",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kVERBWmVXRWJ4a1kxcXo1SVhRR0RiZ1VTN0pBMnhYeG4xamhyUE9NS2pxenN3UENTcEw5a1BKN1VUOUY3OW9zOGNVU2FaeGUyY1VDamlXQWE?oc=5",
-      "source": "Longbridge",
-      "feed_name": "Google News 阿里财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-26 03:33",
+      "id": "01c84bd158be",
+      "title": "Alibaba Group Holding Limited (BABA) Stock forecasts",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3F2QmczcnNjbmlWODV3T3pYZHdidkNFQ1BmaE1CRjdGLXE4VG1aeGdVdTJnTC1vZ011QUtTWG1IM1gzQXVnY3o4czBxWEo1VGNoWl9FdGxGREFoMzJEUzg3UmN3dWc4WEs0dGlBOXg1ekhFSVJhVnB0QjNOcWJLTVY0WDJvQVJocHpYLW55ZVE?oc=5",
+      "source": "Yahoo Finance Australia",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-26 00:57",
       "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T03:33:22+08:00",
+      "published_iso": "2026-12-26T00:57:49+08:00",
       "categories": [
         {
           "id": "general",
@@ -1081,11 +1226,9 @@
       "category_ids": [
         "general"
       ],
-      "sentiment": "negative",
-      "sentiment_label": "需关注风险",
-      "sentiment_signals": [
-        "监管"
-      ]
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
     },
     {
       "id": "5bd5c9fcf9a6",
@@ -1111,15 +1254,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "e1303bd825de",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出88.96萬股，成交價$83.75，涉資7.45千萬",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrdElMY29ZYTRtanA1MWRicXdJb0d5WnJmR3lESHRoaDhMM2V2ekFvb1ZGRHRQSW45VlhhdGZpU0hOdnNEdWpheExwTTFtTVFwODVHWUZuX1RMT0E2MGlLdXVIRnNTbWNSOEtvSWVKcHk?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-25 12:52",
+      "id": "041ca3ddf928",
+      "title": "Alibaba Group (BABA) Stock Forecast and Price Target 2026",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJSGhtVEg5cUotWldWUHUzWGY1Wm1kbGdLRTNQYS1EV1NWYXNVcmVMTTQ2QWpfWXVqNW1rNS1aNGMzcFh1VExXWWRTZEdUamQ1VlZDTjFSazNOeU52Y0d2NXpsaw?oc=5",
+      "source": "MarketBeat",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-25 16:00",
       "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T12:52:30+08:00",
+      "published_iso": "2026-12-25T16:00:00+08:00",
       "categories": [
         {
           "id": "general",
@@ -1134,15 +1277,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "49fa9e133b13",
-      "title": "Alibaba Group Holding Limited (BABA) Stock forecasts",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaV9mZmJmWDR2OG9PUHlkX0Z2ZEtXV18tckZZTnZPUUZJbTZTcDhxWVdNbGZHQkotbVlyRVFRbE9UaXh3cGZzcDI2TWtqVU00ZDJhbkxibFQzVWQ5N1ZiZUd1YUt3cERlcFZJU0ZodmFsSTI3SVpYZUdEMWU1T3hwaTVsZXJhV3dkazltYTVqMm0?oc=5",
-      "source": "Yahoo Finance UK",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-25 11:55",
+      "id": "e1303bd825de",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出88.96萬股，成交價$83.75，涉資7.45千萬",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrdElMY29ZYTRtanA1MWRicXdJb0d5WnJmR3lESHRoaDhMM2V2ekFvb1ZGRHRQSW45VlhhdGZpU0hOdnNEdWpheExwTTFtTVFwODVHWUZuX1RMT0E2MGlLdXVIRnNTbWNSOEtvSWVKcHk?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-25 12:52",
       "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T11:55:41+08:00",
+      "published_iso": "2026-12-25T12:52:30+08:00",
       "categories": [
         {
           "id": "general",
@@ -1249,9 +1392,55 @@
       "sentiment_signals": []
     },
     {
+      "id": "7319df2aa68a",
+      "title": "Alibaba Stock Price Forecast. Should You Buy BABA?",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wOGNySElvWEg2NzI0TUZmQk1WMUpKcHFUaDU0MUhDelozYmpYQ1lTNDdsaG81TFpwMnVaY1NodmtWczRJZVlHSQ?oc=5",
+      "source": "StockInvest.us",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-25 06:42",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T06:42:34+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "b3d7033cd81f",
       "title": "阿里巴巴期權聚焦：12月24日成交6.92萬張，未平倉合約為210.18萬張",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTERMdFlmTTRSVzlkZW9ROTV0b1pZd1UzOVhvOGVMVzlUa1BHNWNPWFVmS1UyWk5IbW1hY2RsMFk1eV9URVV3Si1YSmk2RGlGVFBXUUdqVGxaNmwzeDN0amppa2FZWDE2ZVpHamdrT2N0VDVsV0tBMUVvUEN2Mk1Ya0pjaFJ1RnA4eEZmZlBMcE54Y2VmT2dONE5wamc0TUZfajV3TzNnSQ?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-25 05:30",
+      "published_date": "2026-12-25",
+      "published_iso": "2026-12-25T05:30:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "94f19a7a7c8b",
+      "title": "Alibaba Options Spot-On: On December 24th, 69,227 Contracts Were Traded, With 2.1 Million Open Interest",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQnRPc0hBdDhSa05BT0VCYXJybVRKUG5rMzVwZWVabGp4LWhEUVFfWHpFZ3VhcjhaM19xN3NEQUdYeFRFNHlncmtpeG9EZG5PUjF5SllZZHlUMWl2YThxWXlYYTR3TG5SWE9PMFhIRDV5ZGI3YmxUT3h0X2xROTUxVVZoT0NHS1ptVkowRmVaWTE3RlVjMXFUSWNWTkt6aHlFVklxazhqdw?oc=5",
       "source": "富途牛牛",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
@@ -1289,29 +1478,6 @@
       ],
       "category_ids": [
         "buyback_earnings"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "e6cbce200b59",
-      "title": "Trump’s Team Extends the China Trade Truce to July 10, 2027. That’s Six More Months of Relief for PDD and Alibaba",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNXZIdEJaaFVITkJUazRrZEJ4VVVZVUpwTzdDSTV2NFZhTk95UEFTNlBidW15QmhWSU9lTkRlOE9GNmN3LWhQdDliOGg0aFVKdHptUU5NS2c2c0dnd3ZHUUE2NGJNTkV1ajhRUC1JaXFyUWJXVlFHX3R1ZExaUFhlMlNjWDZtbERGd1ZpVkItd0trcnl3dFJnR0tNQVBKMU9ucVZTQmxjWE03YTZjOXlVTDVzakpQMV9jdlQ5WGdNRHpPSGFfdmZHMkFnX00zNXBWVVJXTw?oc=5",
-      "source": "TIKR.com",
-      "feed_name": "Google News 阿里财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 02:35",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T02:35:13+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1502,6 +1668,29 @@
       "sentiment_signals": []
     },
     {
+      "id": "228d64480857",
+      "title": "HKG:9988 - Alibaba Grp Hld/sh Sh Stock Price Forecast. Should You Buy 9988.HK?",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83NjNHUm1XbVJ0X1RwTFVoN3dKenlrVGd1N1NTVkJPT0laT2MzSVlCeXIzdXN2VGo4UmNKcmk1cUE4SmhPam1VV2dmSkY?oc=5",
+      "source": "StockInvest.us",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 18:17",
+      "published_date": "2026-12-24",
+      "published_iso": "2026-12-24T18:17:42+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "a95513aa07e9",
       "title": "Key facts: Alibaba outflows persist; cloud rises, e-commerce falls; Arete downgrades, targets cut",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0lvWjEyU0hQX1ZRX09CSWlHOUExaEVzY204eFhIcEF0SnFuZzBueWx0T0w5VUNIRGtyTk1UVENHa1c5dXRsVzJ2ekNtMjJvdVRvSmhKSWYzY2lDaTV5WGh3a2lZNDFmTjBrX09HcktYSEtWRWk3TE9ScW9jY1RvQmRQNFc4YlhkS3JTZnVLMjhtQlVZMlZKNHJkSG5VTVQ1NkptcnNQMThaNW01RVRGMmtRNloyY0FieUhVRHgta3VibHNsM3pEN19wcURyNTkzMmF5aEgyWHR5dGhzaHVMYjJZcXYyNlJP?oc=5",
@@ -1548,51 +1737,46 @@
       "sentiment_signals": []
     },
     {
-      "id": "b117a8b33e9d",
-      "title": "总经理空缺22个月后，“中国锅王”宣布：天猫前总裁靖捷担任公司总经理！股价今年涨超30%",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jaXNMakFVTXlFTXdMc3FRTFZfR3U2TjBBeFdfcXBZYjBVb0Y2Z1o0UVgxYjV1Z3FJUlpyX0pwV3Nqa3JfcUpYcVhhOXp0ODhPSWREaGRNeXNCUnRuV3VmMmNlYm8zZw?oc=5",
-      "source": "每日经济新闻",
-      "feed_name": "Google News 阿里财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 14:56",
+      "id": "84fe3969e8a9",
+      "title": "Qwen vs ChatGPT (2026): Scores, Prices, Privacy, Verdict",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OQ1VNZkRZQWd1enVtNjR4MFpfZlZpRUwxa3VCYjExSXBjN3ZTMHFKMDVJQTlOZk5XcHdQTEpENVJSaVo0SGx2TlUyckY?oc=5",
+      "source": "Fello AI",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 16:00",
       "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T14:56:00+08:00",
+      "published_iso": "2026-12-24T16:00:00+08:00",
       "categories": [
         {
-          "id": "ecommerce",
-          "label": "电商与零售"
-        },
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
         }
       ],
       "category_ids": [
-        "ecommerce",
-        "buyback_earnings"
+        "cloud_ai"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
     },
     {
-      "id": "bf4fd2996215",
-      "title": "急救中国业务 传LV破例登天猫推亲民货",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcXF0QjBJdkFJbk4zX1NxdWpEbnBpNUdFYjEwSk4tSUY1Rkg2dmM0azZ2Qkg1MjFIV2hFU255SE5ORW1OQ3Q4dnFsUTVOMVQzc1pLRThseXlFSkVjSXh1Z2RmSWdJQVNmWHdSQ085Rmh2ZUM0ZExlUTVGQnFSZGVIR1R2aUJnbk1MaG5oZ19LOGdUZDNMd2NxdWxFbHZtX1pieHQzOEY5aFREVmlIMmVLbXV5cGRpenVLT0FkRS0yU1ltUjRKRXBCTFlTYXFQdlUtbWF6V0V1MDFLSjVGRExpUUU1cVg4NktPczdlZktQN1FMbG94YVJzSkpEZ1dLcmFOZzNZVmN4MmZUNHJiMjd6aER4QUp3QQ?oc=5",
-      "source": "China Press",
-      "feed_name": "Google News 阿里财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 14:34",
+      "id": "630d56a40f4c",
+      "title": "Alibaba (BABA) Earnings Dates, Call Summary & Reports",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwYXR1VFZnd1NERzhTRVBCUWluQkpweW9jNnE5RFZib3AzdWVmVHFTR1JvTGJsTDRITjU1cC1KekxONzVkcGxySW55Wmw1YmI5cXAtR0hTQlQ?oc=5",
+      "source": "TipRanks",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-24 14:17",
       "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T14:34:55+08:00",
+      "published_iso": "2026-12-24T14:17:28+08:00",
       "categories": [
         {
-          "id": "ecommerce",
-          "label": "电商与零售"
+          "id": "buyback_earnings",
+          "label": "回购与财报"
         }
       ],
       "category_ids": [
-        "ecommerce"
+        "buyback_earnings"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1616,29 +1800,6 @@
       ],
       "category_ids": [
         "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "1fcf39b52e68",
-      "title": "12月南向净流入超300亿！腾讯、阿里领涨，AI应用走向收入",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXVHa3pYOHRYRGFzUHF2VWZYLXlZVEZGaHR6SVRyMk9wNTVxRVpfNklYWGxmcXRuZ0xLSlNiTmo2UmVLaXBERm1qT3N3ME9JLXVvazBweklfZWw4ekdBZHBYRlc3bmc1X3FUSUg1WXU1dWlHMklCR0VLR0hfU3FqRng5VFlhVUlxVzdIZXZhR3lqS1BDbjh2aE1tTjRrc0pra1VBRA?oc=5",
-      "source": "新浪财经_金融信息服务商",
-      "feed_name": "Google News 阿里云/通义AI(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 13:15",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T13:15:00+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1675,38 +1836,15 @@
       ]
     },
     {
-      "id": "956ed7103245",
-      "title": "Alibaba Group Holding Limited (BABA) 股票預測",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlVtdy1ILXlYcFJqa1V0UXZ2aURmN0laa2g0Rzc2c2UtU0RjTU5ldGRjaXdWeHNkTnNyQkxHYWxWejFhdldsclZZNGp0VUFwU2ZtTHJfbTlmWFJSOWloX0Y4SEZydGZsU0pyUGZYNHlKNHJuc0hCZE91cklnQ3F1U1MtMmJxb3RqX0hsRGZfVTY?oc=5",
-      "source": "Yahoo 財經",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-24 12:35",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T12:35:51+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "b62607e03cf5",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入8.55萬股，成交價$83.3，涉資712.215萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yelBwUXpaSHdVUWxJNWdINlFMRmtvVjhFQ2ZMbXliZGV5TlVuN29aY3hmNUhpcDBXbmw5bmNiV1k2Q3h5UTh3cUh0cjV4Zlh3MXVOTkZhN1BSaDY2UFA5U3FOUl9lRU1ETDExeWhhYnA1MWc?oc=5",
+      "id": "182e9db7effc",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入6.66萬股，成交價$83.5，涉資556.11萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HOXFmTmN3ekJvVXVaZXFLT0FGOG53YzZvQWVuQXVzLXJPNDNTWHdYNnJmcmhMUVRZLUNtdGpRdXV4bG45WTBPY0s0bmEybzlpbkFMc1o3cng0bVpSOF9lQVBzbnVSN2c5UGRFTTVCNWNwZ2s?oc=5",
       "source": "AASTOCKS.com",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
-      "published_at": "2026-12-24 12:35",
+      "published_at": "2026-12-24 12:56",
       "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T12:35:09+08:00",
+      "published_iso": "2026-12-24T12:56:25+08:00",
       "categories": [
         {
           "id": "buyback_earnings",
@@ -1737,36 +1875,6 @@
       "published_at": "2026-12-24 12:34",
       "published_date": "2026-12-24",
       "published_iso": "2026-12-24T12:34:44+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "6a419a501349",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入7.89萬股，成交價$82.95，涉資654.476萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiMjdXUjRSYmllemUxTTE0YzBnVnlNT2lsc05uV3pVb0s2OUt2NmV0Mm5feVh6WVhMdzNkQ0xLT0h6YUxrRjRfV2szczZqU2xOM0w0Rng3VDRPcEIydWxZR0I2WVRyRlU2YndSOWF3RTZMVkk?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-24 12:34",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T12:34:39+08:00",
       "categories": [
         {
           "id": "buyback_earnings",
@@ -1887,23 +1995,23 @@
       "sentiment_signals": []
     },
     {
-      "id": "88a240aebc03",
-      "title": "阿里巴巴股价在动能信号分化、波动率低迷的情况下会进一步盘整吗？",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWHY4c0hrSUxuQnhZODRmTzhZMTU4MWhJdnBQN0kycUx5Q3lrNllVdFloMWpwNUZVT3BZUTFWQThpNkEzYWU1eXBzTkF3WWhFek1rOEtlSHNpQWItcDEyZER4OUp0OWt2c1pjeE5iUmRiYjVlck5VTXFMcGFZM1lQdWRKT0VuaDBsRFVkUVg3YlRKa18wQkFz?oc=5",
-      "source": "Traders Union",
-      "feed_name": "Google News 阿里财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 10:07",
+      "id": "d81654096469",
+      "title": "26歲創業者變「偵探」發現阿里巴巴偷用美國高端晶片",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xSExVSHZFWTZtSkN2d2k0c0dKQWY3U0ZDOERKdU56aXpvSlZ4Y2xhYVlFend3TkNHTUJWQTZFNXFmbDNzaDJsZExfckRyX3FIQktSS0ZUTDZJREFqNnZV?oc=5",
+      "source": "大紀元時報香港",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-24 11:39",
       "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T10:07:31+08:00",
+      "published_iso": "2026-12-24T11:39:00+08:00",
       "categories": [
         {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
+          "id": "general",
+          "label": "其他动态"
         }
       ],
       "category_ids": [
-        "buyback_earnings"
+        "general"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1954,121 +2062,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "81c6639c459f",
-      "title": "Alibaba Group (BABA) Fell While Profit Rose",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenVnRHFWM0pncUpZTURMWmE4WWtWNDl3VzJZWGZjZDVEVW5YN0J5aExnTy14Vi1vRVVPNzVnS0MxNWRFQVo3enFJWFlTN29pUWlySzJSZlg5RllsQ1RzVW1za1BkRzV2UjlyTDFBVG1vdk43Sk15cVRxamRSVkZmWFp4VTVwOTBsTXhTMHIwVzUxQUMtTmdBWDdfMUZXODJoTE8td2huZUxtN1lzVnlWV0EyWnQzZnNj0gG-AUFVX3lxTE5xbGRQOFN5VnJFVVZ6UVp3UEhZdDBGYzNudjRPTXZKYVBjNV9hbUlLYTBkSmVLWVFkMGlzSXpTNmpQUHp4YVd6dlNhNG1CWW1TSFNPS0t2alVhTjJGTEJkUmFKcFFCdGRCalZrZjZtMmx0QmxVQ0xBa3BNMXd5LXJnclpGZUZkT1Y5NzRnSXI0Zzh1cW9uQk9OMmR3WXVDZXl5MzYtc1JqTk43cUlpWFl1MmlNMDlydm9mTTdEWFE?oc=5",
-      "source": "Simply Wall St",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-24 08:13",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T08:13:09+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "8b48157f0231",
-      "title": "Alibaba investors have until Jan. 19, 2027, to ...",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd2xpdmtyaXdjUng0TFBlUjk0aU1XaHBRV3RTSkZ0RUwtM2FiX0E5UmswMGVUWGNkNUdnMG1IMnNJSW9zSHE2NEUxU0xFSzNHYVotYzU1aXdfT0VrTjd3WUNndXF6UERhXzVuQnlhOHFjY0l4emFjbmJrVF9XUkxWVkU1OTdoMGJ1U0pUM0ptY1F6QQ?oc=5",
-      "source": "Pluang",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-24 05:52",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T05:52:14+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "4dadba71ea4a",
-      "title": "Alibaba Group Holding Limited Market Cap – BX:9988",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGSlM4U2NYZzdUcjEtMG1fSy1ZeWpBMUYwMkpEYk5HS3Iyc2RMZFNWTElDWmUxRjkxNjFKMFI0VzFtSVhRMHRSeDZPWVNnZ2hNc1IxSUJUSk9sWmJTZldXUXExTXNXaVJnTkxvLUtSdU56dzM5?oc=5",
-      "source": "TradingView",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-24 03:43",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T03:43:58+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "856ecfb839fc",
-      "title": "An analysis favors Target over Alibaba for 2027, citing Alibaba’s risks and Target’s returning sales growth.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObklPZUM2Q0ROcUtqS1pXLVlTeXU0eUhrOEFYa2UwemVOa2NUa29VTkZqT0UwYU5TckxmSXhqdV9nclVqZDFQVDkzRnZmRjdPWGpUTHUyS3I3MU54U3l1X2w2LWJPRHVDRHhWSDRLNVdkcHo5NnZ3RTg3aXdkTDhLdmZ1MDNhT0I0UlZB?oc=5",
-      "source": "Pluang",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-24 01:40",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T01:40:07+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "304b4fa83661",
-      "title": "Rosen Law Firm Provides Update to Alibaba Group Holding Limited Investors – BABA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMEM5UHdpSkZmV3loNnFjbGpBQWN3YnlSQTEtUGY5VDJ6bW9hcGdodWZMbEZqSEo2SUZwSGZyR0pLTW5qeTl1Zm5SNjVzWFFCZkFCemNrZUs1MEVBN3RIalRjLXlHZ3hxdUxpQU1nRW53aEZDZy1kcVgtSGQtRk1QdTAzTHNKUWx2cHJhLUNzQUdhMFZsMnJzcUYtUF9EY0QtLWF3SGlfdUxpblJYdWN1d1JTdjZUYWJSQTR1NGNQazBWMklVUXpPR3Bja25icXN4?oc=5",
-      "source": "Business Wire",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-24 01:00",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T01:00:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
     }
   ],
   "feed_statuses": [
@@ -2079,13 +2072,14 @@
     },
     {
       "name": "Google News 阿里财经/回购(简中)",
-      "status": "ok",
-      "fetched": 50
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fetched": 0
     },
     {
       "name": "Google News 阿里云/通义AI(简中)",
       "status": "ok",
-      "fetched": 40
+      "fetched": 37
     },
     {
       "name": "Google News 港股(繁中)",
@@ -2095,7 +2089,7 @@
     {
       "name": "Google News 国际(EN)",
       "status": "ok",
-      "fetched": 59
+      "fetched": 65
     }
   ],
   "warnings": [],
@@ -2103,39 +2097,39 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-26 16:10 HKT",
-    "headline": "阿里收报83.75港元，AI技术与B2B业务持续推进但面临证券诉讼与机构分歧",
+    "generated_at": "2026-12-27 19:01 HKT",
+    "headline": "阿里巴巴2026年12月27日简报：股价窄幅整理，南向资金温和流入，AI与法律诉讼舆情交织",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "阿里B2B深化1688与国际站打通，同时AI大模型及云业务持续迭代",
+        "title": "AI大模型及应用进展密集发布",
         "impact": "基本面",
-        "summary": "阿里B2B将进一步打通1688和阿里国际站；多项AI动态显示Qwen音视频模型及大模型性价比与性能受关注，横琴影视城携阿里云办AI视频课，阿里云JVS Claw将于明年3月8日停止服务并迁移至QoderWake。"
+        "summary": "近期发布Qwen系列模型架构优化、HappyShrimp 2.0音乐模型及Qwen Audio 3.1等，AI应用持续推进。"
       },
       {
-        "title": "南向资金温和流入，盘面出现大宗交易及期权活跃",
+        "title": "面临证券欺诈集体诉讼相关舆情",
+        "impact": "风险偏高",
+        "summary": "近期海外市场出现针对阿里巴巴涉及特定关联的证券欺诈集体诉讼邀请与投资者截止日期提示。"
+      },
+      {
+        "title": "南向港股通资金呈现温和流入",
         "impact": "资金催化",
-        "summary": "南向港股通近20日净流入11.79亿港元（近5日净流向-1.94亿），持股占比9.82%；盘面现多笔大手卖出，期权市场成交与未平仓合约维持一定规模。"
-      },
-      {
-        "title": "海外面临证券欺诈集体诉讼及机构评级调整",
-        "impact": "短期噪音",
-        "summary": "阿里巴巴近期面临多起美国证券欺诈集体诉讼及相关律所投资者征集；同时有机构调整评级并下调目标价，市场对战略投入与核心电商板块存在分歧。"
+        "summary": "截至最新数据，南向持股19.58亿股（占比9.82%），近20日净流入11.79亿港元。"
       }
     ],
     "bull_points": [
-      "南向资金近20日维持11.79亿港元温和流入",
-      "B2B业务进一步打通1688与阿里国际站",
-      "Qwen系列大模型及云端AI应用持续迭代推进"
+      "近20日南向资金持续流入，北水持股占比稳健。",
+      "Qwen系列AI模型及多媒体应用技术持续获得行业关注与测试。",
+      "PE(TTM)维持在14.22，估值处于相对合理区间。"
     ],
     "risk_points": [
-      "海外面临多起针对阿里巴巴的证券欺诈集体诉讼",
-      "部分机构下调目标价并对电商与云业务增长产生分歧",
-      "盘面出现数笔大手卖出成交"
+      "海外面临证券欺诈集体诉讼相关法律与合规舆情干扰。",
+      "阿里云部分服务调整（如JVS Claw停服迁移）带来的业务过渡。"
     ]
   },
   "alerts_detected": [],
   "available_dates": [
+    "2026-12-27",
     "2026-12-26"
   ]
 }
