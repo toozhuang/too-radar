@@ -7,8 +7,8 @@
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2026-12-28 16:36 HKT",
-  "updated_iso": "2026-12-28T16:36:50.333894+08:00",
+  "updated_at": "2026-12-28 16:56 HKT",
+  "updated_iso": "2026-12-28T16:56:24.362366+08:00",
   "benchmarks": [
     {
       "display_symbol": "HSI",
@@ -29,10 +29,8 @@
     "configured_channels": [
       "ntfy"
     ],
-    "last_kind": "urgent",
-    "sent_channels": [
-      "ntfy"
-    ]
+    "last_kind": null,
+    "sent_channels": []
   },
   "topics": [
     {
@@ -57,7 +55,7 @@
       "southbound_ratio_pct": 18.81,
       "southbound_5d_yi": 5.07,
       "southbound_trend": "北水温和流入",
-      "heat_score": 73,
+      "heat_score": 70,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
@@ -67,16 +65,16 @@
         "销量"
       ],
       "ai_status": "ready",
-      "ai_headline": "大市走弱拖累小米集团股价回调，汽车与供应链布局持续推进",
+      "ai_headline": "小米集团收跌5.3%，车业务动态持续受市场关注",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-11",
         "title": "翌日披露報表",
         "tag_label": "回购/股本变动"
       },
-      "alerts_count": 1,
+      "alerts_count": 0,
       "news_count": 60,
-      "updated_at": "2026-12-28 16:36 HKT",
+      "updated_at": "2026-12-28 16:56 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",
@@ -116,7 +114,7 @@
         "评级"
       ],
       "ai_status": "ready",
-      "ai_headline": "金山软件收盘报19.43港元，北水温和流出，金山办公参投天使轮融资",
+      "ai_headline": "金山软件收盘价微跌，北水流出且高盛维持卖出评级",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-04",
@@ -125,7 +123,7 @@
       },
       "alerts_count": 0,
       "news_count": 5,
-      "updated_at": "2026-12-28 16:36 HKT",
+      "updated_at": "2026-12-28 16:56 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",
@@ -162,7 +160,7 @@
         "Qwen"
       ],
       "ai_status": "ready",
-      "ai_headline": "阿里巴巴港股日内收跌3.04%，市场受大盘拖累与技术承压，南向资金维持温和流入",
+      "ai_headline": "大市走弱拖累阿里收跌3.04%，港股通北水保持温和流入",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-16",
@@ -171,7 +169,7 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-28 16:36 HKT",
+      "updated_at": "2026-12-28 16:56 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",
@@ -204,14 +202,14 @@
       "heat_label": "常规关注",
       "heat_level": "normal",
       "hot_keywords": [
-        "刘强东",
         "京东物流",
+        "刘强东",
         "国补",
         "补贴"
       ],
       "ai_status": "ready",
-      "ai_headline": "京东集团股价稳健收涨，年终奖方案落地与AI技术应用成市场热点",
-      "ai_stance": "偏多催化",
+      "ai_headline": "京东集团今日股价微升，技术支撑有效，AI支付与产业链布局受关注",
+      "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-15",
         "title": "內幕消息 - JD.COM向CECONOMY AG作出公開退市收購要約",
@@ -219,7 +217,7 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-28 16:36 HKT",
+      "updated_at": "2026-12-28 16:56 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",
@@ -255,7 +253,7 @@
         "油价"
       ],
       "ai_status": "ready",
-      "ai_headline": "中海油收报22.08港元温和上涨，高息防御特征受关注，北水呈温和流出态势",
+      "ai_headline": "实控人增持落地，北水温和流出，股价小幅收涨",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-23",
@@ -264,7 +262,7 @@
       },
       "alerts_count": 0,
       "news_count": 29,
-      "updated_at": "2026-12-28 16:36 HKT",
+      "updated_at": "2026-12-28 16:56 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",

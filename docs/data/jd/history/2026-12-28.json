@@ -7,8 +7,8 @@
     "subtitle": "9618.HK 港股行情 · 零售与即时零售 · 回购派息 · 披露易公告与大行研报",
     "accent": "#dc2626"
   },
-  "updated_at": "2026-12-28 16:36 HKT",
-  "updated_iso": "2026-12-28T16:36:50.333894+08:00",
+  "updated_at": "2026-12-28 16:56 HKT",
+  "updated_iso": "2026-12-28T16:56:24.362366+08:00",
   "date": "2026-12-28",
   "market": {
     "display_symbol": "9618.HK",
@@ -481,12 +481,12 @@
       {
         "date": "12-25",
         "full_date": "2026-12-25",
-        "count": 22
+        "count": 20
       },
       {
         "date": "12-26",
         "full_date": "2026-12-26",
-        "count": 8
+        "count": 10
       },
       {
         "date": "12-27",
@@ -501,11 +501,11 @@
     ],
     "hot_keywords": [
       {
-        "keyword": "刘强东",
-        "count": 4
+        "keyword": "京东物流",
+        "count": 3
       },
       {
-        "keyword": "京东物流",
+        "keyword": "刘强东",
         "count": 3
       },
       {
@@ -563,7 +563,7 @@
     ],
     "summary_lines": [
       "最新收盘 108.00 港元（+0.75%），成交额 9.48 亿港元，当日跑赢恒生科技 4.23%。",
-      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 51/100（常规关注），焦点集中在「刘强东、京东物流、国补、补贴」，舆情情绪偏暖。"
+      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 51/100（常规关注），焦点集中在「京东物流、刘强东、国补、补贴」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -590,6 +590,29 @@
   ],
   "news": [
     {
+      "id": "e337d53ab141",
+      "title": "京東物流(02618)出現大手賣出79.28萬股，成交價$9.62，涉資762.674萬",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSU5TT3pkWWRkLWo4MTYzT3ljc01vNENOLWxOOWF0REVGeEhadlFTXzlnRlNyaTA1VkNXSHlHNVp1WkJRUlBwWWc5cDAxVUpCQXJFeTI3NVdncjNJVVg3RFdsSFpTT2JQdnhhUGZ4elRDa2RLaXRqRU9TZXE5T0tQNGN4bjJnbUZGeG1Maw?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-28 16:08",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T16:08:00+08:00",
+      "categories": [
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "logistics_eco"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "17ea6a0c06cb",
       "title": "京東集團－ＳＷ(09618)出現大手賣出5.52萬股，成交價$107.5，涉資593.4萬",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkU2d0QnFHQnUtZXdMR2VOSTdIemt3Y2ttdE84N3g1Y3ppM0tEMUpGZjl1TGFOMTRsU1lVN0h1Sy1kM0UxZ3hsbmhidmprY0tMNGpQMDI1ajhxZ1laSFBQX0dYUG1sN05uQV9VZS1OMlVMcEU?oc=5",
@@ -607,29 +630,6 @@
       ],
       "category_ids": [
         "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "18a98b49f591",
-      "title": "京東物流(02618)出現大手賣出79.28萬股，成交價$9.62，涉資762.674萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hRjJDdjJ4Yk1ETDJoeTNpZW5OSW8zLTRyV1h1cWVOTU54QmhTNGViak9KbWF2UWctZHNvS2FGSmExNnZNU0tEa1FMSEgwenBpaU91a2JIS1pUZVFGYnRmV0R6VmplSGlsYWpwR1hzbmx5a3M?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:35",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:35:44+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -987,6 +987,52 @@
       "sentiment_signals": []
     },
     {
+      "id": "210829e97e4a",
+      "title": "学生买手机有教育优惠吗？京东搜学生555实测能省3500元+FAQ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnRUxrQ2swaHp0b2EwSGhDNVBXSGJrcmpvcEItTHAybGpIOE9ITlE5TUdMekhSbHlSeWFMNlIwY0ZFYkNaaEZ4d3lxazJmWjhHSGs0TEVYeGgySTRWS3FPUVgzbjFHdlBZVWc?oc=5",
+      "source": "新浪网",
+      "feed_name": "Google News 京东外卖/零售/物流(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-26 15:57",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T15:57:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ab4c31fa1894",
+      "title": "热水器以旧换新上门安装京东自营怎么选？3类家庭闭眼抄作业+FAQ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4RVZuc0ZLYU9oNmJUMFprTDFGR2J2cEJBalRSSk5JU1JueE8xTkM1eEhmUGlheVJWNk93ZDdYakJMd3BJSkEwUC1PaEkxUjdhbEEwNThVNHZ1ZHdoQU9VVlpxaEdubFhGS3c?oc=5",
+      "source": "新浪网",
+      "feed_name": "Google News 京东外卖/零售/物流(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-26 09:32",
+      "published_date": "2026-12-26",
+      "published_iso": "2026-12-26T09:32:14+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "98dd40ca1575",
       "title": "JD.com steps in to help Dreame restart production as supplier debts mount",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjVnQVc4NWd4V19SSmtOZWZmX2I2YXZFWmRtNk9QSVpsdzNyNThPbmRmUXgydDljcW1EYWlQY3h4Mml4VE1PWF9TMjdRaGtfcVBHOWJWYWhEaW9iSElxSWpGVFB2eUlydEptUTlBT3NPOWNkVVl4WnRoR2UzU0dxeWE5SzYzb3c5NXRhaDVHS1d6eEFOd0ZMZHR0ZWthUQ?oc=5",
@@ -1288,29 +1334,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "72698db27532",
-      "title": "刘强东身价千亿！父母还在京东食堂包饺子， 低调朴实戳中无数人",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfNTRnTERvdEZzbzBxMlpqTjNKdURUQ1BHOF9PTmp5N3NZcUx1cmxJVHZ1SzctRHVXUkJBaVlocDR3NER5OTFJT0NQWGZPdWZsWU83T3NB?oc=5",
-      "source": "腾讯新闻",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 15:35",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T15:35:28+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "fd0521d0bd20",
       "title": "京東年終獎︱20薪部門最高獲12倍月薪 採銷平均出26個月糧",
       "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNSEpzaUplaktucGdVMUdfaFBWeGhCRHloZERzdU5NcFRyNUpUWXNRenFmb2NUbGVsdGV4NnJza0dKaENneXlyUHJkT0VsVHQxOTdET0Y4X0Q1ZlhlUjhFc1BzbVlxNTB5Q3Q5WXE5YmRNNHR1LXp5YnZuWHFMTHBfTjZ4UWlPNm1HaVpUQXNTRFBONVNucGlvVTJNQm5velhDVHNmV2g1VkM5VTJ1TV9NQzVqanpoRDFSbk5HMWRUdlF4VzR4T2pRbWxJVXJmNkJkQkJwWW42VlR5cmZRTlBabDd3YXBNUTc5QjdhWU00WldMaWwya0JjZGtpYVZqOTlNd2xscC1zQVNTWEpfZm0xeHZZeWMtSXNqRm41VzZSSktNTGljODJ0YWdTMEZvb3F2ZnY0Z0NaTVlBQ3loWDVpQjNsVGNSNlRXaXcwd2dOS0JaNnpwMExDUFdPOER4V19GaVFoeUh0LXFTNjY5QnE0VlN5eEhqelAzOFHSAYwBQVVfeXFMUEZJd1JSQ0ZPNmI1QTBRUTNwRUlWNG5Ram1zU1BpY3l0c3o0enMwc2ItakpGcjE1aTQ3ZkZ1OXdrMnJoUG1ROUw1Q0hjbVlodTduQUpUWlEwVWZoZkFVZEEyRzljbVZLS0YzUHRRaDVHczdyUlZ5b3VZZVVaWnY1ZFE2dnJfMWFJbWRjMnI?oc=5",
@@ -1564,15 +1587,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "6753b7d6bedc",
-      "title": "连续三年！刘强东又给兄弟们发巧克力了，今年费列罗、歌帝梵全都有",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLTlpGVzFVM3JSRHBGblZDd0o1VVQ3a1Nzem5hM2xQSExJS3ljdXIxTVNadlJRSnhKaEl3YjVFQk5GMTU5NjdrZA?oc=5",
-      "source": "凤凰网",
+      "id": "aada39d656c5",
+      "title": "刘强东不是孙宏斌，追觅的俞浩也不是乐视的贾跃亭",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkU3SlQyV1pfa2FlYzRQMDAtWENFN1Axc3FXT1I0MFJjTURROVpucEF1N1RScUsxQmktZDRtSjl1WFVGUm5uRWEyM3gzNEU5Ry1jZUM2QUVwYWhqVXNDUmxvM3VlZ3VzVy1TeTVjckVUa0RvLU13XzNhUXFEdVRnbDQ3ZzI4Y1NfT3lWag?oc=5",
+      "source": "搜狐网",
       "feed_name": "Google News 京东外卖/零售/物流(简中)",
       "lang": "zh-CN",
-      "published_at": "2026-12-25 07:41",
+      "published_at": "2026-12-25 09:50",
       "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T07:41:18+08:00",
+      "published_iso": "2026-12-25T09:50:05+08:00",
       "categories": [
         {
           "id": "general",
@@ -1608,29 +1631,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "33905e2144c4",
-      "title": "京東救場後，追覓火速開啓大促！這波輪到消費者撿漏了？",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90aF9tQ01pOXBWY2k0ZVl0RzNneGh4VkxxNTllWUdpck9qaGdjaG1QbU8xNXRaQTlKQzMydDYyRWpHQk80cUl3dlVDVXRreGdxTFFIMw?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-25 00:15",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T00:15:46+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
     }
   ],
   "feed_statuses": [
@@ -1642,7 +1642,7 @@
     {
       "name": "Google News 京东财经/回购(简中)",
       "status": "ok",
-      "fetched": 43
+      "fetched": 41
     },
     {
       "name": "Google News 京东外卖/零售/物流(简中)",
@@ -1665,34 +1665,34 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-28 16:36 HKT",
-    "headline": "京东集团股价稳健收涨，年终奖方案落地与AI技术应用成市场热点",
-    "stance": "偏多催化",
+    "generated_at": "2026-12-28 16:56 HKT",
+    "headline": "京东集团今日股价微升，技术支撑有效，AI支付与产业链布局受关注",
+    "stance": "中性观察",
     "top_events": [
       {
-        "title": "京东公布年终奖方案与薪酬激励",
+        "title": "京东上线行业首个Computer Use语音支付功能",
         "impact": "基本面",
-        "summary": "京东公布2026年年终奖方案，绩效A+员工将获得12倍月薪，部分采购及核心员工薪金表现亮眼，引发广泛关注。"
+        "summary": "京东网页端上线AI语音支付，采用声纹与动态指令双重验证，支持商家一键开通，推进技术应用创新。"
       },
       {
-        "title": "京东上线网页端AI语音支付功能",
+        "title": "京东启动物理AI加速计划并公布年终奖方案",
         "impact": "基本面",
-        "summary": "京东PC端及网页端正式上线行业首个Computer Use语音支付功能，支持声纹与动态指令双重验证，提升支付体验。"
+        "summary": "京东启动“京东物理AI加速计划”打造全球最大物理世界运营中心，同时公布年终奖方案，绩效A+员工获12倍月薪。"
       },
       {
-        "title": "供应链布局与战略投资动作频频",
+        "title": "市场出现多笔大宗买卖交易及供应链合作动态",
         "impact": "资金催化",
-        "summary": "近期涉及向CECONOMY AG作出公开退市收购要约、注资追觅科技助力其恢复生产，以及签署福州水产品等供应链战略合作。"
+        "summary": "港股市场出现多笔京东集团及京东物流的大手买卖交易，同时福州水产供应链合作及追觅相关供应链消息持续引发市场讨论。"
       }
     ],
     "bull_points": [
-      "PE(TTM)维持在13.37倍，估值具备性价比",
-      "技术分析显示买方守住105.55港元关键支撑位",
-      "AI语音支付落地与供应链拓展增强长期竞争力"
+      "收盘报108.0港元涨0.75%，技术面买方守住HK$105.55支撑位",
+      "推出网页端AI语音支付功能，持续深化技术应用",
+      "港股整体走势回暖，随大盘实现集体上涨"
     ],
     "risk_points": [
-      "盘面出现部分大额资金卖出记录",
-      "宏观与消费补贴政策执行中的局部疑问"
+      "市场出现多笔大宗买卖交易，资金博弈有所显现",
+      "部分供应链救助与重组消息引发市场对其投资影响的讨论"
     ]
   },
   "alerts_detected": []
