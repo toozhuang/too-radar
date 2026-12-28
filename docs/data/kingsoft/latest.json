@@ -7,8 +7,8 @@
     "subtitle": "3888.HK 港股行情 · 雷军增持与股权 · WPS AI / 金山云 · 披露易公告与北水",
     "accent": "#2563eb"
   },
-  "updated_at": "2026-12-28 08:56 HKT",
-  "updated_iso": "2026-12-28T08:56:18.836734+08:00",
+  "updated_at": "2026-12-28 16:36 HKT",
+  "updated_iso": "2026-12-28T16:36:50.333894+08:00",
   "date": "2026-12-28",
   "market": {
     "display_symbol": "3888.HK",
@@ -17,65 +17,65 @@
       "symbol": "hk03888",
       "name": "金山软件",
       "code": "03888",
-      "price": 19.86,
-      "prev_close": 20.26,
-      "open": 20.22,
-      "high": 20.22,
-      "low": 19.6,
-      "change": -0.4,
-      "change_pct": -1.97,
-      "volume": 5931160.0,
-      "turnover_hkd": 117340048.9,
-      "turnover_yi": 1.17,
-      "pe_ttm": 12.3,
-      "amplitude_pct": 3.06,
-      "float_cap_yi": 272.9638,
-      "market_cap_yi": 272.9638,
+      "price": 19.43,
+      "prev_close": 19.86,
+      "open": 19.91,
+      "high": 19.91,
+      "low": 19.32,
+      "change": -0.43,
+      "change_pct": -2.17,
+      "volume": 6837500.0,
+      "turnover_hkd": 133301284.8,
+      "turnover_yi": 1.33,
+      "pe_ttm": 12.03,
+      "amplitude_pct": 2.97,
+      "float_cap_yi": 267.0538,
+      "market_cap_yi": 267.0538,
       "english_name": "KINGSOFT",
       "high_52w": 33.55,
-      "low_52w": 19.6,
-      "position_52w_pct": 1.9,
-      "drawdown_52w_pct": -40.8,
-      "quote_time": "2026-12-24 11:59:59"
+      "low_52w": 19.32,
+      "position_52w_pct": 0.8,
+      "drawdown_52w_pct": -42.09,
+      "quote_time": "2026-12-28 16:08:10"
     },
     "returns": {
-      "d5_pct": -2.65,
-      "d20_pct": -0.5,
-      "d60_pct": -19.98
+      "d5_pct": -4.75,
+      "d20_pct": -7.83,
+      "d60_pct": -21.59
     },
     "turnover": {
-      "latest_yi": 1.17,
-      "avg_5d_yi": 1.04,
-      "avg_20d_yi": 1.91,
-      "ratio_5d": 1.12,
-      "ratio_20d": 0.61
+      "latest_yi": 1.33,
+      "avg_5d_yi": 1.12,
+      "avg_20d_yi": 1.83,
+      "ratio_5d": 1.19,
+      "ratio_20d": 0.73
     },
     "benchmarks": [
       {
         "symbol": "hkHSI",
         "display_symbol": "HSI",
         "name": "恒生指数",
-        "price": 22697.41,
-        "change": 103.92,
-        "change_pct": 0.46,
-        "return_5d_pct": 3.77,
-        "return_20d_pct": 2.12,
-        "alpha_1d_pct": -2.43,
-        "alpha_5d_pct": -6.42,
-        "alpha_20d_pct": -2.62
+        "price": 22383.55,
+        "change": -313.86,
+        "change_pct": -1.38,
+        "return_5d_pct": 1.71,
+        "return_20d_pct": -1.37,
+        "alpha_1d_pct": -0.79,
+        "alpha_5d_pct": -6.46,
+        "alpha_20d_pct": -6.46
       },
       {
         "symbol": "hkHSTECH",
         "display_symbol": "HSTECH",
         "name": "恒生科技",
-        "price": 3621.78,
-        "change": 29.2,
-        "change_pct": 0.81,
-        "return_5d_pct": 1.91,
-        "return_20d_pct": 5.98,
-        "alpha_1d_pct": -2.78,
-        "alpha_5d_pct": -4.56,
-        "alpha_20d_pct": -6.48
+        "price": 3495.72,
+        "change": -126.06,
+        "change_pct": -3.48,
+        "return_5d_pct": -1.6,
+        "return_20d_pct": -3.91,
+        "alpha_1d_pct": 1.31,
+        "alpha_5d_pct": -3.15,
+        "alpha_20d_pct": -3.92
       }
     ],
     "buybacks_30d": {
@@ -99,17 +99,6 @@
       "items": []
     },
     "kline_30d": [
-      {
-        "date": "2026-11-13",
-        "open": 24.32,
-        "close": 24.06,
-        "high": 24.68,
-        "low": 24.0,
-        "volume": 4208694.0,
-        "turnover_yi": 1.02,
-        "change_pct": -1.8,
-        "buyback": null
-      },
       {
         "date": "2026-11-16",
         "open": 23.92,
@@ -427,6 +416,17 @@
         "volume": 5931160.0,
         "turnover_yi": 1.17,
         "change_pct": -1.97,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-28",
+        "open": 19.91,
+        "close": 19.43,
+        "high": 19.91,
+        "low": 19.32,
+        "volume": 6837500.0,
+        "turnover_yi": 1.33,
+        "change_pct": -2.17,
         "buyback": null
       }
     ]
@@ -798,27 +798,27 @@
     "operating_cf_per_share": "--"
   },
   "heat": {
-    "score": 15,
+    "score": 16,
     "level": "cool",
     "label": "冷静观望",
     "components": {
       "news_heat": 0,
-      "volume_heat": 43,
+      "volume_heat": 47,
       "catalyst_heat": 0
     },
     "news_metrics": {
       "count_24h": 0,
       "count_48h": 0,
-      "count_7d": 6,
-      "avg_daily_7d": 0.9
+      "count_7d": 5,
+      "avg_daily_7d": 0.7
     },
     "sentiment": {
       "positive": 0,
-      "neutral": 5,
+      "neutral": 4,
       "negative": 1,
-      "total": 6,
+      "total": 5,
       "positive_pct": 0.0,
-      "negative_pct": 16.7,
+      "negative_pct": 20.0,
       "bias_label": "偏谨慎"
     },
     "daily_buzz": [
@@ -861,14 +861,10 @@
     "hot_keywords": [
       {
         "keyword": "金山办公",
-        "count": 4
+        "count": 3
       },
       {
         "keyword": "AI",
-        "count": 2
-      },
-      {
-        "keyword": "信创",
         "count": 1
       },
       {
@@ -901,7 +897,7 @@
       {
         "id": "wps_ai",
         "label": "WPS与AI",
-        "count": 4
+        "count": 3
       },
       {
         "id": "kingsoft_cloud",
@@ -925,12 +921,63 @@
       }
     ],
     "summary_lines": [
-      "最新收盘 19.86 港元（-1.97%），成交额 1.17 亿港元，当日跑输恒生科技 2.78%。",
+      "最新收盘 19.43 港元（-2.17%），成交额 1.33 亿港元，当日跑赢恒生科技 1.31%。",
       "南向港股通合计持股 2.09 亿股（占总股本 15.23%），近 5 日估算净流向 +0.10 亿、近 20 日 -2.49 亿港元（北水温和流出）。",
-      "近 7 日收录高相关财经资讯 6 条，当前雷达热度 15/100（冷静观望），焦点集中在「金山办公、AI、信创、目标价」，舆情情绪偏谨慎。"
+      "近 7 日收录高相关财经资讯 5 条，当前雷达热度 16/100（冷静观望），焦点集中在「金山办公、AI、目标价、评级」，舆情情绪偏谨慎。"
     ]
   },
-  "filings": [],
+  "filings": [
+    {
+      "id": "12442399",
+      "title": "截至二零二六年十一月三十日止月份之股份發行人的證券變動月報表",
+      "published_at": "2026-12-04 16:43",
+      "tag": "monthly",
+      "tag_label": "月度股本报表",
+      "file_type": "PDF",
+      "file_size": "150KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400816_c.pdf"
+    },
+    {
+      "id": "12442101",
+      "title": "自願公告終止投票同意安排",
+      "published_at": "2026-12-04 16:30",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "547KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120400518_c.pdf"
+    },
+    {
+      "id": "12425024",
+      "title": "截至二零二六年九月三十日止三個月業績公告",
+      "published_at": "2026-11-25 17:20",
+      "tag": "earnings",
+      "tag_label": "业绩与财报",
+      "file_type": "PDF",
+      "file_size": "859KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500559_c.pdf"
+    },
+    {
+      "id": "12409446",
+      "title": "董事會會議通知",
+      "published_at": "2026-11-12 16:30",
+      "tag": "notice",
+      "tag_label": "官方公告",
+      "file_type": "PDF",
+      "file_size": "512KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200257_c.pdf"
+    },
+    {
+      "id": "12399121",
+      "title": "截至二零二六年十月三十一日止月份之股份發行人的證券變動月報表",
+      "published_at": "2026-11-04 16:30",
+      "tag": "monthly",
+      "tag_label": "月度股本报表",
+      "file_type": "PDF",
+      "file_size": "150KB",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1104/2026110400535_c.pdf"
+    }
+  ],
   "news": [
     {
       "id": "3295bbda9f4d",
@@ -950,29 +997,6 @@
       ],
       "category_ids": [
         "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "df5dc4be3ebe",
-      "title": "软件股掀涨停潮，但回款节奏不稳定，这份梳理值得细看|软件开发|A 股|AI 软件|金山办公|科大讯飞|信创_新浪新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wRHRiQUZSQko4MVdJaDBMd1Fkbk1vOGtwam91aHl4VXg4V0hXRE5RQmlCMlNYT1ZJdEcwdFJVX0FqN2JjeWM3VV9MNGE1VmhndlFLTktaRFd3N3FoeTBoRXJKSQ?oc=5",
-      "source": "手机新浪网",
-      "feed_name": "Google News WPS AI/金山云(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-21 15:18",
-      "published_date": "2026-12-21",
-      "published_iso": "2026-12-21T15:18:00+08:00",
-      "categories": [
-        {
-          "id": "wps_ai",
-          "label": "WPS与AI"
-        }
-      ],
-      "category_ids": [
-        "wps_ai"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1092,17 +1116,17 @@
     {
       "name": "Google News WPS AI/金山云(简中)",
       "status": "ok",
-      "fetched": 9
+      "fetched": 10
     },
     {
       "name": "Google News 研报/西山居(简中)",
       "status": "ok",
-      "fetched": 3
+      "fetched": 4
     },
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 5
+      "fetched": 4
     },
     {
       "name": "Google News 国际(EN)",
@@ -1110,41 +1134,38 @@
       "fetched": 4
     }
   ],
-  "warnings": [
-    "披露易公告抓取失败: HTTP Error 403: Forbidden"
-  ],
+  "warnings": [],
   "ai_brief": {
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-28 08:56 HKT",
-    "headline": "金山软件股价窄幅整理，南向资金近期呈现温和流出",
+    "generated_at": "2026-12-28 16:36 HKT",
+    "headline": "金山软件收盘报19.43港元，北水温和流出，金山办公参投天使轮融资",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "金山办公联合顺为资本投资咖啡品牌",
-        "impact": "基本面",
-        "summary": "金山办公与顺为资本共同参与了名为WithEcho的天使轮融资，金额达数千万元。"
-      },
-      {
-        "title": "高盛维持金山办公卖出评级并下调目标价",
+        "title": "金山软件股价波动与大单交易",
         "impact": "短期噪音",
-        "summary": "高盛指出金山办公AI产品矩阵持续扩容，但变现爬坡仍需时间，维持卖出评级并下调目标价至196元。"
+        "summary": "金山软件收盘报19.43港元，跌幅2.17%，成交额1.33亿港元，盘中出现大手卖出36.56万股。"
       },
       {
-        "title": "南向资金近期呈现短期温和流出",
+        "title": "南向资金流向与估值水平",
         "impact": "资金催化",
-        "summary": "截至最新数据，港股通持股占比15.23%，近5日净流向0.1亿港元，近20日净流向-2.49亿港元。"
+        "summary": "南向港股通持股2.09亿股（占比15.23%），近5日净流向0.1亿港元，近20日净流向-2.49亿港元，当前PE(TTM)为12.03。"
+      },
+      {
+        "title": "金山办公参与WeEcho数千万元天使轮融资",
+        "impact": "基本面",
+        "summary": "金山办公联合顺为资本等机构，共同参与了人大博士创立的咖啡豆品牌WeEcho的数千万元天使轮融资。"
       }
     ],
     "bull_points": [
-      "PE(TTM)估值水平处于12.3倍",
-      "金山办公持续拓展AI产品矩阵并开展外部投资"
+      "估值处于历史中枢水平，PE(TTM)为12.03",
+      "金山办公业务生态外延持续拓展，参与早期项目投资"
     ],
     "risk_points": [
-      "软件板块整体回款节奏存在不稳定因素",
-      "北水近20日呈现一定规模的净流出态势",
-      "机构对核心子公司的AI变现进度保持谨慎"
+      "北水近期呈现温和流出态势，近20日净流向为负",
+      "高盛维持金山办公卖出评级并下调目标价，称AI变现仍需时间"
     ]
   },
   "alerts_detected": [],
