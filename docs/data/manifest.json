@@ -7,8 +7,8 @@
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2026-12-28 16:56 HKT",
-  "updated_iso": "2026-12-28T16:56:24.362366+08:00",
+  "updated_at": "2026-12-28 20:38 HKT",
+  "updated_iso": "2026-12-28T20:38:57.142982+08:00",
   "benchmarks": [
     {
       "display_symbol": "HSI",
@@ -29,8 +29,10 @@
     "configured_channels": [
       "ntfy"
     ],
-    "last_kind": null,
-    "sent_channels": []
+    "last_kind": "evening",
+    "sent_channels": [
+      "ntfy"
+    ]
   },
   "topics": [
     {
@@ -48,33 +50,30 @@
       "returns_20d_pct": -13.88,
       "turnover_yi": 37.07,
       "pe_ttm": 13.37,
-      "market_cap_yi": 6162.4341,
+      "market_cap_yi": 6162.6026,
       "buybacks_30d_count": 11,
       "buybacks_30d_yi": 5.64,
       "buybacks_vs_price_pct": -7.87,
       "southbound_ratio_pct": 18.81,
       "southbound_5d_yi": 5.07,
       "southbound_trend": "北水温和流入",
-      "heat_score": 70,
+      "heat_score": 68,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
-        "雷军",
-        "中创新航",
-        "SU7",
-        "销量"
+        "回购"
       ],
       "ai_status": "ready",
-      "ai_headline": "小米集团收跌5.3%，车业务动态持续受市场关注",
+      "ai_headline": "小米集团股价回调超5%，近期持续推进股份回购且南向资金温和流入",
       "ai_stance": "中性观察",
       "latest_filing": {
-        "date": "2026-12-11",
+        "date": "2026-12-28",
         "title": "翌日披露報表",
         "tag_label": "回购/股本变动"
       },
-      "alerts_count": 0,
-      "news_count": 60,
-      "updated_at": "2026-12-28 16:56 HKT",
+      "alerts_count": 1,
+      "news_count": 3,
+      "updated_at": "2026-12-28 20:38 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",
@@ -107,14 +106,9 @@
       "heat_score": 16,
       "heat_label": "冷静观望",
       "heat_level": "cool",
-      "hot_keywords": [
-        "金山办公",
-        "AI",
-        "目标价",
-        "评级"
-      ],
+      "hot_keywords": [],
       "ai_status": "ready",
-      "ai_headline": "金山软件收盘价微跌，北水流出且高盛维持卖出评级",
+      "ai_headline": "金山软件股价回调收跌2.17%，南向资金呈温和流出态势",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-04",
@@ -122,8 +116,8 @@
         "tag_label": "月度股本报表"
       },
       "alerts_count": 0,
-      "news_count": 5,
-      "updated_at": "2026-12-28 16:56 HKT",
+      "news_count": 0,
+      "updated_at": "2026-12-28 20:38 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",
@@ -152,15 +146,17 @@
       "southbound_ratio_pct": 9.82,
       "southbound_5d_yi": -1.94,
       "southbound_trend": "北水温和流入",
-      "heat_score": 73,
-      "heat_label": "升温活跃",
-      "heat_level": "warm",
+      "heat_score": 52,
+      "heat_label": "常规关注",
+      "heat_level": "normal",
       "hot_keywords": [
-        "AI",
-        "Qwen"
+        "南向资金",
+        "淘宝",
+        "闪购",
+        "天猫"
       ],
       "ai_status": "ready",
-      "ai_headline": "大市走弱拖累阿里收跌3.04%，港股通北水保持温和流入",
+      "ai_headline": "阿里港股收跌3.04%报81.2港元，南向资金现分歧，淘宝闪购基建持续夯实",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-16",
@@ -168,8 +164,8 @@
         "tag_label": "官方公告"
       },
       "alerts_count": 0,
-      "news_count": 45,
-      "updated_at": "2026-12-28 16:56 HKT",
+      "news_count": 3,
+      "updated_at": "2026-12-28 20:38 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",
@@ -198,17 +194,12 @@
       "southbound_ratio_pct": null,
       "southbound_5d_yi": null,
       "southbound_trend": null,
-      "heat_score": 51,
+      "heat_score": 39,
       "heat_label": "常规关注",
       "heat_level": "normal",
-      "hot_keywords": [
-        "京东物流",
-        "刘强东",
-        "国补",
-        "补贴"
-      ],
+      "hot_keywords": [],
       "ai_status": "ready",
-      "ai_headline": "京东集团今日股价微升，技术支撑有效，AI支付与产业链布局受关注",
+      "ai_headline": "京东集团股价微涨报108.0港元，推进海外退市收购要约",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-15",
@@ -216,8 +207,8 @@
         "tag_label": "重大交易/资本"
       },
       "alerts_count": 0,
-      "news_count": 45,
-      "updated_at": "2026-12-28 16:56 HKT",
+      "news_count": 1,
+      "updated_at": "2026-12-28 20:38 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",
@@ -246,14 +237,12 @@
       "southbound_ratio_pct": 22.31,
       "southbound_5d_yi": -2.76,
       "southbound_trend": "北水温和流出",
-      "heat_score": 41,
-      "heat_label": "常规关注",
-      "heat_level": "normal",
-      "hot_keywords": [
-        "油价"
-      ],
+      "heat_score": 21,
+      "heat_label": "冷静观望",
+      "heat_level": "cool",
+      "hot_keywords": [],
       "ai_status": "ready",
-      "ai_headline": "实控人增持落地，北水温和流出，股价小幅收涨",
+      "ai_headline": "中海油股价温和收涨，实控人增持落地且北水呈现阶段性净流出",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-23",
@@ -261,8 +250,8 @@
         "tag_label": "官方公告"
       },
       "alerts_count": 0,
-      "news_count": 29,
-      "updated_at": "2026-12-28 16:56 HKT",
+      "news_count": 0,
+      "updated_at": "2026-12-28 20:38 HKT",
       "available_dates": [
         "2026-12-28",
         "2026-12-27",

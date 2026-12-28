@@ -7,8 +7,8 @@
     "subtitle": "9618.HK 港股行情 · 零售与即时零售 · 回购派息 · 披露易公告与大行研报",
     "accent": "#dc2626"
   },
-  "updated_at": "2026-12-28 16:56 HKT",
-  "updated_iso": "2026-12-28T16:56:24.362366+08:00",
+  "updated_at": "2026-12-28 20:38 HKT",
+  "updated_iso": "2026-12-28T20:38:57.142982+08:00",
   "date": "2026-12-28",
   "market": {
     "display_symbol": "9618.HK",
@@ -439,28 +439,28 @@
     "operating_cf_per_share": "--"
   },
   "heat": {
-    "score": 51,
+    "score": 39,
     "level": "normal",
     "label": "常规关注",
     "components": {
-      "news_heat": 75,
+      "news_heat": 48,
       "volume_heat": 42,
       "catalyst_heat": 14
     },
     "news_metrics": {
-      "count_24h": 13,
-      "count_48h": 16,
-      "count_7d": 45,
-      "avg_daily_7d": 6.4
+      "count_24h": 1,
+      "count_48h": 1,
+      "count_7d": 1,
+      "avg_daily_7d": 0.1
     },
     "sentiment": {
-      "positive": 4,
-      "neutral": 41,
+      "positive": 0,
+      "neutral": 1,
       "negative": 0,
-      "total": 45,
-      "positive_pct": 8.9,
+      "total": 1,
+      "positive_pct": 0.0,
       "negative_pct": 0.0,
-      "bias_label": "偏暖"
+      "bias_label": "中性均衡"
     },
     "daily_buzz": [
       {
@@ -481,89 +481,56 @@
       {
         "date": "12-25",
         "full_date": "2026-12-25",
-        "count": 20
+        "count": 0
       },
       {
         "date": "12-26",
         "full_date": "2026-12-26",
-        "count": 10
+        "count": 0
       },
       {
         "date": "12-27",
         "full_date": "2026-12-27",
-        "count": 4
+        "count": 0
       },
       {
         "date": "12-28",
         "full_date": "2026-12-28",
-        "count": 11
-      }
-    ],
-    "hot_keywords": [
-      {
-        "keyword": "京东物流",
-        "count": 3
-      },
-      {
-        "keyword": "刘强东",
-        "count": 3
-      },
-      {
-        "keyword": "国补",
-        "count": 2
-      },
-      {
-        "keyword": "补贴",
-        "count": 1
-      },
-      {
-        "keyword": "回购",
-        "count": 1
-      },
-      {
-        "keyword": "家电",
-        "count": 1
-      },
-      {
-        "keyword": "外卖",
-        "count": 1
-      },
-      {
-        "keyword": "出海",
         "count": 1
       }
     ],
+    "hot_keywords": [],
     "analyst_signals": [],
     "category_counts": [
       {
         "id": "retail_delivery",
         "label": "零售与外卖",
-        "count": 3
+        "count": 0
       },
       {
         "id": "buyback_earnings",
         "label": "回购与财报",
-        "count": 1
+        "count": 0
       },
       {
         "id": "logistics_eco",
         "label": "物流与生态",
-        "count": 6
+        "count": 0
       },
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 1
+        "count": 0
       },
       {
         "id": "general",
         "label": "其他动态",
-        "count": 34
+        "count": 1
       }
     ],
     "summary_lines": [
       "最新收盘 108.00 港元（+0.75%），成交额 9.48 亿港元，当日跑赢恒生科技 4.23%。",
-      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 51/100（常规关注），焦点集中在「京东物流、刘强东、国补、补贴」，舆情情绪偏暖。"
+      "近 7 日收录高相关财经资讯 1 条，当前雷达热度 39/100（常规关注），焦点集中在「日常动态」，舆情情绪中性均衡。"
     ]
   },
   "filings": [
@@ -590,1035 +557,15 @@
   ],
   "news": [
     {
-      "id": "e337d53ab141",
-      "title": "京東物流(02618)出現大手賣出79.28萬股，成交價$9.62，涉資762.674萬",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSU5TT3pkWWRkLWo4MTYzT3ljc01vNENOLWxOOWF0REVGeEhadlFTXzlnRlNyaTA1VkNXSHlHNVp1WkJRUlBwWWc5cDAxVUpCQXJFeTI3NVdncjNJVVg3RFdsSFpTT2JQdnhhUGZ4elRDa2RLaXRqRU9TZXE5T0tQNGN4bjJnbUZGeG1Maw?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 16:08",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T16:08:00+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "17ea6a0c06cb",
-      "title": "京東集團－ＳＷ(09618)出現大手賣出5.52萬股，成交價$107.5，涉資593.4萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkU2d0QnFHQnUtZXdMR2VOSTdIemt3Y2ttdE84N3g1Y3ppM0tEMUpGZjl1TGFOMTRsU1lVN0h1Sy1kM0UxZ3hsbmhidmprY0tMNGpQMDI1ajhxZ1laSFBQX0dYUG1sN05uQV9VZS1OMlVMcEU?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:55",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:55:05+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "c23826cf0218",
-      "title": "京東集團－ＳＷ(09618)出現大手賣出5.12萬股，成交價$107.4，涉資549.888萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aVU1wdERRRVMyUklrY3BCRG1xUV9yendZUTBRcGhrLUhEZ1NkWkVodlM2V0Z3cVViRWk4SFR0YzRyNDJ5MlZKYTlZYWVEcGplOEFxYzNHTHRFREU3N0toRkxLTVhJSm1LQlIzOFZjdlZBR2M?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:25",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:25:21+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "bde1c0a19a25",
-      "title": "京東集團－ＳＷ(09618)出現大手賣出5.69萬股，成交價$107.6，涉資612.244萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPU29yd0FUY2VKVXk0emcweTdld0k2bUZZX2tYMzlsT3ZWdE9SNGFxTk9ZMF9xN1NiWHJ4VmxyLUxNbk8tLU9QU2Z1VTA3SDZTNGJxdmpabXZPQ1hjenRvRFFTSzdIYmpKT2t5UGdvaVlsZGs?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:12",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:12:34+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "52c141703296",
-      "title": "京東集團－ＳＷ(09618)出現大手買入5.3萬股，成交價$107.4，涉資569.22萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92R0pCZ3h1R1hfUnpmdDAtSGVNck9mV0pqdEdNRnprWkdoWHhWRjlvMWc1LWQxUHVWeVpyT1N5ZTMwSU5xM2ROSk9JMjlOOHNSTExYUkdidTJMajNOLU40eXVhcGtyZ2t4VTVtdm1LMm8zNXc?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 11:44",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T11:44:17+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "0530d6328035",
-      "title": "京东国补怎么用不了？补贴资格查询及常见问题解决方法",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLM1ozcEhWNGpxbHRhNVluM2JyNi1RQWwtWlVaX2Z6d2lNY3F2VW9lZGFnb1V2MEVDNUdqRDV1bU1IczJxNUFob09FTV8ycXkzd2diQ0dWTG54OHVUSUtCQS01Yzd1YXVGUEdCMTNqbTg?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 10:51",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T10:51:59+08:00",
-      "categories": [
-        {
-          "id": "retail_delivery",
-          "label": "零售与外卖"
-        }
-      ],
-      "category_ids": [
-        "retail_delivery"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "b1ec731a4144",
-      "title": "京东技术分析：动能中性，买方守住 HK$105.55 支撑位",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVA0cmtQdzVaZURLNGtuU2V5b1E5Q3NmMV9zc0t1UTl4VS1XQkZOVHZFMVNBNEhIeDlIWEVQa19MMEtpY05CZlN6N2FyWTlheFRMejBLQ3V5c01XS3Z2eS1HcWs5S3ZTYkYwTWtiZ2RqMFpfaExOUE1HSmFsQXQydUVnN2VtS1Badk9ZcHJQZVVPbGo4aU5V?oc=5",
-      "source": "Traders Union",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 10:19",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T10:19:24+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "671a88c18ea1",
-      "title": "京東啓動「京東物理AI加速計劃」，打造全球最大物理世界運營中心",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTJKMW5NTGt2QUtQaEk2cXNNRjZGNW1LRkJvdUNjTkNBU25sY0VPSzhhSURSaVkyS2VrMDdaQlpBNXRHNFIzV0hvd0JDWGJweWdIR0lZcXQ1Uno0SDFqZ1l3VHl5aTlSVkpLZFFhX3I4M0FwYzNoRlBNT3lMTTg2X2NlbkcxTDJFdm1adzJOajRpYnlVOWJUZHpSX2IzMXdiSmJ0cWJNWQ?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 09:31",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T09:31:36+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "c71e7482e52a",
-      "title": "The Most Valuable Group of People at JD: Key Drivers Behind JD.com’s Business Growth and Success",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WYW9FRzZoZnpZSUtIQ3FJVEpSYUZqN184My00SnNfR3Njc2NXdGhSck84Xzg3NXViSFJjeVFtd0NkY0JtcG1OOTZ1ZXhzNDdGRWR3?oc=5",
-      "source": "eu.36kr.com",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-28 09:11",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T09:11:45+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "growth"
-      ]
-    },
-    {
-      "id": "0c7c728877f6",
-      "title": "JD.Com Inc HKEX:9618 (Derivatives) Price | JD Price Today, Live Chart, USD converter, Market Capitalization",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zYmRZdWt3LTVxbkswU0pjVHUwcVkta3h6aG14Y2k0Mk1jWXBKSzA4ZDZ2dU1udG5xRy01UUtFanBZcEg1TC12cm5FMEZiQ2pnVnl0Mm9melZja1BDcU5IWEhtUTE0YmRxUVM0?oc=5",
-      "source": "CryptoRank",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-28 08:22",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T08:22:10+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "2c23b071ac9b",
-      "title": "俞敏洪卸任东方甄选法定代表人；京东2026年年终奖公布｜一周未来商业",
-      "url": "https://finance.eastmoney.com/a/202612283965353787.html",
+      "id": "04c60834a297",
+      "title": "追觅科技IFC 6000万美元贷款获批，早于京东注资",
+      "url": "https://finance.eastmoney.com/a/202612283965729497.html",
       "source": "东方财富网",
       "feed_name": "东方财富港股核心资讯",
       "lang": "zh-CN",
-      "published_at": "2026-12-28 07:00",
+      "published_at": "2026-12-28 17:59",
       "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T07:00:02+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "30911fb8b7c5",
-      "title": "16年100万单，京东物流快递员在上海退休领取养老金",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TcjNKS1JSODFxUFo5N0dmS1hnWFBMNFZ4b0hTOXJoZ2VKWDlUdVV4UHdLOTJwSktCUHFGMnkwTGF4NUxUT3ZsYzh0Wk9odkNlRVpYbGxVXzBGSU1xeWppd0x1M0trTlpFajhIdXVvZHRDbUFkcHc?oc=5",
-      "source": "新浪财经",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-27 20:51",
-      "published_date": "2026-12-27",
-      "published_iso": "2026-12-27T20:51:01+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "30f9139a6cde",
-      "title": "京东最“贵”的一群人 揭秘京东核心高价值群体背后的故事",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByUlVXZmtrM1BiYXRlMkV6bzFkbnY2N1VaQTlUaXVWQjRUcXBvNl90eHI0MEE5dngwcm1uQzl5ZnlqT2J0QkNlQ2FNcnVTUVhmRUU0?oc=5",
-      "source": "36Kr",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-27 16:58",
-      "published_date": "2026-12-27",
-      "published_iso": "2026-12-27T16:58:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "9c9fe790ff1f",
-      "title": "港股爆发！腾讯、网易、阿里、美团、京东、百度，集体大涨",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56Nmo0RGVWR2N0WWV4b2F3V2VyeDJ5LWNKaHoybzJEcG5VLUFybnctUHlsRV9VQ3ZIdWcwNWxBQnBYQU81SGhoaEZKQ3VsWkszcFU0RnQ2V3Z2dUt3?oc=5",
-      "source": "证券时报",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-27 10:19",
-      "published_date": "2026-12-27",
-      "published_iso": "2026-12-27T10:19:22+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "大涨"
-      ]
-    },
-    {
-      "id": "04a4a2b15358",
-      "title": "Supply Chain Deal Altering The Investment Case For JD.com Stock (JD)?",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVm13VHpRUk56cExMX3Nzd1Z4aEk2Wlh5a1AxWXVpQmNyTkJWd0pRcE1kRGptZ1N2QzJYV0ZwSFVxZ1RUZG9fT3RrZ1BsWWR3aXdFT05maU11LUNqMldLQV9sT1lWOTZDakZwbHNuYUdBc2lOQVF1QzI2alpFNGEyb29yc0Z4SVN4cVl3WHREcTFYTjNseWtPeWh2TXI3X3Z1RlU3WDM1OXpHWTNCNEN1ZGJCT3ZieGxYLVB1btIBwgFBVV95cUxOUDl6aHZTNnpKcDM0ZFdpNFRyajJ4cTRWcTN1QjVrQlF3RTl1bnBlYy1TczFGZ1A0NTlaN2hCbHJPS1doc1l4cDBCaFJnR2doLUwtQ0dvLUgxN25MNjRkZTRETURmTUFqT2FsNWNibTF4cU5HSDdSVXNhc0hadWViTUVjZmdkblVEUEFOMDQ3cHAybDBTaERqQWFPalBkLVlWMS1wc2tYWWxWUTBWX3BGTWcyUWFyZmhuUjZFRkFJRHREQQ?oc=5",
-      "source": "Simply Wall St",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-27 09:09",
-      "published_date": "2026-12-27",
-      "published_iso": "2026-12-27T09:09:21+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "cb2240ac8cf0",
-      "title": "京東上線網頁端 AI 語音支付！聲紋＋動態指令雙重驗證，商家可一鍵開通",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02MnVVVHZwVWVmM1laTVVudkJEeXM5NGpRd1hXWXU5TktQNWVxYnBVcU5IekktVDFvTmUwQnBFYTN2ZHVDakRjejM1TzJZaW8xV2pGcF9wMW1BQUhjSDJnbVVZWHRxcmRWbUM5TDdMaE5IQUdmT2s5LXQ3RDZQQQ?oc=5",
-      "source": "動區動趨",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-26 19:10",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T19:10:00+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "bba02f8ba5de",
-      "title": "京東推出行業首個 Computer Use 語音支付 開口一句完成付款",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUktNTnlmanF2LXZLX3A2anROUmJMSmxRTjF0TUJDODlwRWJyT3A5eWNxYjkwM1R0b3o5cWxrcHNKTjNvSi1xWVF4VklPX2ZqU1pxaFQtZUdXMHR5Z3ZZWXUtMFBweUlCWF82QVFpZkVkUkNFODdLSG1IZ3BpQ1hrVA?oc=5",
-      "source": "unwire",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-26 16:18",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T16:18:13+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "210829e97e4a",
-      "title": "学生买手机有教育优惠吗？京东搜学生555实测能省3500元+FAQ",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnRUxrQ2swaHp0b2EwSGhDNVBXSGJrcmpvcEItTHAybGpIOE9ITlE5TUdMekhSbHlSeWFMNlIwY0ZFYkNaaEZ4d3lxazJmWjhHSGs0TEVYeGgySTRWS3FPUVgzbjFHdlBZVWc?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-26 15:57",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T15:57:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "ab4c31fa1894",
-      "title": "热水器以旧换新上门安装京东自营怎么选？3类家庭闭眼抄作业+FAQ",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4RVZuc0ZLYU9oNmJUMFprTDFGR2J2cEJBalRSSk5JU1JueE8xTkM1eEhmUGlheVJWNk93ZDdYakJMd3BJSkEwUC1PaEkxUjdhbEEwNThVNHZ1ZHdoQU9VVlpxaEdubFhGS3c?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-26 09:32",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T09:32:14+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "98dd40ca1575",
-      "title": "JD.com steps in to help Dreame restart production as supplier debts mount",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjVnQVc4NWd4V19SSmtOZWZmX2I2YXZFWmRtNk9QSVpsdzNyNThPbmRmUXgydDljcW1EYWlQY3h4Mml4VE1PWF9TMjdRaGtfcVBHOWJWYWhEaW9iSElxSWpGVFB2eUlydEptUTlBT3NPOWNkVVl4WnRoR2UzU0dxeWE5SzYzb3c5NXRhaDVHS1d6eEFOd0ZMZHR0ZWthUQ?oc=5",
-      "source": "Tech Edition",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-26 09:26",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T09:26:44+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "4026fbc89f39",
-      "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ya0c2RFM5UTQ1VlNUT1NfbDliWGZZQ1lGYnFzMUlaRlRqNThxVFZtcE9XRXBzQWs3Z1JVU2NnSW9sbWpKVUxyTTlSNDFOUQ?oc=5",
-      "source": "36氪",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-26 08:59",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T08:59:34+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "回购"
-      ]
-    },
-    {
-      "id": "4eeb67d6c275",
-      "title": "EXCLUSIVE: JD.com Steps In With Reported A$459M Dreame Rescue, Australian Distributor Subemo Still Exposed",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVUpaS1lJczh1MDYzQU9xNW5tV0JyazBsakh4ZVFoTzAzZzJSUWp3WHBFaXBydUdnSllxMThyN0xLakV3X3UtQ01iQVNtOHZaRFFZLTZ3R3RoRXVWTUhFcVU2STF4MzQxd2U1S29SYXRoSjBxMTByS2o0QlNjRFdVRjFHdTZZbGEyQXJKM09EbTRXWUJnZUN5Zk1kY05TRXB3LTQ0UEJza21EemRwZ1RobXo2Rmp0WWkyUENkTlkzNTh4cnJzX19FOWRnX3AxLWRs?oc=5",
-      "source": "channelnews.com.au",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-26 05:57",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T05:57:15+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "d1b05e3ab656",
-      "title": "Is JD.com (JD) Fully Valued After Its Fuzhou Fisheries Supply Chain Deal?",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMzl5QXhWMEhpd3hUcExRZ0NQbjg0Qjg4TnRmOGtoX0MwMDMtaHc5c3RnY19wcnVMcXFnUnFDQXNMVFpTUWZEQVkzWFIzZWtNNXNadTZFdUNNSS1LTXN2N3hvMFIzYjVSRXg4V012XzlHVURxMjkydDBQTUZ5VHZhVFdRRXlGdDJoenJ5dzNDSVRtZW1FQzdxOTdnNGxpaHJTeGJEeTRUZGwwRUJGd0FsZlo0UDZlYjZmeWtyVdIBwgFBVV95cUxQZldZX1RGUkc3YnE1VWhfMDBydDliUlV5VzlPQU1nUm5KVF9ueDhJc19nTmMzOHZ3c1pWQ0ozczVLS1VwTm5GSmp4dEJyelQzZ2FLbXotNXpJM25zblFhSkVtRDhoV1pwOFJhb2JreENBb3c5NjQ1TFM2NWI3SmtuLUY0VTlPejF2aUJDZW1zZFZrTG1yTTNUQnNOb3FNbUlEeXF5MWVBTEp3YTd3ZDZXNDVFUDVKYUpMVFJBQnBMZUdSUQ?oc=5",
-      "source": "Simply Wall St",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-26 03:12",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T03:12:16+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "abeccf4b4153",
-      "title": "追覓獲京東注資後重返 CES 2027！改採商務對接不設獨立展台以保現金流",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iZU9UTUVJNE1fUE1lVkxiQ2FxckhDa3M2ekhhZC1FZi1DUEtYblNJSmtaRXk4bFJOUFkzMVJvVmJFdDdjd1ZBNE5zekljUXp2aWpOaWY0cw?oc=5",
-      "source": "mashdigi.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-26 02:12",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T02:12:50+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "4bd67283b106",
-      "title": "年底領獎金！京東採購人員最高發14個月年終",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sV2NoeFFLR0xtNm9sUUFwM0g2LUNWek1uTGhIbzIybHRaZmRBMGRqc0QzTV93cENPT05mbHp2SE9nb3RLbzdocVhnSGEzX0E00gFWQVVfeXFMTWNBTEFST0FGVGlwQnFpT2N6VUFTWUlYYVRmOWZwVE5SY21EUDNWWlZvdVppeDh1dkp0dVE0eEJ0LUkzNkdNUlNLdjBLUnVsV0Roa21KSkE?oc=5",
-      "source": "聯合新聞網",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-26 00:25",
-      "published_date": "2026-12-26",
-      "published_iso": "2026-12-26T00:25:13+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "53fa87890275",
-      "title": "京东PC端上线语音支付功能",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55Z0xGUEsxSnlsYXFnM0FhX1U2dlVSUFZ2WDlzbVZ4S0hZYlU0dU9iZWx3ekJvQWVsVG5TekFRaDBrQkNTS1pRZGpBRlotWUVDbUFxeG5OT0tkbFp4dDZXV2FJOEdsb003TEE?oc=5",
-      "source": "TradingView",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 21:20",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T21:20:28+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "f871eec1b729",
-      "title": "京東PC端上線語音支付功能",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ueFFFUVRpNWh1RHRyamFhdmZVdnpndnkxUGpjR0ZmYXVaYjhvYmxVZW8zeE5oMHlSTlE0Z3AwbjFsNUZPb2owaTlpT2p3cnQ2UWVaSU1aLWt3Y1hYSi1EeUtvaVo0UWp1Vnc?oc=5",
-      "source": "TradingView",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-25 21:20",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T21:20:28+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "d7d97b358192",
-      "title": "Fuzhou Municipal Bureau Of Ocean And Fisheries Signs Strategic Cooperation Agreement With JD.Com For Fuzhou's Signature Aquatic Products",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQU42eUJISGRuR2plZFl6TnpvZXI4Q2YwVnV0OEJYaTBxOTg4UE5PcUtERHpMdmVuMFhHYWFaTWJ4YzRObThXQ01OT01Xblh5djBXZjJNSFNRR095a3NfLVBlYjBLSnh1QnM2ZXAzQVNaZGxQOURqazY3UTd4c2trQm00eERmbVY4SHh3UWRIVDN4eDVERTJzVnlFSk1OSzZadWhTQ0V6WHYtMm9fcklmRkRHR25wQWNuS2Q1Y2ljVjE0ME5fSHV5NUdxN2hJUzdPTGdob1NhOUJnZ2RKNXhzRUZzdUw5em54?oc=5",
-      "source": "marketscreener.com",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-25 20:05",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T20:05:26+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "8b887c321139",
-      "title": "京東：20薪如期落地 A+員工獲12倍月薪年終獎",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0pBN1dvbXhmdG1Pb1RyNVlPUk9PQmxWTTk4cWxfaXFNRUxraHZ6QjNkVlhjNVRuYV81OGlnRERSZ05BNklrcEZHNjBFR0NwcU5YTTRBTGZ5dEFVUGZNYTJIQjQwQ2lRd3pISllZVzBLMnd5WnRVNU1UU1V2dnFvNHdiYTZEUW1zR1VnczZkQQ?oc=5",
-      "source": "on.cc東網",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-25 18:06",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T18:06:42+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "2b93d1b8aeb4",
-      "title": "京東年終奬最高12倍月薪 採銷員工平均26個月薪金 (16:02) - 20261225 - 即時財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPRnYxQS1XQTZ1SEtWdVlSV1QtMWJHNWN2UzBkM3Z4Ykk2Ukc2TXItbXZYQjVZeV9QQzJwcWMydkVfQXgyNWEzbk96V3dvdWZqYzFaNXBnSS1kdmhSS3NDUWN4LS1CeDlka3lIaGQwQ0Jwc2tHV1NzWEd5UWcwSDBBRVBWcGdaU3Fpb240Y1NWbmxjQ3ZSZUhCeElyNGFocVpwRmphZllGWWFjRWVZY1dKOVhvOXptWVNaLXJ0cWl5dHZSTFBabGlBR1d5Z0JpVkhyTUsxa1ZsRDJUVTcyS1RmMWt4VTRMZUlKb09qUy1aNnBGX0wxT3d6amI1bzk4dTV3SHdUbDBjTFBMU2JVQ2FPaXlXYzdrSG5oQ0YtaDEtTnJ4M3FxQ0ltTjZVRWNzVk9KQjIweFlPa3RHN2pRbFpqMC1vMXBOTVRaX1MwVnlsTk0tai1sd2NsNWRSM0pfQzRyVHBNa0NXMUs?oc=5",
-      "source": "明報財經網",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-25 16:46",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T16:46:05+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "54d0ca0a145c",
-      "title": "安徽新華學院與京東健康簽署校企合作框架協議",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02TkdIMkN6NkdTTWlVY1NFNFdWbVY4b01XOXNwTmRaWWpJZThadWtZSThuaG5oLVRkNV9EMnZWRmZiRlQ0d0lGb2tRYlI2dVY4WEVRLTJ4bzg3T1Z1QmJ0YjJaSXZ6UWE4YXQ5dEc5ajg?oc=5",
-      "source": "人民网－安徽频道",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-25 16:24",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T16:24:00+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "1305b200ec77",
-      "title": "京东提前发放年终奖：绩效A+获12倍月薪，采销年均26薪",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84TkxTSUlhSEJRUV9BREhDU2pXajR1VjEwMGk2QWdmR1lFbzBLeUtaZnZmMjIyVWlrUUljLVFiZTlINWlPcGxPYUViMEFNdjFf?oc=5",
-      "source": "36Kr",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 15:46",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T15:46:54+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "fd0521d0bd20",
-      "title": "京東年終獎︱20薪部門最高獲12倍月薪 採銷平均出26個月糧",
-      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNSEpzaUplaktucGdVMUdfaFBWeGhCRHloZERzdU5NcFRyNUpUWXNRenFmb2NUbGVsdGV4NnJza0dKaENneXlyUHJkT0VsVHQxOTdET0Y4X0Q1ZlhlUjhFc1BzbVlxNTB5Q3Q5WXE5YmRNNHR1LXp5YnZuWHFMTHBfTjZ4UWlPNm1HaVpUQXNTRFBONVNucGlvVTJNQm5velhDVHNmV2g1VkM5VTJ1TV9NQzVqanpoRDFSbk5HMWRUdlF4VzR4T2pRbWxJVXJmNkJkQkJwWW42VlR5cmZRTlBabDd3YXBNUTc5QjdhWU00WldMaWwya0JjZGtpYVZqOTlNd2xscC1zQVNTWEpfZm0xeHZZeWMtSXNqRm41VzZSSktNTGljODJ0YWdTMEZvb3F2ZnY0Z0NaTVlBQ3loWDVpQjNsVGNSNlRXaXcwd2dOS0JaNnpwMExDUFdPOER4V19GaVFoeUh0LXFTNjY5QnE0VlN5eEhqelAzOFHSAYwBQVVfeXFMUEZJd1JSQ0ZPNmI1QTBRUTNwRUlWNG5Ram1zU1BpY3l0c3o0enMwc2ItakpGcjE1aTQ3ZkZ1OXdrMnJoUG1ROUw1Q0hjbVlodTduQUpUWlEwVWZoZkFVZEEyRzljbVZLS0YzUHRRaDVHczdyUlZ5b3VZZVVaWnY1ZFE2dnJfMWFJbWRjMnI?oc=5",
-      "source": "singtao.ca",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-25 15:07",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T15:07:23+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "dd7bf00640f2",
-      "title": "2026年国补最后一周，京东MALL家电换新“热”到跨年",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUpwQTNWdnZKLUhIVXduWmpXMm9rbXB4aTRfMklOdWZZeEx1c25KUEdETExkc1JGWlRUZ0dRMEdIQi0yY29GSkVRbHdiYzZEelRxVDBqbjFxWjkwQTM1MmcwQ2o0cGVmN2x4d21IRU44Y2h6WjNkdzc4WjY3Q01DTzNCTjFQLXlueVVyMg?oc=5",
-      "source": "搜狐网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 14:45",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T14:45:37+08:00",
-      "categories": [
-        {
-          "id": "retail_delivery",
-          "label": "零售与外卖"
-        }
-      ],
-      "category_ids": [
-        "retail_delivery"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "44df57710727",
-      "title": "刘强东这次出手，值得写进中国商业史",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BRnpSa0hScjktTWtRN0NOOVRReVU3U2lyTHRqckl2S005ck5iNnlnd01MaFBRUXZuUjYzWlkzZ2ZHMlBfZXJVTERONzFvbjMxQjA4?oc=5",
-      "source": "搜狐网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 14:04",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T14:04:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "825c4b398256",
-      "title": "JD.com's 2026 year-end bonuses: 20-month pay delivered on schedule, A+ staff get 12x monthly salary, procurement and sales average 26 months",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15UGRubHp5NDZFQTg4RU9GQUY4VHN0dzFhcDlKX20wRFpHbXFnQTJXTlJfOFdiZC1SMTVyaXhqZXBkRnRFbmRrSTVDVktzZ0QzeklaT0Y1eWNNNnpJZVRpckxGekY4VUo3bGwxUm9MX3E3ckd6RGc?oc=5",
-      "source": "BigGo Finance",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-25 13:25",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T13:25:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "a12ae851c7a6",
-      "title": "刘强东再出手！京东年终奖公布：20薪如期落地，最高12倍月薪年终奖，采销平均26薪",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBubjEyUzI0U0RvQWZyUTR0dVZsVmU3Qy1mcm9NSUl6bTdSS3dYNnczaHl2MzYySXpqanBkWnBFenBGQXFtNDNmTkd5ZHdpZU96emViZkF0akJ2cmZIcVVSOQ?oc=5",
-      "source": "ThePaper.cn",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 12:46",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T12:46:54+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "1acd73b3961f",
-      "title": "京东 2026 年终奖发放计划公布，最高可得 12 倍月薪",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kTzQ1ZUowTktrZFZUd0ZWRUF1azZzQlFrTXRjM0hCTGpEVWwzdDgwdllOZmxxbFFaenczRk9YOEpoaGc1Q0FmTjNGVEVra3NNRElMb00tc1dnWnEzOE15R0VNcFB1NTBiSW05UzJRLTZDanFpSWd1ekRDOTdUdm8?oc=5",
-      "source": "新浪财经",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 12:00",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T12:00:19+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "3b7b1fe6f641",
-      "title": "京东宣布注资追觅后，俞浩旗下平台持有的嘉美包装股份两天增值约9亿元 | 大鱼财经",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01Mzk0cUdzMWRBTU5vNWRvUWktN3M0dUp0WWNROF9ISi1JWHZoQWhEVFZVYTBNUzg4elMxLU1LM1dodFlfZ1hQZXp1ZUlXUTRUT3d6SWJB?oc=5",
-      "source": "QQ News",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 11:44",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T11:44:30+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "71c2fe6ad084",
-      "title": "北方9城外卖餐箱装上“暖气”，京东外卖升级冬季配送服务- 民生",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzYjliemtaZk5wemljT0Z0NThGb3l0OGRNVDJLQnBHQnJCMzA3eVlrZDF2UXhESk1FSDZwS0dlaThJbnpSSXppeG9raGxYNU5ibUl4ckxJNmJMMHBSeU13?oc=5",
-      "source": "中工网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 11:25",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T11:25:00+08:00",
-      "categories": [
-        {
-          "id": "retail_delivery",
-          "label": "零售与外卖"
-        }
-      ],
-      "category_ids": [
-        "retail_delivery"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "c0834e224a15",
-      "title": "After JD.com Investment, Dreame Returns to CES 2027 — With a Meeting Room Instead of a Standalone Booth",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XY0pyb1YwWTZoSHJRa1d1X3pHd2VYc196NnZXSGVvOGxEUHZqYW9WQk9BQzJ3Y1hTNDhkLVlWRUtISVJUSEhlREkydEJYa3lkR3FMcGNpM0ctSVpSbTVDTlhsVnNWT1p5eXI0NE9TOGo4N19rS0E?oc=5",
-      "source": "BigGo Finance",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-25 10:55",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T10:55:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "322e765617f5",
-      "title": "京东物流欧洲再落两仓！承托美的出海供应链",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sUnBZZDQwUWJIM3VLQTJNczBZV3Z0c3g5Ymg2R01pbGJubTVnUHR4bDlMN2tDRldJQ2NpSmViSXRYVF9BVGdiMFFPWldXTkRpTmVCQQ?oc=5",
-      "source": "见道网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 10:21",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T10:21:00+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "97afba22ed9b",
-      "title": "China’s robot vacuum giant Dreame shaken, JD.com steps in?",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM3pTNXdyQWtpUUlwOWU4clBSM0c2SjJidVJ3YWdmMnBsVF96anNWdlRISG8tRUhINHFOUkZEUmtUQ1oyY1Jfdzh0TXNxcTZfbjB3QUdkTkJDLW5GcEJyMkZaNmtxNndfd29fSDdWS1ZEcW4xZVBaRU1abVdsYWNQeUF0YU5rb0JBVW9FRHczU05va1NwSHV4SUx2eXM?oc=5",
-      "source": "IDNFinancials",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-25 10:00",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T10:00:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "aada39d656c5",
-      "title": "刘强东不是孙宏斌，追觅的俞浩也不是乐视的贾跃亭",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWkU3SlQyV1pfa2FlYzRQMDAtWENFN1Axc3FXT1I0MFJjTURROVpucEF1N1RScUsxQmktZDRtSjl1WFVGUm5uRWEyM3gzNEU5Ry1jZUM2QUVwYWhqVXNDUmxvM3VlZ3VzVy1TeTVjckVUa0RvLU13XzNhUXFEdVRnbDQ3ZzI4Y1NfT3lWag?oc=5",
-      "source": "搜狐网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 09:50",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T09:50:05+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "537f371e78ff",
-      "title": "JD.com (JD) Stock Forecast & Price Prediction 2026–2030",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaYzR1dEs2ZjVhazNwUzJ4U2JvUnFOZ1FZc0Z0WG5EUzB4cVVCT0x1TFpwRGo2RXoweWRHeGxJeVFyckVoNzdtaUpKMFlmd093bTlQbk1lRERZRUFG?oc=5",
-      "source": "CoinCodex",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-25 05:03",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T05:03:00+08:00",
+      "published_iso": "2026-12-28T17:59:00+08:00",
       "categories": [
         {
           "id": "general",
@@ -1641,23 +588,27 @@
     },
     {
       "name": "Google News 京东财经/回购(简中)",
-      "status": "ok",
-      "fetched": 41
+      "status": "error",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fetched": 0
     },
     {
       "name": "Google News 京东外卖/零售/物流(简中)",
-      "status": "ok",
-      "fetched": 100
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable",
+      "fetched": 0
     },
     {
       "name": "Google News 港股(繁中)",
-      "status": "ok",
-      "fetched": 100
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable",
+      "fetched": 0
     },
     {
       "name": "Google News 国际(EN)",
-      "status": "ok",
-      "fetched": 54
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable",
+      "fetched": 0
     }
   ],
   "warnings": [],
@@ -1665,34 +616,33 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-28 16:56 HKT",
-    "headline": "京东集团今日股价微升，技术支撑有效，AI支付与产业链布局受关注",
+    "generated_at": "2026-12-28 20:38 HKT",
+    "headline": "京东集团股价微涨报108.0港元，推进海外退市收购要约",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "京东上线行业首个Computer Use语音支付功能",
-        "impact": "基本面",
-        "summary": "京东网页端上线AI语音支付，采用声纹与动态指令双重验证，支持商家一键开通，推进技术应用创新。"
-      },
-      {
-        "title": "京东启动物理AI加速计划并公布年终奖方案",
-        "impact": "基本面",
-        "summary": "京东启动“京东物理AI加速计划”打造全球最大物理世界运营中心，同时公布年终奖方案，绩效A+员工获12倍月薪。"
-      },
-      {
-        "title": "市场出现多笔大宗买卖交易及供应链合作动态",
+        "title": "京东集团向CECONOMY AG作出公开退市收购要约",
         "impact": "资金催化",
-        "summary": "港股市场出现多笔京东集团及京东物流的大手买卖交易，同时福州水产供应链合作及追觅相关供应链消息持续引发市场讨论。"
+        "summary": "公司发布内幕消息，推进对CECONOMY AG的公开退市收购要约，属于重大资本交易。"
+      },
+      {
+        "title": "发布2026年第三季度业绩公告",
+        "impact": "基本面",
+        "summary": "公司此前发布2026年第三季度财务及经营业绩，反映核心业务的季度运营状况。"
+      },
+      {
+        "title": "追觅科技获6000万美元贷款早于京东注资",
+        "impact": "短期噪音",
+        "summary": "相关媒体报道追觅科技IFC 6000万美元贷款获批，时间早于京东注资，引起市场舆情关注。"
       }
     ],
     "bull_points": [
-      "收盘报108.0港元涨0.75%，技术面买方守住HK$105.55支撑位",
-      "推出网页端AI语音支付功能，持续深化技术应用",
-      "港股整体走势回暖，随大盘实现集体上涨"
+      "当前PE(TTM)为13.37，估值处于相对合理区间",
+      "持续推进海外资本运作与战略收购"
     ],
     "risk_points": [
-      "市场出现多笔大宗买卖交易，资金博弈有所显现",
-      "部分供应链救助与重组消息引发市场对其投资影响的讨论"
+      "重大收购及注资事项对现金流及整合效率的潜在影响",
+      "外部市场舆情与行业竞争带来的短期扰动"
     ]
   },
   "alerts_detected": []

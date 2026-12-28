@@ -7,8 +7,8 @@
     "subtitle": "0883.HK 港股行情 · 国际油价与产量 · 高股息派息 · 披露易公告与北水",
     "accent": "#0d9488"
   },
-  "updated_at": "2026-12-28 16:56 HKT",
-  "updated_iso": "2026-12-28T16:56:24.362366+08:00",
+  "updated_at": "2026-12-28 20:38 HKT",
+  "updated_iso": "2026-12-28T20:38:57.142982+08:00",
   "date": "2026-12-28",
   "market": {
     "display_symbol": "0883.HK",
@@ -798,27 +798,27 @@
     "operating_cf_per_share": "0.2279"
   },
   "heat": {
-    "score": 41,
-    "level": "normal",
-    "label": "常规关注",
+    "score": 21,
+    "level": "cool",
+    "label": "冷静观望",
     "components": {
-      "news_heat": 44,
+      "news_heat": 0,
       "volume_heat": 53,
       "catalyst_heat": 14
     },
     "news_metrics": {
-      "count_24h": 6,
-      "count_48h": 6,
-      "count_7d": 29,
-      "avg_daily_7d": 4.1
+      "count_24h": 0,
+      "count_48h": 0,
+      "count_7d": 0,
+      "avg_daily_7d": 0.0
     },
     "sentiment": {
-      "positive": 2,
-      "neutral": 25,
-      "negative": 2,
-      "total": 29,
-      "positive_pct": 6.9,
-      "negative_pct": 6.9,
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "total": 0,
+      "positive_pct": 0.0,
+      "negative_pct": 0.0,
       "bias_label": "中性均衡"
     },
     "daily_buzz": [
@@ -830,17 +830,17 @@
       {
         "date": "12-23",
         "full_date": "2026-12-23",
-        "count": 10
+        "count": 0
       },
       {
         "date": "12-24",
         "full_date": "2026-12-24",
-        "count": 9
+        "count": 0
       },
       {
         "date": "12-25",
         "full_date": "2026-12-25",
-        "count": 2
+        "count": 0
       },
       {
         "date": "12-26",
@@ -855,15 +855,10 @@
       {
         "date": "12-28",
         "full_date": "2026-12-28",
-        "count": 6
+        "count": 0
       }
     ],
-    "hot_keywords": [
-      {
-        "keyword": "油价",
-        "count": 1
-      }
-    ],
+    "hot_keywords": [],
     "analyst_signals": [],
     "category_counts": [
       {
@@ -874,7 +869,7 @@
       {
         "id": "oil_macro",
         "label": "油价与宏观",
-        "count": 2
+        "count": 0
       },
       {
         "id": "production_fields",
@@ -884,18 +879,13 @@
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 1
-      },
-      {
-        "id": "general",
-        "label": "其他动态",
-        "count": 26
+        "count": 0
       }
     ],
     "summary_lines": [
       "最新收盘 22.08 港元（+1.38%），成交额 11.08 亿港元，当日跑赢恒生科技 4.86%。",
       "南向港股通合计持股 106.08 亿股（占总股本 22.31%），近 5 日估算净流向 -2.76 亿、近 20 日 -0.33 亿港元（北水温和流出）。",
-      "近 7 日收录高相关财经资讯 29 条，当前雷达热度 41/100（常规关注），焦点集中在「油价」，舆情情绪中性均衡。"
+      "港交所披露易最新公告：2026-12-23《海外監管公告 2026年第九次董事會決議公告》（官方公告）。"
     ]
   },
   "filings": [
@@ -1010,683 +1000,7 @@
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000587_c.pdf"
     }
   ],
-  "news": [
-    {
-      "id": "657bd2a1aa64",
-      "title": "中國海洋石油(00883)出現大手賣出25.1萬股，成交價$21.98，涉資551.698萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XMkZrOHVjX0tEOE9SYzRxXzlGY3pibjZ3UC1xeVhXclhIbGxNTkJNZG5RZEY2Nk1zTkxpQUZtazVISmJsR3RvX0hremtOV0NCNm5PWm80N1pzSjVnMEpJeExuVXRDU29zQ2VEUWtCWW5ybVE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 11:56",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T11:56:02+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "3b36b0aa68c7",
-      "title": "中國海洋石油(00883)出現大手賣出31.1萬股，成交價$22.0，涉資684.2萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tLTZEbl9OTnZRVFpJdXpoM1k3Y1VwUTdlOV9fWGE5emdUWUN6WUVMb09yWWdDQ2w3YzR2SDdjMkgxOGZVblBLQTBYV2F2bG80UzR6WWJVRmdUQWVKZVRoMXlkVTkzZ1c4RGYzUlRVRENBWUU?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 11:31",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T11:31:59+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "b22c55868acd",
-      "title": "中國海洋石油(00883)出現大手賣出27.7萬股，成交價$22.0，涉資609.4萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOHVtUXFOUlVqMnF6R1Zac2lla09ma1VhNGNKZnBxNzdaczZYaW9IRkN6eG1saEtJNUxBUXRyc1d0Tlo5SUZOMWhQOHBqYmJQZkpQZW9aNE8tckNHYTZmUE1wY0ZYQl9DU0JqcEx6M0gxeDA?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 11:19",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T11:19:06+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "33d0e4122042",
-      "title": "中國海洋石油(00883)出現大手買入31萬股，成交價$22.02，涉資682.62萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxdGZvdGo4Q29NNUlZTUVDQkotNEpaZ1lIMWlTTXZYMlBPZlNSN2tKclY3bS15XzNzOU9IdDVENVBhRFM1MkJpSi1EQTBJeEJ5VzVJcFpXMGROZzJVZ2tHUUZud3h3VmtKODZMUURLT1B5dG8?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 11:10",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T11:10:59+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "928edc7a9332",
-      "title": "郭家耀 - 中海油高息防御性强 | 开工前落盘/头条名家本周心水",
-      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNLVQ2TFRqQWV5ZXhTY21vbDdtTDd6ZXNlSGxQVFBLSkREemVKd3lxSHFEWHgzdGpld2t3dHJ0Z1BZZjJHZTRPcnJYSjRFXzNsdTZxdFlIblJIZGFWQWhJOEFjck84YnFkOXNXTmVzQVlGT1N1bEZjNGlRM2xPWmh6ajRJVmlVNVVheFJaYzVCMkhzazVUTDdid1dYYXBkM0p6LWN1bVV6cXlaUFg0RUZwV1h4UDdURUFZek5neHNzOUFUaWFmVVo5UGtRcHVKaW9CaFFlQ2xPTkFxbXQwOHJfcmtJVDlkVDVRSU5jSTRKX2k4MnR1MXZpTkRER1dMMklobE1NLXhUSHhlaUVmYXNHSE1NdjBTZjR6Ti1pNGFFQ09aYXVUaXRTbWFuTDNMa1NlX1BnVDYxakZWM0dSVkJMc2pDOEkzS09IWUYySDVLNXZ2bURVWFFUUzdlcllWR2U2bnJVNXVKcUZlVmVHb0ZYUTZMSnNKbFRfRUVlTll0ZWZsM3ZmNGgxWHVjbldrSmc?oc=5",
-      "source": "星島頭條",
-      "feed_name": "Google News 中海油财经/派息(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 02:00",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T02:00:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "8b405d78a221",
-      "title": "郭家耀 - 中海油高息防禦性強 | 開工前落盤/頭條名家本周心水",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPVC1CWTZ4ckhMLXNSZ2plUDV3cjJXbTJYUFlMbER0X051YUI1RnQ3T3h3dDlGMlRPekRIWnQtVnFqZFFWZ2EyNFd4SGZkN21rTjRITG1EZFVCT0hoOXBoRHhIV1ZwMmkycTBHOTUyZWd1b19CV0dWMEtlZm1DaDFIVm9Oenh2OFdiREc5R0s3S21hNmlvYlZkSjBQWV8yTDVDa0RpS3ota0liR3B3TFRaU2pBY1VWMTUxS0NmMjZlOURNcG5uMkR1eHhFRTUtUVloZzQxQkRLWG42VzVHbFIyLV9nb0luZVZ6QnhQeUZ0b3B3WDlTeWV4YU91T3B5U2duZHViaXFKZERqYkZBNEltZm1leGFsRElRZi1VSDUyTlEtVmt5ZkxPRzJZckx3bE1CREtQUkpJblF2N3RpRmtWcWhnODdfaW5SaFBfakJzM2dzZExFNFlDdjlWYTF4ZmJiTFNYd1M4X2owb1R5X2ZycTg4U1lQZlBqUFloQWdUQkNBbGpo?oc=5",
-      "source": "星島頭條",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 02:00",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T02:00:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "76ff1c0092a0",
-      "title": "股票行情快报：中海油服（601808）12月25日主力资金净卖出1361.39万元",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcERDS1l3eWhONVZLTXFqbldFNXp4SGpaMUV4X3VoVGhuamxFWDg2NnBWUnB1QXNQVmFCVF9ONXFZaFQ1SldCdTR3dmlDT3ZwSDVaT19lYVA5OUdiR1NTMEVMT3VtVHVSRDFqaXhJNktQTkpMZEY2MjRKXzZRZ3hwV2ZmUnVrSnVnS2o1dA?oc=5",
-      "source": "搜狐网",
-      "feed_name": "Google News 中海油财经/派息(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 20:32",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T20:32:14+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "c580b19dad26",
-      "title": "中海油中石化雪佛龙壳牌联袂挺进哈萨克斯坦",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12aktnNjg5X1dHWjdteDdpVnd5d2JCczNmMG1iTjBpNzVERmtjUnNka3pCYzZyODdmME9FSUF0WWthV1hGOE1LWHR6RHIwT1IyMWY1RQ?oc=5",
-      "source": "见道网",
-      "feed_name": "Google News 中海油油田/产量/油价(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-25 09:25",
-      "published_date": "2026-12-25",
-      "published_iso": "2026-12-25T09:25:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "b78ef8f3f05f",
-      "title": "HKG:0883 - Cnooc Stock Price Forecast. Should You Buy 0883.HK?",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jcE1OX3pfVEtwT3lyS1dEUXA4NTUyLURyUjlTQ1NDMWZQRkNBM202eFpodDQ0WE1teXYyY3otTVZiTlo4Z0M0alVHemY?oc=5",
-      "source": "StockInvest.us",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-24 18:17",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T18:17:47+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "3fe5720ad574",
-      "title": "中海油服(601808):中海油服关于2027年度委托理财计划",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52M0lqOHlvV1B0RGs5VUhZVlkwN2x6RVY0U2RFVmIzZVcwVVdlSkJraWpEZ3ZQbVExc3YtY0JwT0hTUk9qNzJZZVN4RWRMOUFRdk5QaW53?oc=5",
-      "source": "中财网",
-      "feed_name": "Google News 中海油油田/产量/油价(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 17:11",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T17:11:54+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "0a282ac9ac87",
-      "title": "中海油服(601808):中海油服关于与中海石油财务有限责任公司开展金融业务的风险处置预案",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42WEZJSXFCa3A1X2R0Z3JGOXVDVjNNX1Z1UWI2alNfaTAzdEM0MkdocG1hVnk3V0NoNjhFbHExV21UNUllUTVVRTQwN1VsRlduRDlzRTNn?oc=5",
-      "source": "中财网",
-      "feed_name": "Google News 中海油油田/产量/油价(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 17:11",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T17:11:52+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "negative",
-      "sentiment_label": "需关注风险",
-      "sentiment_signals": [
-        "风险"
-      ]
-    },
-    {
-      "id": "5618c1a24eaa",
-      "title": "中海油服(601808):中海油服关于与中海石油财务有限责任公司签订《金融服务框架协议》暨日常关联交易公告",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IamZuLUNWYVhBbmUzX3dqQkI1OHJaMTJXZ2Zac0FDUmJJaVFleFpoczRHNnJkdXRrWmFWMlk0ZG5QVndGa2dWV01keUh1VzYxVFE0azBR?oc=5",
-      "source": "中财网",
-      "feed_name": "Google News 中海油油田/产量/油价(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 17:11",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T17:11:51+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "b2e82c2df72e",
-      "title": "中海油服(601808):中海油服董事会2026年第五次会议决议",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pTXh2TTduUEJXT2lnLTBvN29mYy1OTmt1R3R0N3RmenBSZUphS2otWl9PM1JrX2VUcG5yOXlPajVnMUducVNxLVpUaWJKX2FrREtnYU5B?oc=5",
-      "source": "中财网",
-      "feed_name": "Google News 中海油油田/产量/油价(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 17:11",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T17:11:49+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "90d24b645cf1",
-      "title": "中海油服(601808.SH)：2027年度委託理財單日最高餘額上限爲50億元",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzJPd2dOU2hqcjNVT0kyZG5UTGNqVi1CRzN5WHpxS0thUDdCWnBMREx6WjhtaXFoZmIyUmlKV2FNb29MUXdreHBGLXctVFpqaGY5SmVYMncwV1ZnQ2p3LTYwTl9tTEJnQmwtOTd5UU92RFVwdE9BOTlRbHRvSVZvUnlITjkta0FvdjhKUGVfQVZkM1BLMDlFY0FKOC1KZ1BFeVA4?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-24 16:41",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T16:41:48+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "586e46ff9efd",
-      "title": "2026 年最后一次降价，92 号汽油回到7 字头了|国家发展改革委|中石油|中石化|中海油|92 号汽油|油价_新浪新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6dDVrNzM2dEtVWllvb042b3k5ZVhqQlgxVjFoclg1NDdrdHYwVDEwTWl1aGg0R3VjODBjWjcxQUhQMEM0WFRVUzlHcDhlOE9lY3cyZnB0XzJZUzJ6WUkyNldfQQ?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 中海油油田/产量/油价(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-24 16:14",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T16:14:00+08:00",
-      "categories": [
-        {
-          "id": "oil_macro",
-          "label": "油价与宏观"
-        }
-      ],
-      "category_ids": [
-        "oil_macro"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "0d1a79526fa8",
-      "title": "中國海洋石油(00883)出現大手賣出100萬股，成交價$21.78，涉資2.178千萬",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0RXQVJWM1UxSWlCUmhRbG9STDRVWGRrSEZ5bTF6anRxOWtQUGxOZmJTeWgwQkZhTElPdFoySXdrTlZrRUZCdWFRY1dhM1BOSTNZZVl2eGs0OXFFNldMU085bHJhemExeHRQM3FCRjJUSDFON3RSdnhvNnBtbnFQaWhnLUZEQQ?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-24 12:08",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T12:08:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "20aac4cc38bb",
-      "title": "CNOOC Energy Technology & Services Ltd. Class A Market Cap – SSE:600968",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lS2dIVExNWEMyckdGTlUtWThPWEdrd2VTN3RPMDE3amNrejRCMmF6RFNPQ2xmelVFamVjZGkxamlIZU8tM1hBbm51UjB3QnBOUl9kT2p2YlZyTEl6Y3JSYXdVWThUTVN5ZGZ6YmJZYk0yOEdEbFJsLQ?oc=5",
-      "source": "TradingView",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-24 00:43",
-      "published_date": "2026-12-24",
-      "published_iso": "2026-12-24T00:43:14+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "42afaf613def",
-      "title": "【恒指夜期+北水】北水周三吸19億買Minimax建行、大手沽中芯中海油恒指夜期升16點（不斷更新）",
-      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPdDgtSlRHaTBlc0owYUFPNXA2Y05DN2hWZUxwYVRSOU9pRnFxXzVpZE9CLUFBdHFpaUV2U0JuRVV3b0RnbHRLWFVCR1JGNXJnNHBSaVZOd3IwOU1hb3diRmZxQnBNRUNMV015dTZCVUhxX2FaSFA4aHV2SUZ2WVdoaGNxY05yeWprNlZvSkcwVVdkNmExalRJb2cwWWlXYzF2d0ZITkxndUdtLWt0V1lQXzVwM3A3em9veTY3YUJGM19CZFUxVnc0WFBvZTBOdFdOOWhGUXZGYldOYXQwU1lvWF9tdHFCY1N3WTBXUUg0TWk0ZlBWQzVhQWJTSkFielNyOWJzRGQwV0RETkdJeV9Velk0SVRMY0ZfSHBuaUI3bERhclU3SU45MFN0alBmWFhVci0wekFvOUcyRFBxWWozYVVXOWNQeExiWU1UdzVQR3QxUFlIRzFpWmpkUXgzNDJzV1JjR243NzQyZ2xYaHNiSGxKT3VuWC1qeHBWdmY3RmlQdk5wQ19weE5vY0VtYm5TUFNzOUUwS2RhR1FJbExOUGtOMV9TUV9FQUZDSXpJR1JSZi1YazY5NmRCTWpqeTREYk14VlhqX29nR1BIMGU0T2p1YkZqaklybkswSjVYa2tZU09LeTY0VU5QSXAtaXJMeEdQOXB0ck1tTmhaRE5pb0h0TGRyV05yaW9ZWXhXaDM4M25fN1RQN2FRa2VnYkJDU1M0OGhmd0FKWUY4QXpEcnR4N3pWNXdPdVRWR0dOWVY?oc=5",
-      "source": "香港經濟日報HKET",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 19:42",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T19:42:10+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "baab2b56de7e",
-      "title": "资金动向 | 北水持续加仓MiniMax，抛售中芯国际、中国海洋石油",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80WlZGVlFoXzBycjdDa2JqNW0zaVRLVUROTGo5bmRodXdJYXFQUnV4eTIxNWMwVWZoTGdQUEZ3M0R6dXR4dWsxQ2s0MHJhTnlMQk1DWHpFMG9XUVZqMjExdklodzgtZEVjQVZr?oc=5",
-      "source": "财富号",
-      "feed_name": "Google News 中海油油田/产量/油价(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-23 18:24",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T18:24:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "7d3991d54c67",
-      "title": "中國海洋石油(00883)出現大手賣出35.4萬股，成交價$22.06，涉資780.924萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZWFBxOTloUEE5MGZnS05Zc29PNFpGTFhJV2tqTThkVklMS1BzX3N0MFhLUlFqM3UxNXp5SXpNRlZVaUNJOF9Sc0ZyeklhdFQzY3M3RHV3NDBCN0M5V05oODRUU0RVdVlhTXkyX1hyR0UwS1k?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 17:54",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T17:54:58+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "275249446966",
-      "title": "圖解丨南下資金淨賣出港股19.23億港元，減持中芯國際和中國海洋石油",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JcUp2ZU9QMUV2d2tvUEI2VDh3N3hFWkNtM1c0aEt0MkhKMHpPUWFYSWFwUzhVTzVhUnhxZ0VfSkVJUDFsRUFHcmtDb0dfV2VHb2dsUFpncFQ5Mkw4OEVHZ251SVNPNGlYNkE?oc=5",
-      "source": "TradingView",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 17:49",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T17:49:45+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "negative",
-      "sentiment_label": "需关注风险",
-      "sentiment_signals": [
-        "减持"
-      ]
-    },
-    {
-      "id": "0bd6c930f23a",
-      "title": "南向資金今日淨賣出19.23億元。港股通（滬）方面，中國海洋石油、騰訊控股分別獲淨賣出7.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbS1yMUs2OTRac2M2UUlXbmRWUXF3QWc1c1p4Rnc2T2tadEtOTkZHRDJiSF85SFctMWVQNHJtQlVPOElVR05uN29YMzJEUHVGM2VsWlVKTVcwMXY5ODE1N0FsMTBZcExWZXJERHVtQkNBTmJLZEZVTjRXRHJ0N3F1Y25XZ2pNZW4tWk14VzRnVHRIV3pzOXpJNThrNXhiMWVhS2Fmbg?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 17:46",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T17:46:05+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "a8a4cf87c851",
-      "title": "CNOOC Limited Class A Market Cap – SSE:600938",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LOXh5R2R5VnBtdHZCZmtnVTdkMlFzNG93cGtsa2k1cXpWRW9lZjgzNnpOYXBqYy1SYUUzQU5NajJ2N3VHVkxyNW5CbFNpZ3dNVXlkWmh0bFhRbmd5Q2dNejM4UlFoZDI4VWRRRTRXcG14MUl5WF9ROQ?oc=5",
-      "source": "TradingView",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-23 14:52",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T14:52:31+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "2aea8e810362",
-      "title": "中國海洋石油(00883)出現大手賣出35.8萬股，成交價$22.0，涉資787.6萬",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFhwdGlJQWJUOS1iLXNlMWJWbmZjOTlGUmI4aFpVUlVlaDBJWU5MNDNyUmltSFNjbzNCUTFMQ0MxNmg0UWZWVlBXVmFMSThQYUYwdEt2X01GM2sxaHlWMWhCUFBTaGg0U2xHNXl4VFp4ekRRZGtXek1GWjdHTnd3SmV2SWE2TlFmSm40NA?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 13:53",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T13:53:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "b81fe6e0b76e",
-      "title": "中國海洋石油(00883)出現大手賣出36.7萬股，成交價$21.94，涉資805.198萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45dEVkSmNLeWtDemx2SnlUUkVqQnFXSHZXUWZZLUpLOWU1MzdjZGR2SjBiVDE0QUtVdHBaQ1hxQ1M3SlJDZU9MdFhPNmhrQS0wNEJPVmhfVFZBaDduR2xsZEZycTJuRmJxSW9KUmViaTRWdkk?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 13:36",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T13:36:40+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "3e9da4fd84d4",
-      "title": "港股午評| 三大指數表現亮眼，均漲超2%；科網、石油股齊漲，騰訊漲近5%，阿里、美團漲近4%，中國石油股份漲近3%，中國海洋石油漲超2%；深演智能大漲近26%，連續四日上漲",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY29oMl9sVXNqWkNnZ0xwZFlHQlI1RGFlMjdPTUw4aU9yd01LbHotcUU4VHlkM1ktMDRycDBMNS1zUDR1Wk9EUUFfa0QyczhPUHdlclVMWTQ4d0ItRG00b1dfX2JEUU9XYWhPazAybnZCdDh1cXMwWnpQMXR3ZmJYdVFqMUxmLVVFSkREalkzbFV2NG9TaHoyaXNXUFFhNDRBcmp5STNoUU5OQQ?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 12:14",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T12:14:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "大涨"
-      ]
-    },
-    {
-      "id": "c36901ee069c",
-      "title": "中海油能源技術服務有限公司批准「十五五」規劃",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2Jhb18zU1EtWHVEWGxISDhneXhhbE8tazNpSXg2Qkd0Vzc5dmtXZW9BZlR6cjFzYXAwMm8zNUpYTjdRLVZtNVJ0M2k4ajdLRWEtVU5JdnZmTl9OUkIzX1dyemZuVXVQMXBla1k0MWR1YjEyc1p0Qk9WVGtMWWlwaWtqNzhGMWdJTXVvaGNJcHJ4MndOcWw5MTFQR3JRZzZyX194MzNhdw?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-23 12:05",
-      "published_date": "2026-12-23",
-      "published_iso": "2026-12-23T12:05:11+08:00",
-      "categories": [
-        {
-          "id": "oil_macro",
-          "label": "油价与宏观"
-        }
-      ],
-      "category_ids": [
-        "oil_macro"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "04f7e06bcdde",
-      "title": "CNOOC Ltd seeks licence for its first Brazil pre-salt exploration well",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeTFvcnhjUTFoVXg4aklsZS1Ncjc2dE9yWnBiMEhweTJ5Z3dDMnlSTGZ0cDdqNUlMRTZpSjlBZ0NIaF9SR2RyVzNFSzYzSzhqbjBiRV9RNzVhUFJ1dDViOVFvWkkzc1lDNmFHNFJ1bUdJS2x6cUdoN2ZBMmUtTFY4cEw2bEVUMEszZ1hWWUhsVVU1enhmY1BWc1ZfZHhsbWdrbm1yMHZGWDNOV2ZWWVdSUktjU1ZEOXJ4bTdoeTRlRzhqak0?oc=5",
-      "source": "Upstream Online",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-21 20:28",
-      "published_date": "2026-12-21",
-      "published_iso": "2026-12-21T20:28:23+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "cec3817b21a0",
-      "title": "Dangerous gas release at CNOOC North Sea platform caused by basic error",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNU0xRGN4eGVNNDlrQ1pWcjhIUnpaajd3N3JTdWRHRm4wX21nZUtZWnJhdnNNQV8yVzQyYmJ5S2NMeks3VUlyTXFTTG5CZVp6Z1U0Zkt2Zk5pWTYzZHpyMmFjYlNrQmxTVDFEVFhPd0FtVzlCcmpKQnZNMk1INC1hR2Z4VEVqWE5oTVpzQXlzanFCYUtHOUxRdXZydUNjWWgtZGh2Z0IzU1pMV1duZG5tWVpn?oc=5",
-      "source": "The Chemical Engineer",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-15 21:37",
-      "published_date": "2026-12-15",
-      "published_iso": "2026-12-15T21:37:35+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    }
-  ],
+  "news": [],
   "feed_statuses": [
     {
       "name": "东方财富港股核心资讯",
@@ -1695,59 +1009,61 @@
     },
     {
       "name": "Google News 中海油财经/派息(简中)",
-      "status": "ok",
-      "fetched": 14
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable",
+      "fetched": 0
     },
     {
       "name": "Google News 中海油油田/产量/油价(简中)",
-      "status": "ok",
-      "fetched": 36
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable",
+      "fetched": 0
     },
     {
       "name": "Google News 港股(繁中)",
-      "status": "ok",
-      "fetched": 42
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable",
+      "fetched": 0
     },
     {
       "name": "Google News 国际(EN)",
-      "status": "ok",
-      "fetched": 25
+      "status": "error",
+      "error": "HTTP Error 503: Service Unavailable",
+      "fetched": 0
     }
   ],
   "warnings": [],
   "ai_brief": {
     "status": "ready",
-    "provider": "openai_compat",
-    "model": "deepseek-chat",
-    "generated_at": "2026-12-28 16:56 HKT",
-    "headline": "实控人增持落地，北水温和流出，股价小幅收涨",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "generated_at": "2026-12-28 20:38 HKT",
+    "headline": "中海油股价温和收涨，实控人增持落地且北水呈现阶段性净流出",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "实际控制人完成增持公司股份",
+        "title": "实际控制人完成股份增持",
+        "impact": "基本面",
+        "summary": "公司于12月中旬发布自愿公告及相关法律意见书，确认实际控制人已顺利完成增持本公司股份。"
+      },
+      {
+        "title": "南向资金呈现温和流出态势",
         "impact": "资金催化",
-        "summary": "12月11日公告实际控制人完成增持，并披露金杜律师事务所法律意见书，属官方确认的股东增持落地。"
+        "summary": "港股通最新持股占比22.31%，近5日及近20日分别录得净流出2.76亿港元与0.33亿港元。"
       },
       {
-        "title": "南向资金近期对中海油呈净卖出",
+        "title": "近期密集披露董事会决议与月报",
         "impact": "短期噪音",
-        "summary": "12月23日多家媒体报道北水净卖出中海油；港股通持股106.08亿股占22.31%，近5日净流出2.76亿港元。"
-      },
-      {
-        "title": "盘中大手买卖频繁，股价收涨1.38%",
-        "impact": "短期噪音",
-        "summary": "12月23日至28日多笔大手卖出与买入交替出现，成交价约21.78至22.06港元，当日收22.08港元，成交额11.08亿港元。"
+        "summary": "公司于12月上旬及下旬相继刊发第八次、第九次董事会决议公告及11月股份变动月报表。"
       }
     ],
     "bull_points": [
-      "实际控制人完成增持，官方公告确认股东层面动作落地",
-      "PE(TTM)7.76，估值处于相对低位，媒体提及高息防御属性",
-      "12月23日石油股齐涨，中海油盘中涨超2%，板块情绪回暖"
+      "估值处于7.76倍的相对合理区间",
+      "实际控制人近期完成股份增持体现信心"
     ],
     "risk_points": [
-      "南向资金近5日净流出2.76亿港元，北水温和减持",
-      "12月23日北水净卖出中海油，短期资金面存在分歧",
-      "盘中大手卖出频现，成交价低于收盘价，抛压需观察"
+      "近期的短期资金流向显示北水呈温和流出",
+      "近5日南向资金累计净流出2.76亿港元"
     ]
   },
   "alerts_detected": []
