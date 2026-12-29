@@ -7,8 +7,8 @@
     "subtitle": "9988.HK 港股行情 · 阿里云与通义 AI · 电商与回购 · 披露易公告与北水",
     "accent": "#ea580c"
   },
-  "updated_at": "2026-12-29 09:04 HKT",
-  "updated_iso": "2026-12-29T09:04:00.394026+08:00",
+  "updated_at": "2026-12-29 16:35 HKT",
+  "updated_iso": "2026-12-29T16:35:01.139210+08:00",
   "date": "2026-12-29",
   "market": {
     "display_symbol": "9988.HK",
@@ -17,65 +17,65 @@
       "symbol": "hk09988",
       "name": "阿里巴巴-W",
       "code": "09988",
-      "price": 81.2,
-      "prev_close": 83.75,
-      "open": 83.75,
-      "high": 83.8,
-      "low": 81.1,
-      "change": -2.55,
-      "change_pct": -3.04,
-      "volume": 49841738.0,
-      "turnover_hkd": 4075273638.85,
-      "turnover_yi": 40.75,
-      "pe_ttm": 13.78,
-      "amplitude_pct": 3.22,
-      "float_cap_yi": 16171.9228,
-      "market_cap_yi": 16171.9228,
+      "price": 80.9,
+      "prev_close": 81.2,
+      "open": 82.3,
+      "high": 82.4,
+      "low": 80.85,
+      "change": -0.3,
+      "change_pct": -0.37,
+      "volume": 35793586.0,
+      "turnover_hkd": 2921024333.55,
+      "turnover_yi": 29.21,
+      "pe_ttm": 13.73,
+      "amplitude_pct": 1.91,
+      "float_cap_yi": 16112.1743,
+      "market_cap_yi": 16112.1743,
       "english_name": "BABA-W",
       "high_52w": 173.173,
       "low_52w": 79.5,
-      "position_52w_pct": 1.8,
-      "drawdown_52w_pct": -53.11,
-      "quote_time": "2026-12-28 16:08:09"
+      "position_52w_pct": 1.5,
+      "drawdown_52w_pct": -53.28,
+      "quote_time": "2026-12-29 16:08:09"
     },
     "returns": {
-      "d5_pct": -0.31,
-      "d20_pct": -8.04,
-      "d60_pct": -22.22
+      "d5_pct": -4.2,
+      "d20_pct": -9.1,
+      "d60_pct": -23.24
     },
     "turnover": {
-      "latest_yi": 40.75,
-      "avg_5d_yi": 49.06,
-      "avg_20d_yi": 53.28,
-      "ratio_5d": 0.83,
-      "ratio_20d": 0.76
+      "latest_yi": 29.21,
+      "avg_5d_yi": 43.93,
+      "avg_20d_yi": 50.09,
+      "ratio_5d": 0.66,
+      "ratio_20d": 0.58
     },
     "benchmarks": [
       {
         "symbol": "hkHSI",
         "display_symbol": "HSI",
         "name": "恒生指数",
-        "price": 22383.55,
-        "change": -313.86,
-        "change_pct": -1.38,
-        "return_5d_pct": 1.71,
-        "return_20d_pct": -1.37,
-        "alpha_1d_pct": -1.66,
-        "alpha_5d_pct": -2.02,
-        "alpha_20d_pct": -6.67
+        "price": 22496.09,
+        "change": 112.54,
+        "change_pct": 0.5,
+        "return_5d_pct": 1.27,
+        "return_20d_pct": -1.77,
+        "alpha_1d_pct": -0.87,
+        "alpha_5d_pct": -5.47,
+        "alpha_20d_pct": -7.33
       },
       {
         "symbol": "hkHSTECH",
         "display_symbol": "HSTECH",
         "name": "恒生科技",
-        "price": 3495.72,
-        "change": -126.06,
-        "change_pct": -3.48,
-        "return_5d_pct": -1.6,
-        "return_20d_pct": -3.91,
-        "alpha_1d_pct": 0.44,
-        "alpha_5d_pct": 1.29,
-        "alpha_20d_pct": -4.13
+        "price": 3512.56,
+        "change": 16.84,
+        "change_pct": 0.48,
+        "return_5d_pct": -3.57,
+        "return_20d_pct": -4.34,
+        "alpha_1d_pct": -0.85,
+        "alpha_5d_pct": -0.63,
+        "alpha_20d_pct": -4.76
       }
     ],
     "buybacks_30d": {
@@ -99,17 +99,6 @@
       "items": []
     },
     "kline_30d": [
-      {
-        "date": "2026-11-16",
-        "open": 90.8,
-        "close": 90.15,
-        "high": 92.1,
-        "low": 89.8,
-        "volume": 84373552.0,
-        "turnover_yi": 76.66,
-        "change_pct": -0.44,
-        "buyback": null
-      },
       {
         "date": "2026-11-17",
         "open": 87.2,
@@ -427,6 +416,17 @@
         "volume": 49841738.0,
         "turnover_yi": 40.75,
         "change_pct": -3.04,
+        "buyback": null
+      },
+      {
+        "date": "2026-12-29",
+        "open": 82.3,
+        "close": 80.9,
+        "high": 82.4,
+        "low": 80.85,
+        "volume": 35793586.0,
+        "turnover_yi": 29.21,
+        "change_pct": -0.37,
         "buyback": null
       }
     ]
@@ -798,12 +798,12 @@
     "operating_cf_per_share": "0.8132"
   },
   "heat": {
-    "score": 72,
+    "score": 64,
     "level": "warm",
     "label": "升温活跃",
     "components": {
       "news_heat": 100,
-      "volume_heat": 54,
+      "volume_heat": 30,
       "catalyst_heat": 42
     },
     "news_metrics": {
@@ -813,12 +813,12 @@
       "avg_daily_7d": 6.4
     },
     "sentiment": {
-      "positive": 16,
-      "neutral": 26,
-      "negative": 3,
+      "positive": 10,
+      "neutral": 28,
+      "negative": 7,
       "total": 45,
-      "positive_pct": 35.6,
-      "negative_pct": 6.7,
+      "positive_pct": 22.2,
+      "negative_pct": 15.6,
       "bias_label": "偏暖"
     },
     "daily_buzz": [
@@ -850,12 +850,12 @@
       {
         "date": "12-28",
         "full_date": "2026-12-28",
-        "count": 39
+        "count": 20
       },
       {
         "date": "12-29",
         "full_date": "2026-12-29",
-        "count": 6
+        "count": 25
       }
     ],
     "hot_keywords": [
@@ -864,12 +864,16 @@
         "count": 5
       },
       {
+        "keyword": "Qwen",
+        "count": 1
+      },
+      {
         "keyword": "淘宝",
-        "count": 2
+        "count": 1
       },
       {
         "keyword": "闪购",
-        "count": 2
+        "count": 1
       }
     ],
     "analyst_signals": [],
@@ -877,33 +881,33 @@
       {
         "id": "cloud_ai",
         "label": "阿里云与AI",
-        "count": 7
+        "count": 6
       },
       {
         "id": "ecommerce",
         "label": "电商与零售",
-        "count": 2
+        "count": 1
       },
       {
         "id": "buyback_earnings",
         "label": "回购与财报",
-        "count": 16
+        "count": 14
       },
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 14
+        "count": 10
       },
       {
         "id": "general",
         "label": "其他动态",
-        "count": 20
+        "count": 24
       }
     ],
     "summary_lines": [
-      "最新收盘 81.20 港元（-3.04%），成交额 40.75 亿港元，当日跑赢恒生科技 0.44%。",
+      "最新收盘 80.90 港元（-0.37%），成交额 29.21 亿港元，当日跑输恒生科技 0.85%。",
       "南向港股通合计持股 19.58 亿股（占总股本 9.82%），近 5 日估算净流向 +0.34 亿、近 20 日 +15.78 亿港元（北水温和流入）。",
-      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 72/100（升温活跃），焦点集中在「AI、淘宝、闪购」，舆情情绪偏暖。"
+      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 64/100（升温活跃），焦点集中在「AI、Qwen、淘宝、闪购」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -989,6 +993,456 @@
     }
   ],
   "news": [
+    {
+      "id": "2df1fcd8c88d",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出360萬股，成交價$80.9，涉資2.912億",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91NjZGWVpuMldHNE1EVmZ4alQwNUpFWmMtMlRNRS11OXJuYkhYUnJaTDRmTm5Ma0xqS3JrYnNkWHJjbDZkZm83azRyTm54LXBIU0Q4X0FmYUtmNmdHUTdIMnBoY0VNUGJWWnoxOHhDTnMwZzA?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 16:31",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T16:31:08+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "b05037b727da",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出9萬股，成交價$81.0，涉資729萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMakhyeXgtbTdTQVhobzExZVBXclNfcWlXMDBkNHEtY1loNW1NZXB1SUFtQVVrbWlPNGp3TUdLTldleXJmQklRTTdGanVQSVhDVzFKMWJHdTRCeDhKX0E3VUpxQ0lwN1k0OWluY25BUnBIZTg?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 16:15",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T16:15:26+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "e99b0877fe39",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入7.84萬股，成交價$81.2，涉資636.608萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiLUcwMW8tREpuNW45MU1FOTZialFldTEyNS0zdVdFQ0dQd2t0VWp5cE1YeWdlcTF2U2g2YTFScTQ2UDFWU3lZYWQ0aGtLZjc3QkRHZ3JWQXdhYjVtVEZkOEJVQ0g0Nk8wU2o3Tl9XSGNMN2c?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 16:10",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T16:10:25+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "65d32445f1c4",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入7.91萬股，成交價$81.3，涉資643.083萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pdmlFR1MwN2xXb2dpWU4wWmU2c3Z2U2ZQXzZTckJtb2MwZk94bklzbjBkcUY3Y1Fld3B5NnNxelU5dzFZbUZ4b1Bfem5XV25SWDhUX3VMQ01jU0ZDRTBsSkI3Qk1sb2dfT1JfbS03eWZxdHc?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 15:55",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:55:21+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "bfb45f41ad8b",
+      "title": "沙特王子投资旗舰减持12个股 涉阿里、腾讯、Meta 等 套现160亿",
+      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNSGo1Rk1kRjlUTTJuUEVWa29rdGNGOWNycHdNck1EQ1NUWE41dDBvVjM4alpXd0J6ekZTUzU3STBWNUZmcGYycjdVZjdja19vSlU1bDJocUlKLXdDTS1Dd3dRVFYyU2VzLXNSNU1RS0FsSTliZDRwQ2N4LUhGQnY4cGx5YnhDbkJxZGFRZHNQd0hOeVRHbTlGWm1RVEdEUDJrSlNpM3BNdXIzRC10VTRFeFQxVzljYXZZdndDUUcxLXVmR1JtZ3hSRWNaRk13YXdQTG51Sk5rRVNMNDNFaGN0NFctS0VQUVMtY1hXb3RpaDVuaGdzQUhvd2pKRnJIVTBUaUx3WGNaQVdGQnhzZ25IMXd0QVBvbDBlU3JJa3RCUjJuY0FqejBwdGNtY3c1anVpa2lFV3JOTXpSRjBBSjVDMkprMUFBa0V3QW1sOG5rLWcxSW50TWE4dkwzejYyMWxESzJ3THhUUHJDU29MTDRKVFhrMHR5Sl9VMnhheXJ4TzBGUXlFOXJObA?oc=5",
+      "source": "香港01",
+      "feed_name": "Google News 阿里财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 15:37",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:37:00+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings"
+      ],
+      "sentiment": "negative",
+      "sentiment_label": "需关注风险",
+      "sentiment_signals": [
+        "减持"
+      ]
+    },
+    {
+      "id": "08b2f241f244",
+      "title": "PRsonaME goes global with Alibaba Cloud bringing AI-powered PR and personal branding to over half a million businesses",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUlJmZXRON0dUVS1JazkyQ1dvMVliQWh6T0wxTEFSMGxPV080MnExc1dpQW5JT1FDQVFaWWg1OXBpV2QtM0cyNjRXNlVkdWVaVHIySzh3cGk2dGdhZWE1OFRoc1g0WHRMLXFpME4tTGcyUzNwZ2pNbWVVNmdab3d5Vi1hQlU2T3I5WEhDUVV2MG9hNEFOYk9sa05pN2hkejJEaXUxQ0Nzelc3dzlXakhHQndPR19ORVFKM3NpdWpJdTNFOGtuZ1lzSmJTUWZJdHdEM3lOc3dtVHAyNnB2aGgzTUVtSHdNZGhOenVHVzZrcld2amppdW5uY1NWSHhZWjJPSmJSQlZRUDlpczE0?oc=5",
+      "source": "Zawya",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-29 15:24",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:24:00+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "d3ac0008c07f",
+      "title": "PRsonaME expands globally through Alibaba Cloud Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11emh2Ym1qWUlGZzBsU0dCLXRGQncweTdQV21OcDFfRFZMVDk5aUpLamlMeGc5N1NpbG11LW9Ua29rMTRLbG5lOEdxY3cwLThqQ1phU2g4SHZsUkh1ZTltX0NpYlE4dUs4X2c?oc=5",
+      "source": "Campaign Middle East",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-29 15:14",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:14:37+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ae658de886f0",
+      "title": "Alibaba: Soaring AI Cloud Growth Amid Geopolitical Overhangs, Eyes On 2027 AI Capex (BABA)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1pPMnJCQ2xPd29LV2FGamZtSG5MSXVqN2ZybnA0b29sUUxSRUt2Q0NaU25KbnJOU1pnOUppYWVKYjgzX0R1MGtYd1Q3dnhHUGxGczd0SWZIbHdsTkdNN1Y4bVMtaExCWFUzRW9FMGFQcnlpYWVabGNKcS1RU052ODFscTA4ZndQTC0tMGh5SkRWNDhDMGRMUmdTWEE0dllCRExHdmRZMnRsa2dpbWhkOGdUNEIwelB1bkJkYzJ0SQ?oc=5",
+      "source": "Seeking Alpha",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-29 15:02",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:02:11+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ac26804deee9",
+      "title": "「中东股神」兼沙特王子沽股套20亿美元 包括阿里、腾讯、Meta及Uber等股份",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxONVFCY1F4cVBuVE9mS0NYVi00ZjJPSFRkR0MyMnhEdDJBT0JVYUR4amxCZFdZSjlhUWFoYlAzZ1RnWUVLemZueDQ0MzdnSF9FM2ZpODhqbUlnQ0NDSzFXRGd4d1NqZ1N3QTV6QjBfOGlFaGg4T0t1Y0VPMkUwbGppSklrUXZzSngtNlB5NWsyRFVGSTNFdV8taWxvRTJVbXgxTlFfOFh2enFyRTh5SHhGRTFGM1VINUNEelJ4enFWYkU0ZEUxVVR1WGZXanhZRUNiZFQybU1YdVdISkg4QjBPT1hTeTR1dDE3clUtcHV1U0JuN0lrSXJwdFI5NGJSWmR1Nmx3TGpjOHV5Y2hZWFdIYTV6VnhOc3RsQlNHRmlMTnplUUNWRmtMRHJIb2dmRWtZbGZUbG4xQTVERk8xLXFaX1RGRHNEbGF6dlZNTnkxYnJJZ0R0RjJDM1NOVldHTkFYUy1NZy15WkN2Z2JLd1dIU2R4dTlUamx3X2JhUk8zeTRJRXBOVEhIV0FGRnc3Tm1KVWVqTy1Qci1zT2FXMGJ1bnNR?oc=5",
+      "source": "星島頭條",
+      "feed_name": "Google News 阿里财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 15:00",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:00:03+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "11b2f9822778",
+      "title": "Alibaba’s Qwen to showcase new AI wearables at CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3p6R0dUNUpFazZfVmtfM2dpUktuVlRTN3VUVEpvWFIzMk93Y3FQQlJMbjRSVF9hZkhXODNUUU8xRW1UOVFhZnF3UWJYM2duLWt0ZE91YWpZSUp1NEIweVJmd1ZwT2NuSkFMaVRFd2NXeUUwRzFvVEhXM0FQbWJrXzZVUmtRbFlmWVU5UzZPcm8?oc=5",
+      "source": "TechNode",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-29 14:21",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T14:21:51+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "959148a1cbe2",
+      "title": "沙特Alwaleed親王旗下減持逾20億美元全球股票包括阿里巴巴(14:18) - 20261229 - 即時財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOSHlnUDNObHRZWG5ZNkhtc01UUmlBaG40Y1dZV2xsVXh2cnZjY2J5Vzd5ZHhfVVJIRURQa1hYcGM0bTltbjctNEo0NzlLbDFlNXBWWW9LMXdnczVDY3RFXzNCS3F2cmVLSzBIV1M2WFo1SFc4U3Rxb3k3NktqeHBlcXFkUlpXel95QzZBd0RrMEM3UjhldEx6cDRUTUdwS1NhMVhFbHZXUkxVOG5Tb2N3M3E3Z2MxQ0lhdm5iUDZEQkFHRUxQaGVROFJzdUg3RlU2TUhuM19NQ2M2Y2RtZ09vMllUY29DT0FER0o3a1pqVVZsdjdLQWxHbDVBdm5RamhHZnUtLTdQVG1PQnNjM0QwT3BOLWEyQjRGYTlwTjlfOXU5NW8wQmZYYU8xMHIwNGZJbW1NRUdkal9Td0F6T3ZuaHdkeEc4WU9XS2NDZ0xmb0cwT2NjTGxOUzdUbDNmVmdfMko5Unozd0RodFN0NFNkYURvYm5JbnpNNC1sVDk0OFdBejFhellXbA?oc=5",
+      "source": "明報財經網",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 14:21",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T14:21:07+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings"
+      ],
+      "sentiment": "negative",
+      "sentiment_label": "需关注风险",
+      "sentiment_signals": [
+        "减持"
+      ]
+    },
+    {
+      "id": "0968e31f616d",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出16.89萬股，成交價$81.55，涉資1.377千萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VWlNPWmZYazVINktnYnlOdjRzam5MZDZ5WTg4UkV5X2tkS01xTHFhWlpSNWNEY0ZWOWxOUENnS0VIZnA1Y3FueExMcm5vWDhOMFc3LTFpMEUtUGlMYnBWaUs3a1o1RnJJTmhzMnFPOHk0MW8?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 13:59",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T13:59:16+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "4f169922bf27",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入6.5萬股，成交價$81.75，涉資531.375萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yQkhhMjBVRmNXUEhNNVZDZ2xsOTJzVzkxUkN6QlZtRTRTdU1HVnBIYlZfa2tfWTB4ZjE3OEhfMW0zQVdZcjgyR1BfYUM5MWc3eUF2SDJVa3ktMFpxV0U1YndJT2Zfd3pkOF9lYU5tTHFZRUE?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 13:52",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T13:52:33+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "1dfb17e0972e",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出8.06萬股，成交價$82.1，涉資661.726萬",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qN2NxNDFKNmRvT0ZabDY5ejVQT1V6Y1YyV2c3dXp4TWlQU0RWczdZcUkzM3pNUjk2aFNPbVJPUW93SDg3cUp2YlVoTWV5NzlPNUpmZHNtTTgzN1BsWHd3MkxSYTVTRGJaQ3JQNTZSQ3R3UQ?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 10:39",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T10:39:15+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "0806c4bbf33f",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入6.67萬股，成交價$81.6，涉資544.272萬",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VbG9QR0NHQ3lOenlEZmR5QTJ3U3FpWmlXa2stc2VEc1B3dThOeXl6a0U4d3VGZXhPM2JxZWRMVFYtVjVqWEpUdkFPRDdxTC1DT28zdklrOFU0eEw0UVZYc19McWNTSWs5bHdIYzBzdHVRdw?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 10:15",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T10:15:11+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "65406667b210",
+      "title": "港股开盘：恒指、恒科集体高开；硬件设备、半导体上涨；房地产、医疗设备下跌；网易、联想、阿里、智谱飘红",
+      "url": "https://finance.eastmoney.com/a/202612293966598876.html",
+      "source": "东方财富网",
+      "feed_name": "东方财富港股核心资讯",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 09:45",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T09:45:58+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "negative",
+      "sentiment_label": "需关注风险",
+      "sentiment_signals": [
+        "下跌"
+      ]
+    },
+    {
+      "id": "4ef4b8d7df6a",
+      "title": "Is Alibaba Group Holding (BABA) a Bargain After 2.4% Drop?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2tyTTdkVHJfT3NuZTZMV1NwX0l6QlZxSENGLW1YSGhxcmREcFpnNTh1MlFvYmUzNGdWdEhKck1Xc0kya0cyQlJSeXYzRDJsazhQdmstbEllMUZkRjFGUFhXRk1tNXhzZ3p0WnlYUlYxMjFoVzRpODlCS2s4VEd5eHhkV0dQR0dEYTJTb0NqUW1PQVY5NGk4?oc=5",
+      "source": "GuruFocus",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-29 09:32",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T09:32:29+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "negative",
+      "sentiment_label": "需关注风险",
+      "sentiment_signals": [
+        "drop"
+      ]
+    },
+    {
+      "id": "276a4829f828",
+      "title": "【港股市況】恒指高開168點 阿里巴巴騰訊升1% 智譜反彈3%、MINIMAX升2%（不斷更新）",
+      "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOMlNmSEMzdmVEUWs5cDZHSnlNVzgzalg2NnMzUXJyUUl4bDdpOEE5R2RSWDV5bDltWDZpcUlTMzYtUUo1Yjd2cVJOQnVrei12ZGlEbXRxVkJGTDg1ZnM2TzZwR3gyeVlPSjhVTmRxclF2VnhISmljTjBVejJkV1RKMGwzWTMybzRZQjVvcGd3R29OcHRLNWNLd09iQzlZWFFqYnpTNXRUWlFNNWNfNk84Vy1Zb3pnZnF4NXhDejZrM1BYR1AzbUhhSXlRQkxVNzNjeHlxXzRZVFRTX0tRektnNEthSVE0NF9rYk5tX3JEVHlDUDdIV0MxMzRQNTY5V1hWTnp2SEtPRXFxQndtSEFDM3pEa3c4YlQwM2RybEhLQklVLUpxRmdraFlfeGRqaGExaVFtdVRscVFCcE00cEItVHF6OHk1YlZsdkJZZlVTTXBzc283MzdYVlI3X2ZXbGtsc1cxdU9pY3ZVTklub180QUJwOEQ5eEZ0WHNGLXNvRDRZM2xHbGFXb0w1LVUxTXNCbzF1cDEtSl92c1U2amFwTEdETUJnU0dHeWxreDBFS0UyOUN5cFVlX01BUEtQMmJQelQxSUhRN3o2RmZibkh2Tmo5REVJbWJVTFFDUkhhLUVCekhaeGc?oc=5",
+      "source": "香港經濟日報HKET",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 09:23",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T09:23:43+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
     {
       "id": "2851b2fec0c8",
       "title": "Alibaba Group Holding (BABA) Shares Just Dropped, So What Is Driving Attention Now?",
@@ -1130,6 +1584,29 @@
       "sentiment_signals": []
     },
     {
+      "id": "a5be102263f8",
+      "title": "BABA Investor Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Notice - Contact Levi & Korsinsky",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQi0zWi1UNXJoV0VuMzlRajhCMnV4WWpvSVFrd25rRXRkeHE5OG5TTEExeENnbWxiWG1Tb2RDRW4yUVhmbHZGYXU0TDdCOWdybjh5ZXo4OXVaRUxZRFFXZ3pKNG5aTVBYcENpbkl3NWdmRVZtUFhuOUJsWVVDUEoxNXgzczBPaktxdVVPZmo1bndibnRhZXp2aWhWQmZleDZDeG44U0JNYlVLQ1Q4Zm1kSHg4b25wVUd3RlVlZVgwMDVJdkhaUnhUTl8xa295S3pFWEpVa0U1Rkg2Sk1teTFUU0pEOUhlY0hfRmNYRzVQdW5ObGVlZ2xEZi1KSEZBWXYxSDVtOEdn?oc=5",
+      "source": "GlobeNewswire",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-29 00:08",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T00:08:53+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "e03258a0ed75",
       "title": "阿里巴巴ADR股價今日為何下跌？ 作者 Investing.com - Investing.com 香港",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mUzNuYzBmVjQ3MExHUVJXUjBFRmlUbThHY3M3ajZYSWppMHlfYTlZVXB3MjJlUU4zWE50cGtPWlNCS1Bpcm9RLV9Lak54VzNJdVRCYUc2S0VmNTNHaHRGdHpES3pEMFI0Ulh5azlERDQ3Y0d2R1pj?oc=5",
@@ -1212,6 +1689,75 @@
       "published_at": "2026-12-28 21:03",
       "published_date": "2026-12-28",
       "published_iso": "2026-12-28T21:03:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "790326f754be",
+      "title": "Alibaba Group Holding Limited (BABA) Is a Trending Stock: Facts to Know Before Betting on It",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEQ4SmJBV0xSMWMzend1MFk0b0hqeTZCdmYyM0pGb2s0Z0pweHQyT3cyUW5yMkhsbDlCbEhBMVNoempnU0x0THdtcE1PUUhGQWEzNnJFTmMxYTVrNnhwYm11NDh3SGk3V1BSb3VwWTh5aWZoUXdyMGprU3BqUmpFS2pEeUNjRTJ6ZGZMQk16RmdLWHp6V3ZxVWZYc1htYmd5?oc=5",
+      "source": "Yahoo Finance",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-28 21:00",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T21:00:11+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "3d7cd15aea79",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出6.57萬股，成交價$81.7，涉資536.769萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zamp6bGhFSXA1R2RMQ2YtWDRHaDlkMzhjajQySkdqalZkOEJHb25NYmVucjh3ZlVqbGl0azB6MjlCOFBvYm5QaHoyRHlVcTVoYUMzU2NaOHdzMFVoTU5YaDVHd2pHNi1iWmRjcVNpUE9kVHM?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-28 18:47",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T18:47:07+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "40527c75dd44",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出7.07萬股，成交價$82.2，涉資581.154萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aRWE1UUcxV2xzRkQ0N1IxUVgzMEpVWk12MnFzY1Q5eXpYUWpMOVZIVERKSHJoUkNacXJOc2RaYUJ1TUNCclF3NmtBWV9mUnItU2tpSHpnMGNlQk91X1F2My1qZlRVQmwxWGFoZjVyLUdVa3c?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-28 18:46",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T18:46:59+08:00",
       "categories": [
         {
           "id": "general",
@@ -1309,6 +1855,59 @@
       ]
     },
     {
+      "id": "29e6da38f712",
+      "title": "阿里巴巴－Ｗ(09988)出現大手買入9萬股，成交價$81.7，涉資735.3萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ObVNQQTlKOVYxZkZLMk9tRVdCNmg5WkdqRjVJTXpDT3RhX2llY0dHU3F6OFZfcm4zX1FYVHZLMjVOeVc0QjhNTWYwemtBSFo4cktGc0hrN3E1dUNIbEx2WS1UXzJHRmNkR1g0RU11UTl5RE0?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-28 18:27",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T18:27:49+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "d126c7b01967",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出12.02萬股，成交價$81.6，涉資980.832萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfR3FDTVZGbTVteDRXSXRXYldyTFVYbWNOSS1jM1R5Yk1qQmx0ekVvenBCYUUweEp5YVBHMkdaUmFvdnItb2w3TmxybFVRRW05YlpFT1hFY0h6XzdDSEt5dWRQZDg5QkRyU0laLUpEbzRfTk0?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-28 18:22",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T18:22:44+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "59c72e2b4733",
       "title": "阿里巴巴－Ｗ(09988)出現大手買入6.22萬股，成交價$81.55，涉資507.241萬",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Fc1diRnFUNUNxU2xYbFlScEFNTzMwdHdGZVJnNVZ5UUFmNHp5Qjd5ZkFQRGxHVURTaWlua05OaC1xdVNBX1ZuQ3hSUHRuaXFIWmN3R09ybXAtaHQxNU1STFNVVHdnS3JCWkpXdmQ3OHdUUWc?oc=5",
@@ -1369,15 +1968,38 @@
       ]
     },
     {
-      "id": "0fcbc4f6c0e3",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出16.4萬股，成交價$81.5，涉資1.337千萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDRzdXU240Mm1jMHlXRkhPWHY5RlI5ZmhnV2NyelpyQzMzTzlQZzd3T3JPQmNBbVh1ZEc0MmptV1o5VmVKOEo3Z0RBZ1hQTHF1LXdTc0JzZldteGt5MXN6dWRPOVpMUUZPOHMzUE1Oc1I2ZFU?oc=5",
+      "id": "c161ef49608f",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出8.37萬股，成交價$81.85，涉資685.084萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wOFZjcWV5X1VGNlVSdjB5T0ZzRXpHX2tsbWpfVzdpTVQ2TFNORkZJN2ZJVkxWdkUtOWhGOUJsdTQxSXcwSDBPLVZFZ1VmdkY5UWcyR0E0WWNtdi1famswbWVXV0Y4N2RDcGg0dEViblQxVWM?oc=5",
       "source": "AASTOCKS.com",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
-      "published_at": "2026-12-28 17:57",
+      "published_at": "2026-12-28 18:07",
       "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T17:57:55+08:00",
+      "published_iso": "2026-12-28T18:07:46+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "8813794f217b",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出7.65萬股，成交價$81.8，涉資625.77萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10cHVJeGZ5ZmhfdUtLZ0dnU1JEV1R2V1gtX2ZSN29QekdiUV9HMU9VM0czOFJ2a0ZGZWExUFVGZFV4Y3RSTVpjdHdpN1BQbXhfZlRTNW9sUFMydElEMGlaVEo2X3BlQmsxREEzT2JrWDdGR0E?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-28 18:07",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T18:07:21+08:00",
       "categories": [
         {
           "id": "general",
@@ -1401,6 +2023,29 @@
       "published_at": "2026-12-28 17:57",
       "published_date": "2026-12-28",
       "published_iso": "2026-12-28T17:57:41+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "3a2769687ee1",
+      "title": "阿里巴巴－Ｗ(09988)出現大手賣出7.93萬股，成交價$82.1，涉資651.053萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BSmJYOXZ4WVhZTVpOQ0h2amxIZll5OVRSN0NIaXdaOHF2MkdGM1JfVUdpQ20zdTdRLUxTV0loaDFmdjRveG8yZElnWENmLVg1bUZSNTU0RXBxaFRvUl9kNUhBY2RyS3dKTXQ0X0ZnNm1NN2c?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-28 17:57",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T17:57:13+08:00",
       "categories": [
         {
           "id": "general",
@@ -1466,671 +2111,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "524086cd4c4c",
-      "title": "理大聯手阿里雲、中移動創突破 商用設備實現「空芯光纖」滿載傳輸 刷新全球同類紀錄3倍",
-      "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQVVd6eUlpbnVDZVRrVkJ0eEhseUF6Mm4wMlN1V3otdkJlb1hvZzdYQzJicl9XZElwMWc4bVJQb3F3MEhTNk5KUkYwZFI0Q3ZYSE5qZ1p5QTdLR0EzOXFPazNIbDZKOUVtTWRoeHMyaWFNWmdJWU9EWHpfMEpxcGFhMlJoNmQtcXMyYXpzaGdEZTY3bUxBaDVtWjVxLTZGOTlwYmZnd0c1SHhTZlZMOHowNHNLT0xHMjllUUpYZ1JrS291MW1KWk5lMzZKREMwTWpQSm9tVWhEa0RFWDJEeEdMMDRNTW9kQjNmZnlDUENRZTlJNGNPanlaS2ZxN3FFdU5xU2NjQW01VEpTd0EwUFJUcTBuQ29kWXkxYm1YNFgybjA1RElnMkJXMXQzRGNDNlNjUF9YLWRGNDVSOFlpN2FUV1ZyZ2x6Qkw5V1U2WmxTQ2piNXliZDJDcGdtUDRsR1Nza2hDNTdvaWlZd19UZ01TVjNDeEp1dXFCS2JuR1pOTll4NW0zMDllTW9iYkVUVzl3ZTBQeHFQalJKQmNkbWJ5ZG90V3hEMlRfTlRoclRIeWZnMVpaWVM5clloMjNPbk9FaXc1azZkVGxpbno5V3dxbjAxYXREWkNPc0YxWU9yMks3ZzRuSHdrajN4YzVfazFCVktFbnlKVi1SRXY0Mm9YR2ZMSFdKdjFOQW1vUWl1SWQ?oc=5",
-      "source": "星島頭條",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 17:45",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T17:45:06+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "突破"
-      ]
-    },
-    {
-      "id": "bc1c35caa1b6",
-      "title": "小城外卖订单三年达3.1倍，淘宝闪购：持续夯实即时消费和本地商业数字化基础设施",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHM3FwTWxPUXZ1NFY2c2FwMmM3WGtKbWllekZMUkdick1YbUoxU0gyYmt1ZFRDdF81WHA4RlExdm41VjJuSTVjMVExV3dwNHNKRjI0S081alNjYmhvYWVqMA?oc=5",
-      "source": "ThePaper.cn",
-      "feed_name": "Google News 阿里财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 17:17",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T17:17:30+08:00",
-      "categories": [
-        {
-          "id": "ecommerce",
-          "label": "电商与零售"
-        }
-      ],
-      "category_ids": [
-        "ecommerce"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "0423ec9bb7cb",
-      "title": "Alibaba、Mistral AI、Meta兩週內連發3款開源模型，PC本地AI競爭點燃",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCUUVoWEl1aEhXUEdCUFJGcnF4Q0dzQWU4cElDWVhtY0Zwa3pfYTlYNjRtdWZ2eXFiVEZmSmJJSHB1c1Rsci11dXRNdXhuTmxrMFZzQXBMZS0wMEN6Z24xVU53X1IybzA2aXZKTE1OcjBzM1FvdUd1MTV3?oc=5",
-      "source": "BigGo 財經",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 17:05",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T17:05:00+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "开源"
-      ]
-    },
-    {
-      "id": "52308320cbdd",
-      "title": "《2026阿里校友创业榜》荣誉发布，阿里校友创业生态全面迈入AI 时代_行业新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHeGt3eF9rSVRNY3o4RHd4UWFFVXAzQ0t1Q2VfRUVCR0h2LUU0aXBmRXVheS10a21uNnduRTR5UUY3X0VNRHFCa2lEV2JnemFYTU9xWGYyR2pIbXNkeUVCWnlFSmw?oc=5",
-      "source": "证券之星",
-      "feed_name": "Google News 阿里云/通义AI(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 16:51",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T16:51:21+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "1a2f959c0b4d",
-      "title": "圣诞节后恒指收跌逾300点 阿里泻3% “AI双雄”大挫逾一成",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQWm9FS2JBdDFjYkxOQk9XWkVTX1JZVzhveG5KRGJKaENxQzdiSE5EZVh4NElON2lDaEliTXRTSjl1a01GMVRwaG9JSUhvdC1aVTRSVUpfT3FrdmhUQ3VQREhJQmEtc3AwUy1VcDk1S2hwUGRzcElwUGV5WE1KWG5UWUEyTkVWZHRaY3JpU2Z6MzNOcGJiYVVNSFVYMHg4alNrdDFfT1RRRmNOTE9LTnVyTUJNTUlIa0xwa3pHdEpWaXVUVlpwNU80anBvckJoNDN6MU1LaWxPZllmVEhhdWxCS2V6RDFOdERSSVNRTXVYaTRPeWdvTVdkb2FHdmZSSDNURVJ6Z1VhcGY0Yi1HdTRfUGdhUTFVbXV2X0NpNnplZUozMW81QWJXMlk3emd6eThGa2FwSmVWY1VkVHhIWE95MlNleFN3bEdVMWhLaFo2TEF2ckRJTXhQSUJROUhXaFpkVThSbjlSdy10bFdkV0Y0SlllWENDdw?oc=5",
-      "source": "香港01",
-      "feed_name": "Google News 阿里财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 16:37",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T16:37:00+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "cdb604620661",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出310萬股，成交價$81.2，涉資2.517億",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa29YWVZWRFlqekRiemZ5NHkwMldPZjJkcTN6enlzSFBXQXVGcE5XRjhRdElaMGVTalpOTlN0a0MxblF1aURIal9nTmIzRlg1UkFMMGdhV3N1MVNzM0cxaTJWM1IwR29yQkJ2aUdFQ0NsWk9KVkVYUDdJS1hYZWV0OXpqWVo0TTlWelhYRQ?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 16:08",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T16:08:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "81141c1bb1b9",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出9萬股，成交價$82.45，涉資742.05萬",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oc2lZRXhHb19adXVfbk9uUGdKWnZSeE9PYlE0S1FDUGgyT1h5c2ZfNkdmM3U0N3lLbHJCUGpTb2MzT2lPRkd4MTk0QUkza0lya1JOZmRmZXdBWlg1VGlPSHA0SFh4VzNIOWw2OW04eDVadw?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 14:06",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T14:06:45+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "4e23c4393596",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入10萬股，成交價$81.2，涉資812萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wb1VuRTJ2cW0zNW8xYjNPdDNXMlh0YS0zRm8ySkpvTE14Zmt6Y0FoOHE5N1I2UzROcG5JQWF5eFo5M2h2dEkwZkxSem5jRVBlNFF0X2RQNkt5OVVKZGQ2cEFuUENDS1lSXzJpcGhFZDNBSGM?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 14:06",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T14:06:06+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "8ab2381f659a",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入11.63萬股，成交價$81.4，涉資946.682萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0SHRCaXJtMTJhdGFIb1lxVTViOFFHUENqaktnSUR6VW41Um1FdXMzRy1vVGF5MG5weDRQRmIzTndMcHR6SElhMG4waEhjT01XYnRUZ2sxbTdpRzFzM3JXcEJrbkVBUndXMFNTSE1rNE1PU0U?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 14:05",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T14:05:33+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "6afe9624c195",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出9.13萬股，成交價$81.5，涉資744.095萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWngzak9VTmd3R3ZIdmMzMktfRWN3Q3lQVWoxSWNfbTkxZ3NrU3FfMkx3aGRXRjl1WjNybHc0SmdIZ2hjdmZBN2s3by0zWnMxOTVHWENUcWNSNjNhT1lKTHhFdjczekg0bEtnRDBuV2Q3OGM?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 14:05",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T14:05:31+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "8640d73e35eb",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入12.04萬股，成交價$81.45，涉資980.658萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DcTRoaTZIWjZ2U2NMc1E4Uy1wYktDQThZSUNMNExDMW4wSmxqRDlfR1lLY0hXd1BBQk5IQVlqZ0U4eGdBcmx0QnFYeDg0bGs0bTZlUHROZVNkYXNueWg2a0pFX19wU2N0d2dZOE1oZ3o5cE0?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 14:05",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T14:05:29+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "bd6df6d7a8cb",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出12.26萬股，成交價$81.5，涉資999.19萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nWnloQXF4MC1VV2ozSmRHSm5jejQtSHBkV2E2cTdGckVNNVZtcC1RYmdjUVFuN0dseUhaT3h5em56Y093SVZGYllhTkZLMXUyV0ZhNVFiZmJaUnZRRndXcS1YOGtFWVZKQTNqYmZOU1dFSlE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 14:05",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T14:05:23+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "8e49f6f0e104",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出6.36萬股，成交價$81.55，涉資518.658萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iV2x0MzA2R1F3YWhfTE8tTFk1WU9uTFpUOHhNd09Nclh2Z0dTZjdzOEtFcThObldmWUd0YUxtTEdITnl5UjFSR1o1STV5akZQbmM1WU8wX1hIQVZFZS1feldTUllsNy15dzZpODhrb1VyWDg?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 14:02",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T14:02:22+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "c93533ed1359",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入13.16萬股，成交價$81.6，涉資1.074千萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11aV9uQUtJQWJjLUFGUTFnanlRQjRVczRPQVV5RW11RUFOd0RHdUFIdzV6aDNpZUp2TlB1X3E0aFljbW9xYml6cnhEZjktYzBZY00tNmJETW43cVZUTUhSRlBxSVdmSVhOek53MUlSVWhhc1k?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 14:00",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T14:00:30+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "a721067335fd",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出7.69萬股，成交價$82.05，涉資630.964萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QdWFoUW1fcnkwR1pVZjk1TDNEdjduQTZuemFIeUV1eWVvQ3NBcFJxaV9RZXR6cWoxQ1dGT25KUXM3aE9DcTNQV29LZENmUEpZS0p3VVNuWEpheXI1b3g2ZHJFY0UzRE9hdWdTUmVaeGQ0cXM?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:57",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:57:44+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "d5fdfa065921",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入6.41萬股，成交價$81.8，涉資524.338萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtb1JmZXJ6MkFRNzdqQjh3MmZfRmF6ZWQ1UEQ5N3lfV3BMczZjNWhnOGpHQ3daTXZWZzFGeW00em5GaWRkeXgzQ29QbEZDQzlPY0MtWWJZdnh0RVNKWUVSTEtiQkJDS1p3N2pvY2xzY0FCMk0?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:41",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:41:45+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "ab5ccc6b95e1",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出8.88萬股，成交價$81.45，涉資723.276萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Za0tQLTdJb3NsTWJBMXBzeGloSm9tcnhra21Hd1k1QU1oaTVQdmsyTFFQVDdkQ1ZUMnpGMnM5X2xVdFRTMFNNRWFhWU9wMzJ2em1uWl9qM3RzRHZpTk1mTUFTUDA5cjloYVIwTVYyT0M4QlE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:37",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:37:42+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "f161f4551b69",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出11.87萬股，成交價$81.45，涉資966.812萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1d24yR0NQWFZUeEQ1dUt5UC1WQ3pmN0JkM0VtT000SUhfMTlzOHJMNmxHeE56VGxlejBXUjhsR0VSVG8waW9OUDdYQzdtRnZKRGtVUDY0ZUhpWG1Ucjlic0JJZlJIZlJ3VmNWUUJraEU1bjQ?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:37",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:37:38+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "8f46516f06f3",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入6.89萬股，成交價$81.6，涉資562.224萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jRjVicEctc1ZYNUgtTEVZN2c1bUN1QmI0WFRzYTlKSjRzYkEwRlI5NS1JWXE0eWlGZFdxV2x0MmFvZVBZV0tremtXY0ZJOW1xUHZnZDcxWTZHSHBiaWRTYUowNHpxNmJ6Y196MU9UMldIVWs?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:32",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:32:36+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "7eb2ef115233",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出7.1萬股，成交價$81.7，涉資580.07萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DdldCcUYteWtjeVFCTG1jRkZOcnBfZFBHd3ctUXRLUzdtRG5OWW1hblM1TUxab29pdGZzd1NaM3VrNnhMNVg0Z1E0VUVYaHJOMEpBbDhzVHBObFdvMVVyZWl6UW96YmpwYUxqdk5ZWUdJUjQ?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:27",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:27:50+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "048e5a78ba14",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入13.48萬股，成交價$82.0，涉資1.105千萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ieklnVldNNVF0MVBOLWJ0eWNJQlpORFZHX1dWNk8taWNPelB6b3ZsbW1LbjVVVENIYXRrM1NDR1VyLUtMSDFwUVJjUGtxOU5rcUdkTjVsU0xCa2hOZE1sZHcwTXVlWWgtWWd5Z2NjS0l3a1k?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:12",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:12:10+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "6dfd1168d195",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入8.15萬股，成交價$81.8，涉資666.67萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11akpZUEZBMGpRVWdQSXFkSkJTdFMxTGs2MU9yODBNeFN2WmFxMThoUTlwTmJub0syZi1ybThKX1NHVGZXN3NZMTdYUkk4Q1h5aWNEaFhsMEhwYWQ5VTZHbHBzX0NBRFFaWkVlVzJ3QWpISTQ?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:11",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:11:50+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "ecc4fada69d6",
-      "title": "PolyU, Alibaba Cloud Achieve First Fully Loaded C+L-Band Hollow-Core Fiber Transmission",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzRQOWlIV0Z6cnhXWV9nMUozM1ZRMF9VOXRVY1drdGYzUk1MLWpKTWtJOTZmbzR5OTJtdjRGeXNuX01hVVZiSUE4X1VOQ0FSZjF1Zk1tYlNXYW9PcmJCRUxYWjZ3VkhHZ1gtTF9qSERBUnY3NjkyTUtNbW5adXo5U3hWVU84eGUxNVE?oc=5",
-      "source": "Mirage News",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-28 12:46",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T12:46:00+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "c27ac854fa12",
-      "title": "Alibaba Group Holding Limited (9988.HK) latest stock news and headlines",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LX2F2bE8tc1dpaF9yX2Y2YUhPeEh5M2NpVlJZM19vU21tR2UtMTZmVFJNTWRqVllOLVRmR3JJaHFzZThHc0F3NlJkMmliTThFNlFpMzJrVVA4WFYz?oc=5",
-      "source": "Yahoo Finance Singapore",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-28 12:08",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T12:08:36+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "f7806dbc282e",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出7.2萬股，成交價$81.85，涉資589.32萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lSVNheEp4STE5TzRfd2w4Nk5kbjVqT0lEY2EyRUdpNzNTVUQtMjVSOHRBa3dKbEtLS1JfUzFXU0N4UzBtbjdYM0VkYnpUTHVTaHdHWlBvZnprTW9EMk5Lb2ZtRGVEZWlwb0NqaHlvVldUYVE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 12:01",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T12:01:02+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "dead4c0613bb",
-      "title": "阿里巴巴－Ｗ(09988)出現大手買入7萬股，成交價$82.4，涉資576.8萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iVm5oOU9iX21lVmZMWUE3NEVENHAzNkowbGxSM2draWFxSzA5VkJQNk9vU1FhbjVxM3NOczFRaFNmOVZtUkc5dlZ5cWhiREdJVmx0VGxBbXFSVmcwc1hIRmpPTExTcHgyNHp3TU9kZVdWdlk?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 10:38",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T10:38:00+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        },
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings",
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
     }
   ],
   "feed_statuses": [
@@ -2142,12 +2122,12 @@
     {
       "name": "Google News 阿里财经/回购(简中)",
       "status": "ok",
-      "fetched": 46
+      "fetched": 47
     },
     {
       "name": "Google News 阿里云/通义AI(简中)",
       "status": "ok",
-      "fetched": 42
+      "fetched": 37
     },
     {
       "name": "Google News 港股(繁中)",
@@ -2157,7 +2137,7 @@
     {
       "name": "Google News 国际(EN)",
       "status": "ok",
-      "fetched": 63
+      "fetched": 60
     }
   ],
   "warnings": [],
@@ -2165,33 +2145,33 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-29 09:04 HKT",
-    "headline": "阿里巴巴港股收跌3.04%，受市场回调及集体诉讼等海外舆情影响",
+    "generated_at": "2026-12-29 16:35 HKT",
+    "headline": "阿里巴巴收报80.9港元，遭遇沙特王子减持与集体诉讼关注",
     "stance": "风险偏高",
     "top_events": [
       {
-        "title": "股价随大市走低并遭遇分析师降级与美股集体诉讼关注",
+        "title": "沙特王子减持全球股票并涉阿里",
         "impact": "短期噪音",
-        "summary": "受大盘及海外分析师降级影响，阿里巴巴股价下跌。同时，涉及Megaspeed关联及集体诉讼期限（2027年1月19日）相关舆情受到市场关注。"
+        "summary": "沙特王子Alwaleed投资旗舰减持包括阿里巴巴、腾讯、Meta等在内的全球股票，套现金额达160亿港元或20亿美元。"
       },
       {
-        "title": "阿里云技术突破与AI大模型布局持续推进",
+        "title": "阿里AI云与大模型生态进展",
         "impact": "基本面",
-        "summary": "理大联手阿里云及中移动实现空芯光纤满载传输商用突破；同时在AI开源模型及AI云拓展方面保持行业动态。"
+        "summary": "阿里云与PRsonaME合作推动全球化，且旗下通义千问（Qwen）计划在CES 2027展示全新AI可穿戴设备。"
       },
       {
-        "title": "南向资金持续流入与大单交易活跃",
+        "title": "南行资金温和流入与盘面大单成交",
         "impact": "资金催化",
-        "summary": "南向港股通近20日净流向15.78亿港元（北水温和流入），持股占比9.82%，盘面伴有大单买卖交易记录。"
+        "summary": "近20日南向港股通净流向15.78亿港元，持股占比9.82%，盘面伴随大单买卖交易与分析师评级动态。"
       }
     ],
     "bull_points": [
-      "南向港股通近20日持续保持温和净流入态势",
-      "阿里云携手多方在空芯光纤传输及AI云拓展上取得技术突破"
+      "近20日南向资金维持温和流入，持股占比达9.82%",
+      "AI云业务持续拓展全球化市场并布局CES 2027新品"
     ],
     "risk_points": [
-      "近期海外集体诉讼相关舆情及原告截止期限引发市场合规审视",
-      "受宏观与市场情绪拖累，股价短期出现较大波动与分析师降级"
+      "沙特王子投资旗舰减持相关股份带来短期资金扰动",
+      "市场近期出现涉及证券集体诉讼公告及分析师评级调整"
     ]
   },
   "alerts_detected": []
