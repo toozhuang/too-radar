@@ -7,8 +7,8 @@
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2026-12-29 16:35 HKT",
-  "updated_iso": "2026-12-29T16:35:01.139210+08:00",
+  "updated_at": "2026-12-29 20:38 HKT",
+  "updated_iso": "2026-12-29T20:38:03.874351+08:00",
   "benchmarks": [
     {
       "display_symbol": "HSI",
@@ -29,8 +29,10 @@
     "configured_channels": [
       "ntfy"
     ],
-    "last_kind": null,
-    "sent_channels": []
+    "last_kind": "evening",
+    "sent_channels": [
+      "ntfy"
+    ]
   },
   "topics": [
     {
@@ -55,18 +57,18 @@
       "southbound_ratio_pct": 18.77,
       "southbound_5d_yi": 0.29,
       "southbound_trend": "北水温和流入",
-      "heat_score": 68,
+      "heat_score": 66,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
         "雷军",
         "中创新航",
-        "回购",
-        "港股"
+        "SU7",
+        "回购"
       ],
       "ai_status": "ready",
-      "ai_headline": "小米集团获北水持续流入并频频回购，产业投资与供应链布局强化",
-      "ai_stance": "中性观察",
+      "ai_headline": "小米产业链投资加码且北水温和流入，回购持续推进",
+      "ai_stance": "偏多催化",
       "latest_filing": {
         "date": "2026-12-28",
         "title": "翌日披露報表",
@@ -74,7 +76,7 @@
       },
       "alerts_count": 0,
       "news_count": 60,
-      "updated_at": "2026-12-29 16:35 HKT",
+      "updated_at": "2026-12-29 20:38 HKT",
       "available_dates": [
         "2026-12-29",
         "2026-12-28",
@@ -105,9 +107,9 @@
       "southbound_ratio_pct": 15.24,
       "southbound_5d_yi": -0.06,
       "southbound_trend": "北水温和流出",
-      "heat_score": 23,
-      "heat_label": "冷静观望",
-      "heat_level": "cool",
+      "heat_score": 45,
+      "heat_label": "常规关注",
+      "heat_level": "normal",
       "hot_keywords": [
         "金山办公",
         "西山居",
@@ -115,16 +117,16 @@
         "目标价"
       ],
       "ai_status": "ready",
-      "ai_headline": "西山居裁员传闻叠加高盛看空，北水温和流出，基本面待验证",
+      "ai_headline": "金山软件收盘微涨，南水温和流出，西山居传出人事与人员优化传闻",
       "ai_stance": "风险偏高",
       "latest_filing": {
-        "date": "2026-12-04",
-        "title": "截至二零二六年十一月三十日止月份之股份發行人的證券變動月報表",
-        "tag_label": "月度股本报表"
+        "date": "2026-12-29",
+        "title": "按照金山辦公二零二六年股票激勵計劃授予限制性股票",
+        "tag_label": "官方公告"
       },
-      "alerts_count": 0,
-      "news_count": 6,
-      "updated_at": "2026-12-29 16:35 HKT",
+      "alerts_count": 1,
+      "news_count": 11,
+      "updated_at": "2026-12-29 20:38 HKT",
       "available_dates": [
         "2026-12-29",
         "2026-12-28",
@@ -159,13 +161,11 @@
       "heat_level": "warm",
       "hot_keywords": [
         "AI",
-        "Qwen",
-        "淘宝",
-        "闪购"
+        "Qwen"
       ],
       "ai_status": "ready",
-      "ai_headline": "阿里巴巴收报80.9港元，遭遇沙特王子减持与集体诉讼关注",
-      "ai_stance": "风险偏高",
+      "ai_headline": "阿里云获批安全评估与海外AI生态拓展，北水温和流入",
+      "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-16",
         "title": "董事會提名及公司治理委員會章程",
@@ -173,7 +173,7 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-29 16:35 HKT",
+      "updated_at": "2026-12-29 20:38 HKT",
       "available_dates": [
         "2026-12-29",
         "2026-12-28",
@@ -207,13 +207,13 @@
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
-        "京东物流",
+        "刘强东",
         "回购",
-        "国补",
-        "刘强东"
+        "外卖",
+        "京东物流"
       ],
       "ai_status": "ready",
-      "ai_headline": "京东传洽购巴西零售商少数字权并启动涅槃计划，股价微跌",
+      "ai_headline": "京东启动涅槃计划布局AI与海外拓展，资金面现大单与减持",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-15",
@@ -222,7 +222,7 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-29 16:35 HKT",
+      "updated_at": "2026-12-29 20:38 HKT",
       "available_dates": [
         "2026-12-29",
         "2026-12-28",
@@ -252,23 +252,23 @@
       "southbound_ratio_pct": 22.28,
       "southbound_5d_yi": -6.02,
       "southbound_trend": "北水温和流出",
-      "heat_score": 59,
-      "heat_label": "升温活跃",
-      "heat_level": "warm",
+      "heat_score": 49,
+      "heat_label": "常规关注",
+      "heat_level": "normal",
       "hot_keywords": [
         "油价"
       ],
       "ai_status": "ready",
-      "ai_headline": "中海油高息防御韧性凸显，北水近两日回流扫货",
-      "ai_stance": "偏多催化",
+      "ai_headline": "中海油股价在高位窄幅盘整，资金面呈温和流出与多空博弈",
+      "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-23",
         "title": "海外監管公告 2026年第九次董事會決議公告",
         "tag_label": "官方公告"
       },
       "alerts_count": 0,
-      "news_count": 31,
-      "updated_at": "2026-12-29 16:35 HKT",
+      "news_count": 33,
+      "updated_at": "2026-12-29 20:38 HKT",
       "available_dates": [
         "2026-12-29",
         "2026-12-28",

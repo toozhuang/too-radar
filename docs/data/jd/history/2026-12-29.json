@@ -7,8 +7,8 @@
     "subtitle": "9618.HK 港股行情 · 零售与即时零售 · 回购派息 · 披露易公告与大行研报",
     "accent": "#dc2626"
   },
-  "updated_at": "2026-12-29 16:35 HKT",
-  "updated_iso": "2026-12-29T16:35:01.139210+08:00",
+  "updated_at": "2026-12-29 20:38 HKT",
+  "updated_iso": "2026-12-29T20:38:03.874351+08:00",
   "date": "2026-12-29",
   "market": {
     "display_symbol": "9618.HK",
@@ -448,17 +448,17 @@
       "catalyst_heat": 14
     },
     "news_metrics": {
-      "count_24h": 30,
-      "count_48h": 42,
+      "count_24h": 42,
+      "count_48h": 45,
       "count_7d": 45,
       "avg_daily_7d": 6.4
     },
     "sentiment": {
-      "positive": 7,
-      "neutral": 37,
+      "positive": 5,
+      "neutral": 39,
       "negative": 1,
       "total": 45,
-      "positive_pct": 15.6,
+      "positive_pct": 11.1,
       "negative_pct": 2.2,
       "bias_label": "偏暖"
     },
@@ -486,38 +486,34 @@
       {
         "date": "12-27",
         "full_date": "2026-12-27",
-        "count": 4
+        "count": 0
       },
       {
         "date": "12-28",
         "full_date": "2026-12-28",
-        "count": 18
+        "count": 7
       },
       {
         "date": "12-29",
         "full_date": "2026-12-29",
-        "count": 23
+        "count": 38
       }
     ],
     "hot_keywords": [
       {
-        "keyword": "京东物流",
-        "count": 3
+        "keyword": "刘强东",
+        "count": 6
       },
       {
         "keyword": "回购",
-        "count": 3
+        "count": 4
       },
       {
-        "keyword": "国补",
-        "count": 3
+        "keyword": "外卖",
+        "count": 1
       },
       {
-        "keyword": "刘强东",
-        "count": 2
-      },
-      {
-        "keyword": "补贴",
+        "keyword": "京东物流",
         "count": 1
       }
     ],
@@ -537,7 +533,7 @@
       {
         "id": "retail_delivery",
         "label": "零售与外卖",
-        "count": 9
+        "count": 11
       },
       {
         "id": "buyback_earnings",
@@ -547,22 +543,22 @@
       {
         "id": "logistics_eco",
         "label": "物流与生态",
-        "count": 10
+        "count": 15
       },
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 2
+        "count": 1
       },
       {
         "id": "general",
         "label": "其他动态",
-        "count": 22
+        "count": 20
       }
     ],
     "summary_lines": [
       "最新收盘 107.20 港元（-0.74%），成交额 5.29 亿港元，当日跑输恒生科技 1.22%。",
-      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 58/100（升温活跃），焦点集中在「京东物流、回购、国补、刘强东」，舆情情绪偏暖。"
+      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 58/100（升温活跃），焦点集中在「刘强东、回购、外卖、京东物流」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -589,6 +585,213 @@
   ],
   "news": [
     {
+      "id": "cc082550c38a",
+      "title": "刘强东又有大动作，宿迁要做“物理AI宇宙中心”",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVpYNHllWTRWSFE4SzQxOTRpSUFpZk9TcUplb05sZzNsaGd0NTdXdDNQUlZYT1BFOTZ3aXpEWHBETURZX0RsMjAtM28wOTk5U1BtN0wtUjlpZFFhQlA3M055cUlpRnFQQzZIS3hCdHBsTzEyaTVEMWg0Qjl4cF9KVGMxWU9vVkJxbVBLSg?oc=5",
+      "source": "21财经",
+      "feed_name": "Google News 京东外卖/零售/物流(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 20:24",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T20:24:00+08:00",
+      "categories": [
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "logistics_eco"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "530111a340f5",
+      "title": "京东：在AI、机器人的浪潮中，尽最大努力保住员工就业岗位",
+      "url": "https://finance.eastmoney.com/a/202612293966964876.html",
+      "source": "东方财富网",
+      "feed_name": "东方财富港股核心资讯",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 19:33",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T19:33:59+08:00",
+      "categories": [
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "logistics_eco"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "b3dd3e02f57a",
+      "title": "构筑物理AI时代底座 京东六大中心落子宿迁",
+      "url": "https://finance.eastmoney.com/a/202612293966967444.html",
+      "source": "东方财富网",
+      "feed_name": "东方财富港股核心资讯",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 19:33",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T19:33:33+08:00",
+      "categories": [
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "logistics_eco"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "f7f615da003e",
+      "title": "京东挥泪斩马谡，外卖大战彻底结束了",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBER0R5SG1HdWJ1bWU1WFBpT0xDcC1mcnNHWUczMUVTeUdpTHFPanhDWmplclNyUzJDTHJ3UWN3ejJHOEhKZnBmd2x1Mk1PX0dCOWh2aA?oc=5",
+      "source": "虎嗅网",
+      "feed_name": "Google News 京东外卖/零售/物流(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 19:23",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T19:23:58+08:00",
+      "categories": [
+        {
+          "id": "retail_delivery",
+          "label": "零售与外卖"
+        }
+      ],
+      "category_ids": [
+        "retail_delivery"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "3e38a99905d0",
+      "title": "京東工業(07618)火箭大街項目入選北京兩業融合試點建成全國首個商業航天可靠性平臺作者智通財經 - Investing.com 香港",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zdjlBcDVackRhMmZFTUFTOWIzZVFzM2ZQVzB2VUkyeVlROEdiYWxibWFPclhrMzNiMUpTQldFWTZjS0pFb1dhbWxQNjJpMmdSdVZxMEpHT2xQLTkxYjJ2eHNEWjB4b290NTZHWEhmZ3Q?oc=5",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 19:07",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T19:07:40+08:00",
+      "categories": [
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "logistics_eco"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "3b94ef2c5b36",
+      "title": "JD.com to Buy 3 Million Robots, 1 Million Unmanned Vehicles Over Next 5 Years",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT2lZMTNSbnJ6anJ2bURGQ1gzTVhIbnRLNHRrUWxENmdYQ0VVVXAwRHc3eXlLenozTXNEZHpvVmFJN3FMWjQ0OHhGUjQ4Yk5hZWFkM2RlS1FsbTBVcFdUQ1h4dVlyVlZLb3hFZHdkS0lOM21TUXlDdEh3cEktZEtBZm9kSF9YVVpBZlZKWnctempnckdTeURZcmlXSDBUdmtVLWp3RWpId0NIalZyMWVEeDhqMjhRWkhieUlZNjl1Y3htWF9ZSm5hMA?oc=5",
+      "source": "marketscreener.com",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-29 18:31",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T18:31:20+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "7f629c0087b7",
+      "title": "劉強東預言未來不再需要速遞員 京東擬豪購300萬台機械人",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObmdlUjBpeS16dXdxLXQ2dWgzbEZNOFBCdzMzVUZqNlBuaE9MekJrVzllNnZUZGJOMFkzN2NaRUVfWWhnUk9XRUJ0VGMxUTk3YS1IblVVWlJqOG5kUzdUQ05qVUZMLWJ2TDRwSHozTlpmd2RCVVJfYlQxczJ3TUpIZ2tBVnQ4c2pUWEg5ZEZmZGNWVHkyc2owWlZESFp3Q0Npd3F5a3hkSldpVnhZa05lS3NvV0hDMzg4QzVXSXB3aVJoQ1lGX0lhZHV4TGZpUlowekpzNXMyYTVna3JsQVQ3Y3hfMHROY1NLclQySXJRUGZiSEk1Smc?oc=5",
+      "source": "BusinessFocus",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 17:57",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T17:57:41+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "a6318f8979e1",
+      "title": "神州經脈 | 四類貸款貼息政策延至明年底，京東在宿遷建六大中心 | 專題透視 - 新聞",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3dEN2JWN0ZZai12bEstZnhETVhRZ3AyYldFMnI5MVBZLUpRM0ttNUZmRnZUMW43cFdjTUxZb3JpVWl1N3k4SHBVelVVZWRLX3pBYXhPc2Rzc09idGRCSmxpcU5wZld2dlNWajA5QnN0NjRucGdVQXdwSHdvMFp2cUNPdGZjdGtXWVNMSHp1cml6UlZQUHhXR1Zn?oc=5",
+      "source": "etnet 經濟通",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 17:45",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T17:45:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "61e98e8daae1",
+      "title": "追覓向京東(09618.HK)質押642項商標涵蓋「DREAME」等品牌財經新聞Financial News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFJjLUh1TFZQVUtxd0JQQjV0UjdEQ2hqWEVmUHkzQVF1a3UzN1czZDlYYzlVMEVxRHIzZkttRFE1M190S25pNkdWd1Y0RjdiTXBYdFdobVdrWXF6eEtEOGVKLU44a3NkS3FHTVNWQ2RYVjduaDhFUnRUbzJ3Ym1fcFluSWZOZw?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 17:06",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T17:06:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "b1670458de65",
       "title": "JD.com in Discussion to Acquire Minority Stake in Brazilian Retailer Magazine Luiza",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUmNvZkd5b0k0NTd1Qi1XLURzY3dIb1BReUVFT2wxQl9HbEg3WGU5dzY3UERObkFkaUFNdENOejExZW1hSHNWMUVxQXJQYmNlZWg4a0VOQUhBTGlHUV9BTm9Ia3hMT1YwR3dXVDEzSjNYVEUwdnBKdFpnek56MDFuclM0clczVmk4cHhqck9iTWc2SU5LeFRWcXpHandHbkF3UFJNYUo1ZmNVSDFhU3V3WXRXMHp3Vm84NHFxQWtoS0l5dzVIU3YySmpURTJGdnFDN1E?oc=5",
@@ -612,15 +815,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "193fc9ebed47",
-      "title": "追觅将642个商标出质给京东",
-      "url": "https://finance.eastmoney.com/a/202612293966810244.html",
-      "source": "东方财富网",
-      "feed_name": "东方财富港股核心资讯",
-      "lang": "zh-CN",
-      "published_at": "2026-12-29 16:25",
+      "id": "0132c305bb60",
+      "title": "京東集團－ＳＷ(09618)出現大手賣出81.28萬股，成交價$107.2，涉資8.713千萬",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVVB2X0FCU1U5STN6UDdKVkFPN191RVFrZXhZQUxCUDMwVXZ5bnpodjZYLUphdTg4OUNySE1JQWdqSU1PNU5fZjkwRzdobEw2MWdwUVlnTnFEMDNYTWZtVzJ5YTRid2VuYld2dmw4cHlJMnNIUmdFRHlzZmdZQzNlOHpXWHJRTWxYeEJ2aA?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 16:08",
       "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T16:25:22+08:00",
+      "published_iso": "2026-12-29T16:08:00+08:00",
       "categories": [
         {
           "id": "general",
@@ -635,15 +838,38 @@
       "sentiment_signals": []
     },
     {
-      "id": "9dc2602d573a",
+      "id": "958bc99cea28",
       "title": "AI丨京東啟動涅槃計劃 助一線員工轉型",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdWEyeTl1N3h4Q2ZqcjZuTEJLU2ZPYzBxV1RkcmhveTRhLUtfUklNWXFkeVF5Q0RXZ2J6anNKWHZrdjg2V1lFRWgzM2lGM1pvdXREVzFqYU8xOUJENjVNLXlQWUV4Wnd1V25KYVE2TmxKOEtVQk9sM0o5RVlVaUNhYUxGT3g5MnYybTBqOGxjZXdWcUx4REppUmRESjItQTZvMFVwNFNmWnNXQkNOaGs2VUljb1V6eDRLYXkyY215ZURTSGtGT1lYb01rejllNXhodzdYOEdtcllGOXNZTEZZOXlJc3FsckFjS0dxVm1CZ0ZzdEZmNWVzZ1ZDelY4QXUxR2RDeGxONHUwS3dlU0RRZmpWa2dRTVc1UlNtQzJ5Vi1uYUMtMFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPd1hLNDQzUm9JSWpMZTI0VTRxWEZ6NVI4YzRRNC1LVGU1Yko0clZmYUVHU1BvVl9ldzd5by11Y0tmUVRZdHdLTFJqQnhveS1LYzgtRDhYd0NTaTl4a1V3LU85aE11aGIwNzBwRWxGR0xtTFFRRVIxQUhsRUZYenBrU00xeTVMS05ydW5aWUFKdUplQ1RoTktib09KbHpDYjdmQkVXVE9fTzZzQjJ6SHIya1E0M1NJOFY3bFdZV21FdEcxenNQUzdwY0hhUU1OODZlam94a2RxUkRzNkZyQjN3SE1vTGM0aU5KVXZqeHVyQmRoLWpVbVB1WXR4Zkl6OWVZVGQtRk51Tm9ybHZ2dHNfTG80WGRrX2NaejBtdzJaSnA2ZEtZOVNhWGV3?oc=5",
       "source": "信報網站",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
-      "published_at": "2026-12-29 15:55",
+      "published_at": "2026-12-29 15:41",
       "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T15:55:07+08:00",
+      "published_iso": "2026-12-29T15:41:58+08:00",
+      "categories": [
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "logistics_eco"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "7e3735876829",
+      "title": "刘强东内部启动“涅槃计划”：在AI、机器人浪潮下力保京东一线员工岗位",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQOTEyREJDM1U3UzY1TmpaY2hDX1RiOUdHMExlS0V6bG16WWlVQ3AzUnpUajhndGM1UzJmamFEdHNXbUtma2k3bHRXMXdraWF5MGxNazdUeUE2a25xd2R3RFYtT1RHTkZZQzF0VGVZZFRjTy1MbGc?oc=5",
+      "source": "新浪财经",
+      "feed_name": "Google News 京东外卖/零售/物流(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 15:40",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:40:42+08:00",
       "categories": [
         {
           "id": "logistics_eco",
@@ -681,6 +907,52 @@
       "sentiment_signals": []
     },
     {
+      "id": "6063057f28ab",
+      "title": "JD.com to Procure 3 Million Robots Over Five Years; Founder Richard Liu Launches \"Nirvana Plan\" to Protect Frontline Jobs",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzM1lrbFFPQmp3SThUaGZDQWFZalJGTTlfMy1hYmRsa21iZDhmV2RZdTFfdFlDYUR5TkVVWWJReE0xYU5ydFUzWlJ5S3hMekJ6R291ekxfRVlqN2RMc2JzdEJyWXpRYm0xYjRWbGhvUVJYU1lNUlE?oc=5",
+      "source": "BigGo Finance",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2026-12-29 15:30",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:30:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "036334379e61",
+      "title": "京东洽谈入股巴西零售巨头Magazine Luiza 千家门店成拉美支点",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50ZUxxY1dmMUd4VWQ5OXJMNHFadmFLUWlLOUZTSk1rb3daOVZyeGE4cThhS3BVODNabzNpN2tkalVLcndqekwzX05hbHFRNXM3aUE?oc=5",
+      "source": "凤凰网",
+      "feed_name": "Google News 京东财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 15:18",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T15:18:29+08:00",
+      "categories": [
+        {
+          "id": "retail_delivery",
+          "label": "零售与外卖"
+        }
+      ],
+      "category_ids": [
+        "retail_delivery"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "6ef6f8a320cc",
       "title": "JD.com in Talks for Minority Stake in Magazine Luiza (MGLUY)",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYXdzQkdUeFA5bDBnTG0tOVc4NWljeHh5dGN6dEI3eGpGRGJDbGhQR0FVX0Z1dHVRVXR4U0tsRmdxWGp2VmVDdXBBa0lTZV9XY2szY0FiZ3Y1UTN6dkNrSjYxejJfdFh0TVF6TS01R3Q2RjNGTFdZbnFmbHhmNThyZDNPc29NcHozdEQ5SS1sdlJWUUI3Smh5aVNBanc?oc=5",
@@ -704,15 +976,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "1e8fa141e788",
-      "title": "京东六大中心落地宿迁，发布全球最大物理世界运营中心阶段性成果",
-      "url": "https://finance.eastmoney.com/a/202612293966736835.html",
-      "source": "东方财富网",
-      "feed_name": "东方财富港股核心资讯",
+      "id": "63629425f666",
+      "title": "刘强东内部启动“涅槃计划”保京东一线员工岗位 未来五年采购300万台机器人",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vOVI1VmpFMFJiZWJ4M3A4SXFJczl3WW1zM0Q1YXZzVG40U2Nua3hQcHkwcVV2VE1JckZqU09zWEg1ZWJaRVFrZU9UUWVVaW1xVnlOOWxkelVGMWRtX3Y1eEdn?oc=5",
+      "source": "观点网",
+      "feed_name": "Google News 京东外卖/零售/物流(简中)",
       "lang": "zh-CN",
-      "published_at": "2026-12-29 15:09",
+      "published_at": "2026-12-29 15:05",
       "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T15:09:55+08:00",
+      "published_iso": "2026-12-29T15:05:53+08:00",
       "categories": [
         {
           "id": "general",
@@ -780,6 +1052,36 @@
       "sentiment_signals": []
     },
     {
+      "id": "37383df9be47",
+      "title": "【即時新聞】傳京東(JD)擬收購巴西零售商少數股權，Magazine Luiza(MGLUY)大漲逾7%-川爺講美股",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYXlEYUpENnVheDcySEloU0x0Q3I5VmxSRm5wcDRrY0ozZ1JWckFqT1pCaDNrc1Nmb0xIUndmNnFSNk11WFN3Y0N6WWgwMTh3VmhTVXFXOE16ZWpzQ183d0NCOVR6UGlxMjVKWkxaajVqeWcyM0prdUhTZlc0VXVQZWU4UQ?oc=5",
+      "source": "CMoney投資網誌",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 13:54",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T13:54:22+08:00",
+      "categories": [
+        {
+          "id": "retail_delivery",
+          "label": "零售与外卖"
+        },
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "retail_delivery",
+        "logistics_eco"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "大涨"
+      ]
+    },
+    {
       "id": "61143a247550",
       "title": "China's JD.com in talks to acquire minority stake in Brazil's Magazine Luiza - report (JD)",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVNRQTJXamVOeG5EMzJDcDczMHlUMDlCbjR6RW5yWkFnWjNyWFd0U3U2eFJPNjF3RU0tM3NQakxwWldRQWtPbllYTTVLUUZjZlpCTFQ1NFY0SDFYdnFsOE94d1dVSWhMZlJoSXZvd3dsSjFZVjhFU3YxeWJtZFdNa2duRGEzY3BwMnhING52WUJIUW82VnJxU0JhY3Foa1FNc1N6Mlp2OUdJRGpTc09OMWtBdHIxVXJna1hKaQ?oc=5",
@@ -797,6 +1099,34 @@
       ],
       "category_ids": [
         "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "bf5b2aaa6f6a",
+      "title": "刘强东与跨境电商，哪个救了追觅？",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PRkk2VzhZMDNvc2YtSVRCVERyN0lHQWFpSU5nQ0NqYjhlTHNKQ1lJTDhmU3ZINGsyczNLSDdpZ0hsMks5cjR5RjdwM2E?oc=5",
+      "source": "白鲸出海",
+      "feed_name": "Google News 京东外卖/零售/物流(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 12:25",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T12:25:16+08:00",
+      "categories": [
+        {
+          "id": "retail_delivery",
+          "label": "零售与外卖"
+        },
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "retail_delivery",
+        "logistics_eco"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -934,6 +1264,34 @@
         }
       ],
       "category_ids": [
+        "logistics_eco"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "f37eac244780",
+      "title": "市場傳聞：京東考慮收購巴西零售商Magazine Luiza的少數股權",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzFtc2JvTjJUX1BJQ2JVZE80T1hTVHYtX2xmbl9kTXoyQ2tTNmRiZFhET1IxemdEN29sdFJFUG1sMTJ6VmZTNGVseUswdl9pblM0NGJ0ajBMWURQQ0ltb2dzY0c1ZHE0ZE5ubExxUlc5ZndLelBpUXNEbExfQlRCa25qRkwxcDcxZ2hRRVpaa3ZXSEIxRWxmVElpMUZtME9hN21CSjFqeHBveWtmTVgyQjQwc3E?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 09:37",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T09:37:16+08:00",
+      "categories": [
+        {
+          "id": "retail_delivery",
+          "label": "零售与外卖"
+        },
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "retail_delivery",
         "logistics_eco"
       ],
       "sentiment": "neutral",
@@ -1102,15 +1460,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "332968c3807a",
-      "title": "MAGAZ LUIZA ON NM股价因京东入股传闻大涨逾4% 提供者 Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSZEptNDNTRUNSQklMa0VQN056b2ZiQmpmcWF1bDNOcW5pOFM0QzF5bjdqa2JBMi0wck1Zb3k4Zm10WXJZNU9fcUp5Sno5eEZGQ3psSHN0TVdTeTNxZFQ2NVd1TGdpelRqUmhVMWpGdmw?oc=5",
-      "source": "英为财情 Investing.com",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-29 03:05",
+      "id": "9253c9d8f7f3",
+      "title": "MAGAZ LUIZA ON NM股價因京東入股傳聞上漲逾4% 作者 Investing.com - Investing.com 香港",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RRUpHN2g4ODhTSDBpemJ6S2t2cjBfZDB4dkE5RzhLMG1wVVdtaXEzMzR4djFWN0tzaU9NRndKZi13RHZIZ18xdTFVV210OF9TZk02SE5vVFNpY3RsNGcwQVR0TDZPXzVoM0JaRk9udl8?oc=5",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-29 03:10",
       "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T03:05:00+08:00",
+      "published_iso": "2026-12-29T03:10:38+08:00",
       "categories": [
         {
           "id": "buyback_earnings",
@@ -1120,11 +1478,9 @@
       "category_ids": [
         "buyback_earnings"
       ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "大涨"
-      ]
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
     },
     {
       "id": "916dabe61055",
@@ -1136,6 +1492,36 @@
       "published_at": "2026-12-28 23:50",
       "published_date": "2026-12-28",
       "published_iso": "2026-12-28T23:50:24+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "logistics_eco"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "回购"
+      ]
+    },
+    {
+      "id": "618e4ac72395",
+      "title": "京東工業(07618)12月28日斥資57.16萬港元回購4.4萬股 作者 智通財經 - Investing.com 香港",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03TGRWbDVreDI4ZGtnUm9BNmk1UVJSenNMNUd5UHYwZ0l5N2g3N0NCOEx0QlJTa1FPSzZQbUZZTG9EWExma081b09MdUNuZGJ5WWZnbFo4QmZNRVgxWUtGeU9vWkdWd2lSMGVOdFAwaG8?oc=5",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-28 22:35",
+      "published_date": "2026-12-28",
+      "published_iso": "2026-12-28T22:35:50+08:00",
       "categories": [
         {
           "id": "buyback_earnings",
@@ -1284,380 +1670,6 @@
       "sentiment_signals": [
         "回购"
       ]
-    },
-    {
-      "id": "1f5578e8d5c3",
-      "title": "洗衣机以旧换新怎么选才省心？京东自营送货上门拆旧攻略，三类人群对号入座+FAQ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GdDRLRmVZQ0hjU0tUcjhlYklnWWFONURiVVNJWkdPelBoRTRIZmF3bm5WV29yRmwxTkR2bmJwWkwtRlFFaFpkbHpMTDdpczdnVlF4dHh6b0RwREtsYjJr?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 17:18",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T17:18:07+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "e0d4dfe43732",
-      "title": "京東健康(06618)出現大手賣出31.59萬股，成交價$36.58，涉資1.156千萬",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGl1T3pMNklqWG5wVXBMRjV3dDlhVE5zeEo0TklZX1hhaFlJcUprMDVpcmRxOWN1TnNFSzN4S2ZqNnlRZjE4eGtkMUYxMTZ0bmJuT3ptUS10VUFDbVY0SmpSODZIZHJpaC00N092NFVWNXFMdDJ5QkpoVHFuRExRTzcxX056dw?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 16:08",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T16:08:00+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "17ea6a0c06cb",
-      "title": "京東集團－ＳＷ(09618)出現大手賣出5.52萬股，成交價$107.5，涉資593.4萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkU2d0QnFHQnUtZXdMR2VOSTdIemt3Y2ttdE84N3g1Y3ppM0tEMUpGZjl1TGFOMTRsU1lVN0h1Sy1kM0UxZ3hsbmhidmprY0tMNGpQMDI1ajhxZ1laSFBQX0dYUG1sN05uQV9VZS1OMlVMcEU?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:52",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:52:28+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "52c141703296",
-      "title": "京東集團－ＳＷ(09618)出現大手買入5.3萬股，成交價$107.4，涉資569.22萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92R0pCZ3h1R1hfUnpmdDAtSGVNck9mV0pqdEdNRnprWkdoWHhWRjlvMWc1LWQxUHVWeVpyT1N5ZTMwSU5xM2ROSk9JMjlOOHNSTExYUkdidTJMajNOLU40eXVhcGtyZ2t4VTVtdm1LMm8zNXc?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:47",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:47:12+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "b07e620ff202",
-      "title": "京东物流(02618)出现大手卖出79.28万股，成交价$9.62，涉资762.674万",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZldKT0d6bTl3NVJPT0N6Z1haZUg3cV8wLWxQWFJpcl9ERWhNV2lYU0dhcUZ2OV9waFA0LWVYTnpuNnFPaHY0ZUx2N3EzR0NZNW5aeW9pTDdXZVBVV2NacWVNcjNJcmxnV3ZKRnZ3eDdoZFE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 13:35",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:35:05+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "45e9db60e72b",
-      "title": "JD.com股价在区间震荡、低波动交易中保持稳定",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdjVsSjFhdDhjSFN3bk1BdEJUOF9fUDJqcEZaWThNcEV0QmdWUzZtZ1RRZ0MzZGFOX2s4VHVEZnFuYVktdWxtMTlhU3gxcDMxODlBdEZ3Vjc0czhqbS1oeHlMeDV6Zm9TYlZWNXJmNjkwTjdpQ3NyaFlxSHJWeUhnSHg5elNzS3prTEhnV3FCYUtPRHhEQ25v?oc=5",
-      "source": "Traders Union",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 11:45",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T11:45:57+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "0530d6328035",
-      "title": "京东国补怎么用不了？补贴资格查询及常见问题解决方法",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLM1ozcEhWNGpxbHRhNVluM2JyNi1RQWwtWlVaX2Z6d2lNY3F2VW9lZGFnb1V2MEVDNUdqRDV1bU1IczJxNUFob09FTV8ycXkzd2diQ0dWTG54OHVUSUtCQS01Yzd1YXVGUEdCMTNqbTg?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 10:51",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T10:51:59+08:00",
-      "categories": [
-        {
-          "id": "retail_delivery",
-          "label": "零售与外卖"
-        }
-      ],
-      "category_ids": [
-        "retail_delivery"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "b1ec731a4144",
-      "title": "京东技术分析：动能中性，买方守住 HK$105.55 支撑位",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVA0cmtQdzVaZURLNGtuU2V5b1E5Q3NmMV9zc0t1UTl4VS1XQkZOVHZFMVNBNEhIeDlIWEVQa19MMEtpY05CZlN6N2FyWTlheFRMejBLQ3V5c01XS3Z2eS1HcWs5S3ZTYkYwTWtiZ2RqMFpfaExOUE1HSmFsQXQydUVnN2VtS1Badk9ZcHJQZVVPbGo4aU5V?oc=5",
-      "source": "Traders Union",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 10:19",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T10:19:24+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "671a88c18ea1",
-      "title": "京東啓動「京東物理AI加速計劃」，打造全球最大物理世界運營中心",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTJKMW5NTGt2QUtQaEk2cXNNRjZGNW1LRkJvdUNjTkNBU25sY0VPSzhhSURSaVkyS2VrMDdaQlpBNXRHNFIzV0hvd0JDWGJweWdIR0lZcXQ1Uno0SDFqZ1l3VHl5aTlSVkpLZFFhX3I4M0FwYzNoRlBNT3lMTTg2X2NlbkcxTDJFdm1adzJOajRpYnlVOWJUZHpSX2IzMXdiSmJ0cWJNWQ?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 09:31",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T09:31:36+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "ce0aad96a43b",
-      "title": "2026年国补收官倒计时 京东3C数码线下门店掀起岁末换新热潮",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOEQ1eExwa0NwcTNhcXRSWTZXYkczQVJQblhEU3hTWVAtNGltWGpMT2FhQ2ppaFBUYXVHckZKRmRQMlN3Rlhaa3prdnNyZ0hlWTBmdzhtNThLYmVRbktsVnl0SHVCNzZTTzYtVVd6TFVydjkzbmNZV0V2NVVRdDlwd3lJLTB1R2M?oc=5",
-      "source": "微博",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 09:17",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T09:17:52+08:00",
-      "categories": [
-        {
-          "id": "retail_delivery",
-          "label": "零售与外卖"
-        }
-      ],
-      "category_ids": [
-        "retail_delivery"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "c71e7482e52a",
-      "title": "The Most Valuable Group of People at JD: Key Drivers Behind JD.com’s Business Growth and Success",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WYW9FRzZoZnpZSUtIQ3FJVEpSYUZqN184My00SnNfR3Njc2NXdGhSck84Xzg3NXViSFJjeVFtd0NkY0JtcG1OOTZ1ZXhzNDdGRWR3?oc=5",
-      "source": "36Kr",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-28 09:11",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T09:11:45+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "growth"
-      ]
-    },
-    {
-      "id": "0c7c728877f6",
-      "title": "JD.Com Inc HKEX:9618 (Derivatives) Price | JD Price Today, Live Chart, USD converter, Market Capitalization",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zYmRZdWt3LTVxbkswU0pjVHUwcVkta3h6aG14Y2k0Mk1jWXBKSzA4ZDZ2dU1udG5xRy01UUtFanBZcEg1TC12cm5FMEZiQ2pnVnl0Mm9melZja1BDcU5IWEhtUTE0YmRxUVM0?oc=5",
-      "source": "CryptoRank",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-28 08:22",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T08:22:10+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "30f9139a6cde",
-      "title": "京东最“贵”的一群人 揭秘京东核心高价值群体背后的故事",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByUlVXZmtrM1BiYXRlMkV6bzFkbnY2N1VaQTlUaXVWQjRUcXBvNl90eHI0MEE5dngwcm1uQzl5ZnlqT2J0QkNlQ2FNcnVTUVhmRUU0?oc=5",
-      "source": "36Kr",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-27 16:58",
-      "published_date": "2026-12-27",
-      "published_iso": "2026-12-27T16:58:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "e45e0a7572e2",
-      "title": "快递员7个投诉被扣3500元；京东物流新开两仓；鼓励民企参与国家重大项目；中欧班列回程数量首超去程……",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SUUt1WDRub2daUTRRczJjaXJkOXM0U2dJNlhDRFNZSE4wRG1vdTFWcDF1aTR3NGhlUkdNcFljSWJJWlNkMW9WNGs2NDBCSndJNGVDTFBR?oc=5",
-      "source": "QQ News",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-27 14:26",
-      "published_date": "2026-12-27",
-      "published_iso": "2026-12-27T14:26:52+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "54541958a006",
-      "title": "空调京东自营怎么选不花冤枉钱？2026年12月四档预算+国补叠加攻略+FAQ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uMDVuQ3ZzMVJpUG8teUVTWFZaczM2bno1VWYyR19BNk5tbDdUS0c3TkFKR0NaWG1zZW9CN1pmX1pQNjhrYnBzcEFpM3ExVGpfV2ZGQlFzc2lPMlFMaWdr?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-27 13:14",
-      "published_date": "2026-12-27",
-      "published_iso": "2026-12-27T13:14:54+08:00",
-      "categories": [
-        {
-          "id": "retail_delivery",
-          "label": "零售与外卖"
-        }
-      ],
-      "category_ids": [
-        "retail_delivery"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "9c9fe790ff1f",
-      "title": "港股爆发！腾讯、网易、阿里、美团、京东、百度，集体大涨",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56Nmo0RGVWR2N0WWV4b2F3V2VyeDJ5LWNKaHoybzJEcG5VLUFybnctUHlsRV9VQ3ZIdWcwNWxBQnBYQU81SGhoaEZKQ3VsWkszcFU0RnQ2V3Z2dUt3?oc=5",
-      "source": "证券时报",
-      "feed_name": "Google News 京东财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-27 10:19",
-      "published_date": "2026-12-27",
-      "published_iso": "2026-12-27T10:19:22+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "大涨"
-      ]
     }
   ],
   "feed_statuses": [
@@ -1669,7 +1681,7 @@
     {
       "name": "Google News 京东财经/回购(简中)",
       "status": "ok",
-      "fetched": 36
+      "fetched": 37
     },
     {
       "name": "Google News 京东外卖/零售/物流(简中)",
@@ -1684,7 +1696,7 @@
     {
       "name": "Google News 国际(EN)",
       "status": "ok",
-      "fetched": 40
+      "fetched": 42
     }
   ],
   "warnings": [],
@@ -1692,34 +1704,33 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-29 16:35 HKT",
-    "headline": "京东传洽购巴西零售商少数字权并启动涅槃计划，股价微跌",
+    "generated_at": "2026-12-29 20:38 HKT",
+    "headline": "京东启动涅槃计划布局AI与海外拓展，资金面现大单与减持",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "传京东洽购巴西零售商Magazine Luiza少数股权",
+        "title": "启动涅槃计划并布局AI机器人",
         "impact": "基本面",
-        "summary": "多家媒体报道京东正在洽谈收购巴西零售商Magazine Luiza的少数股权，引发海外布局预期并带动标的股价变动。"
+        "summary": "京东内部启动“涅槃计划”，拟在未来五年采购300万台机器人及100万辆无人车，在江苏宿迁落地六大中心，力保一线员工岗位转型。"
       },
       {
-        "title": "京东启动‘涅槃计划’并宿迁落地智能体全球运控中心",
+        "title": "洽谈收购巴西零售商Magazine Luiza少数股权",
         "impact": "基本面",
-        "summary": "京东启动内部‘涅槃计划’应对AI与机器人浪潮以力保一线员工岗位，同时在江苏宿迁落地六大中心及智能体全球运控中心。"
+        "summary": "市场消息称京东正洽谈收购巴西零售巨头Magazine Luiza的少数股权，推进海外市场布局。"
       },
       {
-        "title": "沙特王子旗下王国控股减持包括京东在内多只国际巨头股票",
+        "title": "大额资金异动与股东减持动态",
         "impact": "资金催化",
-        "summary": "公开舆情显示沙特王子旗下王国控股减持了包括阿里、京东等12家国际巨头，涉及资金规模超160亿元。"
+        "summary": "盘面出现大手卖出81.28万股，沙特王子旗下王国控股等机构近期也有减持国际巨头动作。"
       }
     ],
     "bull_points": [
-      "推进海外零售业务布局，洽购巴西零售商股权",
-      "布局AI与机器人运控中心，探索员工转型",
-      "PE(TTM)为13.27，估值维持相对理性区间"
+      "战略布局AI与机器人，推动宿迁六大中心建设",
+      "洽谈入股巴西零售巨头，稳步推进海外业务布局"
     ],
     "risk_points": [
-      "遭遇重要机构股东（王国控股）减持套现压力",
-      "海外投资与新业务转型存在不确定性"
+      "盘面出现大手卖出股份及机构减持等资金扰动",
+      "AI与机器人长期资本投入对利润率的潜在影响"
     ]
   },
   "alerts_detected": []
