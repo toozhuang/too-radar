@@ -76,7 +76,7 @@
     $("theme-icon").textContent = state.theme === "dark" ? "☀" : "☾";
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute("content", state.theme === "dark" ? "#0E1116" : "#F6F5F0");
+      metaTheme.setAttribute("content", state.theme === "dark" ? "#0B0F14" : "#F6F4EF");
     }
   }
 
@@ -127,7 +127,7 @@
         const active = t.id === state.topicId ? "active" : "";
         const delta =
           t.change_pct !== null && t.change_pct !== undefined
-            ? `<span class="tab-delta">${formatSigned(t.change_pct)}</span>`
+            ? `<span class="tab-delta ${textToneClass(t.change_pct)}">${formatSigned(t.change_pct)}</span>`
             : "";
         return `
           <button type="button" class="topic-tab ${active}" data-topic="${escapeHtml(t.id)}">
@@ -147,6 +147,11 @@
         }
       });
     });
+
+    const activeBtn = container.querySelector(".topic-tab.active");
+    if (activeBtn && typeof activeBtn.scrollIntoView === "function") {
+      activeBtn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    }
   }
 
   /* V3: Render Multi-Stock Portfolio Overview */
@@ -156,10 +161,10 @@
     const topics = manifest.topics || [];
     const benchmarks = manifest.benchmarks || [];
 
-    document.documentElement.style.setProperty("--accent", "#e05a2b");
+    document.documentElement.style.setProperty("--accent", "#d94e28");
     document.title = `全景总览 · ${site.name || "Too Radar"}`;
     $("topic-title").textContent = "港股自选雷达全景";
-    $("topic-subtitle").textContent = `实时聚合 ${topics.length} 只核心港股行情、南向北水、回购追踪、披露易公告与 AI 投研简报`;
+    $("topic-subtitle").textContent = `每日自动聚合 ${topics.length} 只港股行情、南向北水、回购、披露易公告与 AI 投研简报`;
     $("updated-badge").textContent = `更新于 ${manifest.updated_at || "--"}`;
     $("archive-badge").hidden = true;
     $("warning-banner").hidden = true;
@@ -173,13 +178,13 @@
       .map(
         (b) => `
         <div class="ov-bench-card">
-          <div>
+          <div class="ov-bench-left">
             <div class="ov-bench-name">${escapeHtml(b.name)}</div>
             <div class="ov-bench-sub mono">近 5 日 ${formatSigned(b.return_5d_pct)}</div>
           </div>
           <div class="ov-bench-right">
             <div class="ov-bench-price mono">${b.price ? Number(b.price).toFixed(1) : "--"}</div>
-            <div class="mono ${textToneClass(b.change_pct)}" style="font-size:0.82rem;font-weight:600;">${formatSigned(b.change_pct)}</div>
+            <div class="ov-bench-chg mono ${textToneClass(b.change_pct)}">${formatSigned(b.change_pct)}</div>
           </div>
         </div>
       `
@@ -352,6 +357,32 @@
     renderCategoryPills(data.heat?.category_counts || [], data.news || []);
     renderNewsList();
     renderFooter(data);
+    syncJumpBarVisibility();
+  }
+
+  function syncJumpBarVisibility() {
+    const bar = $("section-jump-bar");
+    if (!bar) return;
+    bar.querySelectorAll("[data-jump]").forEach((chip) => {
+      const targetId = chip.dataset.jump;
+      const targetEl = targetId ? $(targetId) : null;
+      if (targetId === "buyback-section") {
+        // Point to filings if buyback section is hidden
+        const bbHidden = !targetEl || targetEl.hidden;
+        const filEl = $("filings-section");
+        if (bbHidden && filEl && !filEl.hidden) {
+          chip.setAttribute("href", "#filings-section");
+          chip.textContent = "披露易公告";
+          chip.hidden = false;
+        } else {
+          chip.setAttribute("href", "#buyback-section");
+          chip.textContent = "回购公告";
+          chip.hidden = bbHidden && (!filEl || filEl.hidden);
+        }
+        return;
+      }
+      chip.hidden = !targetEl || targetEl.hidden;
+    });
   }
 
   function renderAiBrief(ai) {
@@ -634,12 +665,15 @@
   function renderSouthboundChart(history) {
     const container = $("sb-chart-container");
     const inspector = $("sb-hover-info");
-    const W = 680;
-    const H = 176;
-    const padL = 46;
-    const padR = 44;
+    const cw = Math.round(container.clientWidth || (window.innerWidth < 640 ? 340 : 680));
+    const isNarrow = cw < 480;
+    const W = Math.max(320, Math.min(720, cw));
+    const H = isNarrow ? 186 : 190;
+    const padL = isNarrow ? 34 : 46;
+    const padR = isNarrow ? 38 : 46;
     const padT = 16;
-    const padB = 24;
+    const padB = 26;
+    const labelFont = isNarrow ? 11 : 10;
     const plotW = W - padL - padR;
     const plotH = H - padT - padB;
 
@@ -657,7 +691,7 @@
     const rMax = maxR + rSpan * 0.18;
 
     const stepX = plotW / Math.max(1, history.length);
-    const barW = Math.max(4, Math.min(14, stepX * 0.56));
+    const barW = Math.max(3.5, Math.min(14, stepX * 0.58));
     const xFor = (i) => padL + (i + 0.5) * stepX;
     const yRatio = (r) => padT + ((rMax - r) / (rMax - rMin)) * plotH;
 
@@ -671,7 +705,7 @@
           : (Math.abs(flow) / maxAbsFlow) * maxBarDown;
         const y = isPos ? zeroY - h : zeroY;
         const fill = isPos ? "var(--up)" : "var(--down)";
-        return `<rect x="${(cx - barW / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1.5, h).toFixed(1)}" rx="2" fill="${fill}" fill-opacity="0.72" />`;
+        return `<rect x="${(cx - barW / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${Math.max(1.5, h).toFixed(1)}" rx="2" fill="${fill}" fill-opacity="0.76" />`;
       })
       .join("");
 
@@ -683,21 +717,21 @@
     const xLabels = labelIdx
       .map((idx) => {
         const anchor = idx === 0 ? "start" : idx === history.length - 1 ? "end" : "middle";
-        return `<text x="${xFor(idx).toFixed(1)}" y="${H - 5}" text-anchor="${anchor}" fill="currentColor" fill-opacity="0.48" font-size="10" font-family="JetBrains Mono, monospace">${escapeHtml(history[idx].date.slice(5))}</text>`;
+        return `<text x="${xFor(idx).toFixed(1)}" y="${H - 6}" text-anchor="${anchor}" fill="currentColor" fill-opacity="0.52" font-size="${labelFont}" font-family="JetBrains Mono, monospace">${escapeHtml(history[idx].date.slice(5))}</text>`;
       })
       .join("");
 
     container.innerHTML = `
       <svg class="kline-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="南向港股通近30日净流向与持股比例">
         <line x1="${padL}" y1="${zeroY.toFixed(1)}" x2="${W - padR}" y2="${zeroY.toFixed(1)}" stroke="currentColor" stroke-opacity="0.16" stroke-dasharray="3 3" />
-        <text x="${padL - 6}" y="${(zeroY + 3).toFixed(1)}" text-anchor="end" fill="currentColor" fill-opacity="0.48" font-size="10" font-family="JetBrains Mono, monospace">0亿</text>
-        <text x="${W - padR + 6}" y="${padT + 8}" text-anchor="start" fill="#2563eb" fill-opacity="0.85" font-size="10" font-family="JetBrains Mono, monospace">${rMax.toFixed(1)}%</text>
-        <text x="${W - padR + 6}" y="${padT + plotH}" text-anchor="start" fill="#2563eb" fill-opacity="0.85" font-size="10" font-family="JetBrains Mono, monospace">${rMin.toFixed(1)}%</text>
+        <text x="${padL - 5}" y="${(zeroY + 3).toFixed(1)}" text-anchor="end" fill="currentColor" fill-opacity="0.52" font-size="${labelFont}" font-family="JetBrains Mono, monospace">0亿</text>
+        <text x="${W - padR + 5}" y="${padT + 8}" text-anchor="start" fill="var(--info)" fill-opacity="0.9" font-size="${labelFont}" font-family="JetBrains Mono, monospace">${rMax.toFixed(1)}%</text>
+        <text x="${W - padR + 5}" y="${padT + plotH}" text-anchor="start" fill="var(--info)" fill-opacity="0.9" font-size="${labelFont}" font-family="JetBrains Mono, monospace">${rMin.toFixed(1)}%</text>
         ${xLabels}
         ${barsSvg}
-        <path d="${ratioPath}" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="${ratioPath}" fill="none" stroke="var(--info)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
         <line id="sb-crosshair" x1="0" y1="${padT}" x2="0" y2="${padT + plotH}" stroke="var(--text-muted)" stroke-width="1" stroke-dasharray="3 3" visibility="hidden" />
-        <circle id="sb-active-dot" cx="0" cy="0" r="4.5" fill="#2563eb" stroke="var(--surface)" stroke-width="1.8" visibility="hidden" />
+        <circle id="sb-active-dot" cx="0" cy="0" r="4.5" fill="var(--info)" stroke="var(--surface)" stroke-width="1.8" visibility="hidden" />
         <rect id="sb-hit-area" x="${padL}" y="${padT}" width="${plotW}" height="${plotH}" fill="transparent" style="cursor: crosshair;" />
       </svg>
     `;
@@ -780,12 +814,15 @@
       return;
     }
 
-    const W = 680;
-    const H = 196;
-    const padL = 44;
-    const padR = 14;
+    const cw = Math.round(container.clientWidth || (window.innerWidth < 640 ? 340 : 680));
+    const isNarrow = cw < 480;
+    const W = Math.max(320, Math.min(720, cw));
+    const H = isNarrow ? 190 : 204;
+    const padL = isNarrow ? 38 : 44;
+    const padR = 12;
     const padT = 16;
     const padB = 26;
+    const labelFont = isNarrow ? 11 : 10;
     const plotW = W - padL - padR;
     const plotH = H - padT - padB;
 
@@ -817,7 +854,7 @@
         const y = yFor(t).toFixed(1);
         return `
           <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="currentColor" stroke-opacity="0.09" stroke-dasharray="3 3" />
-          <text x="${padL - 6}" y="${Number(y) + 3}" text-anchor="end" fill="currentColor" fill-opacity="0.48" font-size="10" font-family="JetBrains Mono, monospace">${t.toFixed(1)}</text>
+          <text x="${padL - 6}" y="${Number(y) + 3}" text-anchor="end" fill="currentColor" fill-opacity="0.52" font-size="${labelFont}" font-family="JetBrains Mono, monospace">${t.toFixed(1)}</text>
         `;
       })
       .join("");
@@ -828,7 +865,7 @@
       .map((idx) => {
         const p = points[idx];
         const anchor = idx === 0 ? "start" : idx === kline.length - 1 ? "end" : "middle";
-        return `<text x="${p.x.toFixed(1)}" y="${H - 6}" text-anchor="${anchor}" fill="currentColor" fill-opacity="0.48" font-size="10" font-family="JetBrains Mono, monospace">${escapeHtml(p.data.date.slice(5))}</text>`;
+        return `<text x="${p.x.toFixed(1)}" y="${H - 6}" text-anchor="${anchor}" fill="currentColor" fill-opacity="0.52" font-size="${labelFont}" font-family="JetBrains Mono, monospace">${escapeHtml(p.data.date.slice(5))}</text>`;
       })
       .join("");
 
@@ -1289,6 +1326,24 @@
         loadCurrentView();
       }
     });
+    let resizeTimer = null;
+    let lastInnerW = window.innerWidth;
+    window.addEventListener("resize", () => {
+      if (Math.abs(window.innerWidth - lastInnerW) < 24) return;
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        lastInnerW = window.innerWidth;
+        if (state.topicId !== "overview" && state.snapshot) {
+          if (state.snapshot.market?.kline_30d) {
+            renderKlineChart(state.snapshot.market.kline_30d);
+          }
+          if (state.snapshot.southbound?.history && state.snapshot.southbound.history.length >= 2) {
+            renderSouthboundChart(state.snapshot.southbound.history);
+          }
+        }
+      }, 180);
+    });
+
     try {
       state.manifest = await fetchJson("./data/manifest.json");
       state.topicId = readTopicFromHash(state.manifest);
