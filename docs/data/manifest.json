@@ -7,8 +7,8 @@
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2026-12-29 20:38 HKT",
-  "updated_iso": "2026-12-29T20:38:03.874351+08:00",
+  "updated_at": "2026-12-30 08:53 HKT",
+  "updated_iso": "2026-12-30T08:53:56.251611+08:00",
   "benchmarks": [
     {
       "display_symbol": "HSI",
@@ -29,7 +29,7 @@
     "configured_channels": [
       "ntfy"
     ],
-    "last_kind": "evening",
+    "last_kind": "morning",
     "sent_channels": [
       "ntfy"
     ]
@@ -54,20 +54,20 @@
       "buybacks_30d_count": 12,
       "buybacks_30d_yi": 6.24,
       "buybacks_vs_price_pct": -6.94,
-      "southbound_ratio_pct": 18.77,
-      "southbound_5d_yi": 0.29,
+      "southbound_ratio_pct": 18.71,
+      "southbound_5d_yi": -7.62,
       "southbound_trend": "北水温和流入",
-      "heat_score": 66,
+      "heat_score": 72,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
         "雷军",
-        "中创新航",
-        "SU7",
-        "回购"
+        "回购",
+        "港股",
+        "小米汽车"
       ],
       "ai_status": "ready",
-      "ai_headline": "小米产业链投资加码且北水温和流入，回购持续推进",
+      "ai_headline": "小米产业链投资与汽车业务进展受关注，北水温和流入",
       "ai_stance": "偏多催化",
       "latest_filing": {
         "date": "2026-12-28",
@@ -76,8 +76,9 @@
       },
       "alerts_count": 0,
       "news_count": 60,
-      "updated_at": "2026-12-29 20:38 HKT",
+      "updated_at": "2026-12-30 08:53 HKT",
       "available_dates": [
+        "2026-12-30",
         "2026-12-29",
         "2026-12-28",
         "2026-12-27",
@@ -104,30 +105,31 @@
       "buybacks_30d_count": 0,
       "buybacks_30d_yi": 0.0,
       "buybacks_vs_price_pct": null,
-      "southbound_ratio_pct": 15.24,
-      "southbound_5d_yi": -0.06,
+      "southbound_ratio_pct": 15.22,
+      "southbound_5d_yi": -0.14,
       "southbound_trend": "北水温和流出",
-      "heat_score": 45,
+      "heat_score": 47,
       "heat_label": "常规关注",
       "heat_level": "normal",
       "hot_keywords": [
-        "金山办公",
         "西山居",
+        "金山办公",
         "AI",
         "目标价"
       ],
       "ai_status": "ready",
-      "ai_headline": "金山软件收盘微涨，南水温和流出，西山居传出人事与人员优化传闻",
+      "ai_headline": "金山软件收盘19.47港元，面临西山居人员调整舆情",
       "ai_stance": "风险偏高",
       "latest_filing": {
         "date": "2026-12-29",
         "title": "按照金山辦公二零二六年股票激勵計劃授予限制性股票",
         "tag_label": "官方公告"
       },
-      "alerts_count": 1,
-      "news_count": 11,
-      "updated_at": "2026-12-29 20:38 HKT",
+      "alerts_count": 0,
+      "news_count": 13,
+      "updated_at": "2026-12-30 08:53 HKT",
       "available_dates": [
+        "2026-12-30",
         "2026-12-29",
         "2026-12-28",
         "2026-12-27",
@@ -153,10 +155,10 @@
       "buybacks_30d_count": 0,
       "buybacks_30d_yi": 0.0,
       "buybacks_vs_price_pct": null,
-      "southbound_ratio_pct": 9.82,
-      "southbound_5d_yi": 0.34,
+      "southbound_ratio_pct": 9.8,
+      "southbound_5d_yi": -2.89,
       "southbound_trend": "北水温和流入",
-      "heat_score": 64,
+      "heat_score": 65,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
@@ -164,7 +166,7 @@
         "Qwen"
       ],
       "ai_status": "ready",
-      "ai_headline": "阿里云获批安全评估与海外AI生态拓展，北水温和流入",
+      "ai_headline": "阿里巴巴港股震荡整理，南向资金温和流入，基本面与合规新闻交织",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-16",
@@ -173,8 +175,9 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-29 20:38 HKT",
+      "updated_at": "2026-12-30 08:53 HKT",
       "available_dates": [
+        "2026-12-30",
         "2026-12-29",
         "2026-12-28",
         "2026-12-27",
@@ -203,17 +206,17 @@
       "southbound_ratio_pct": null,
       "southbound_5d_yi": null,
       "southbound_trend": null,
-      "heat_score": 58,
-      "heat_label": "升温活跃",
-      "heat_level": "warm",
+      "heat_score": 55,
+      "heat_label": "常规关注",
+      "heat_level": "normal",
       "hot_keywords": [
         "刘强东",
+        "国补",
         "回购",
-        "外卖",
-        "京东物流"
+        "外卖"
       ],
       "ai_status": "ready",
-      "ai_headline": "京东启动涅槃计划布局AI与海外拓展，资金面现大单与减持",
+      "ai_headline": "京东启动涅槃计划力保岗位并推进海外与产业投资",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-15",
@@ -222,8 +225,9 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-29 20:38 HKT",
+      "updated_at": "2026-12-30 08:53 HKT",
       "available_dates": [
+        "2026-12-30",
         "2026-12-29",
         "2026-12-28",
         "2026-12-27",
@@ -249,27 +253,26 @@
       "buybacks_30d_count": 0,
       "buybacks_30d_yi": 0.0,
       "buybacks_vs_price_pct": null,
-      "southbound_ratio_pct": 22.28,
-      "southbound_5d_yi": -6.02,
-      "southbound_trend": "北水温和流出",
-      "heat_score": 49,
+      "southbound_ratio_pct": 22.23,
+      "southbound_5d_yi": -10.98,
+      "southbound_trend": "北水持续减仓",
+      "heat_score": 47,
       "heat_label": "常规关注",
       "heat_level": "normal",
-      "hot_keywords": [
-        "油价"
-      ],
+      "hot_keywords": [],
       "ai_status": "ready",
-      "ai_headline": "中海油股价在高位窄幅盘整，资金面呈温和流出与多空博弈",
+      "ai_headline": "中海油高息防御韧性凸显，北水近20日呈现净流向",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-23",
         "title": "海外監管公告 2026年第九次董事會決議公告",
         "tag_label": "官方公告"
       },
-      "alerts_count": 0,
-      "news_count": 33,
-      "updated_at": "2026-12-29 20:38 HKT",
+      "alerts_count": 1,
+      "news_count": 28,
+      "updated_at": "2026-12-30 08:53 HKT",
       "available_dates": [
+        "2026-12-30",
         "2026-12-29",
         "2026-12-28",
         "2026-12-27",

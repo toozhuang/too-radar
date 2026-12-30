@@ -7,9 +7,9 @@
     "subtitle": "3888.HK 港股行情 · 雷军增持与股权 · WPS AI / 金山云 · 披露易公告与北水",
     "accent": "#2563eb"
   },
-  "updated_at": "2026-12-29 20:38 HKT",
-  "updated_iso": "2026-12-29T20:38:03.874351+08:00",
-  "date": "2026-12-29",
+  "updated_at": "2026-12-30 08:53 HKT",
+  "updated_iso": "2026-12-30T08:53:56.251611+08:00",
+  "date": "2026-12-30",
   "market": {
     "display_symbol": "3888.HK",
     "currency": "HKD",
@@ -432,44 +432,33 @@
     ]
   },
   "southbound": {
-    "latest_date": "2026-12-28",
-    "total_shares_yi": 2.1,
-    "sh_shares_yi": 0.78,
-    "sz_shares_yi": 1.32,
-    "ratio_pct": 15.24,
-    "market_cap_yi": 40.73,
+    "latest_date": "2026-12-29",
+    "total_shares_yi": 2.09,
+    "sh_shares_yi": 0.79,
+    "sz_shares_yi": 1.3,
+    "ratio_pct": 15.22,
+    "market_cap_yi": 40.76,
     "trend_label": "北水温和流出",
     "trend_key": "outflow",
     "flow_1d": {
       "days": 1,
-      "net_shares_wan": 15.54,
-      "est_net_flow_yi": 0.03,
-      "ratio_delta_pct": 0.01
+      "net_shares_wan": -28.96,
+      "est_net_flow_yi": -0.06,
+      "ratio_delta_pct": -0.02
     },
     "flow_5d": {
       "days": 5,
-      "net_shares_wan": -31.66,
-      "est_net_flow_yi": -0.06,
-      "ratio_delta_pct": -0.03
+      "net_shares_wan": -68.6,
+      "est_net_flow_yi": -0.14,
+      "ratio_delta_pct": -0.05
     },
     "flow_20d": {
       "days": 20,
-      "net_shares_wan": -1127.5,
-      "est_net_flow_yi": -2.35,
-      "ratio_delta_pct": -0.82
+      "net_shares_wan": -1371.36,
+      "est_net_flow_yi": -2.85,
+      "ratio_delta_pct": -1.0
     },
     "history": [
-      {
-        "date": "2026-11-16",
-        "total_shares_yi": 2.18,
-        "sh_shares_yi": 0.74,
-        "sz_shares_yi": 1.44,
-        "ratio_pct": 15.85,
-        "market_cap_yi": 52.41,
-        "close_price": 24.04,
-        "net_shares_wan": 103.0,
-        "est_net_flow_yi": 0.248
-      },
       {
         "date": "2026-11-17",
         "total_shares_yi": 2.19,
@@ -788,6 +777,17 @@
         "close_price": 19.43,
         "net_shares_wan": 15.54,
         "est_net_flow_yi": 0.03
+      },
+      {
+        "date": "2026-12-29",
+        "total_shares_yi": 2.09,
+        "sh_shares_yi": 0.79,
+        "sz_shares_yi": 1.3,
+        "ratio_pct": 15.22,
+        "market_cap_yi": 40.76,
+        "close_price": 19.47,
+        "net_shares_wan": -28.96,
+        "est_net_flow_yi": -0.056
       }
     ]
   },
@@ -798,35 +798,30 @@
     "operating_cf_per_share": "--"
   },
   "heat": {
-    "score": 45,
+    "score": 47,
     "level": "normal",
     "label": "常规关注",
     "components": {
-      "news_heat": 66,
+      "news_heat": 72,
       "volume_heat": 35,
       "catalyst_heat": 14
     },
     "news_metrics": {
-      "count_24h": 7,
-      "count_48h": 7,
-      "count_7d": 11,
-      "avg_daily_7d": 1.6
+      "count_24h": 9,
+      "count_48h": 9,
+      "count_7d": 13,
+      "avg_daily_7d": 1.9
     },
     "sentiment": {
       "positive": 0,
-      "neutral": 10,
+      "neutral": 12,
       "negative": 1,
-      "total": 11,
+      "total": 13,
       "positive_pct": 0.0,
-      "negative_pct": 9.1,
+      "negative_pct": 7.7,
       "bias_label": "中性均衡"
     },
     "daily_buzz": [
-      {
-        "date": "12-23",
-        "full_date": "2026-12-23",
-        "count": 0
-      },
       {
         "date": "12-24",
         "full_date": "2026-12-24",
@@ -855,17 +850,22 @@
       {
         "date": "12-29",
         "full_date": "2026-12-29",
-        "count": 7
+        "count": 9
+      },
+      {
+        "date": "12-30",
+        "full_date": "2026-12-30",
+        "count": 0
       }
     ],
     "hot_keywords": [
       {
-        "keyword": "金山办公",
-        "count": 4
+        "keyword": "西山居",
+        "count": 5
       },
       {
-        "keyword": "西山居",
-        "count": 3
+        "keyword": "金山办公",
+        "count": 4
       },
       {
         "keyword": "AI",
@@ -911,7 +911,7 @@
       {
         "id": "gaming",
         "label": "西山居游戏",
-        "count": 3
+        "count": 5
       },
       {
         "id": "analyst_rating",
@@ -926,8 +926,8 @@
     ],
     "summary_lines": [
       "最新收盘 19.47 港元（+0.21%），成交额 1.38 亿港元，当日跑输恒生科技 0.27%。",
-      "南向港股通合计持股 2.10 亿股（占总股本 15.24%），近 5 日估算净流向 -0.06 亿、近 20 日 -2.35 亿港元（北水温和流出）。",
-      "近 7 日收录高相关财经资讯 11 条，当前雷达热度 45/100（常规关注），焦点集中在「金山办公、西山居、AI、目标价」，舆情情绪中性均衡。"
+      "南向港股通合计持股 2.09 亿股（占总股本 15.22%），近 5 日估算净流向 -0.14 亿、近 20 日 -2.85 亿港元（北水温和流出）。",
+      "近 7 日收录高相关财经资讯 13 条，当前雷达热度 47/100（常规关注），焦点集中在「西山居、金山办公、AI、目标价」，舆情情绪中性均衡。"
     ]
   },
   "filings": [
@@ -1040,9 +1040,9 @@
       "sentiment_signals": []
     },
     {
-      "id": "a392c78a43ce",
+      "id": "b5fa0315d2ce",
       "title": "金山軟件(03888.HK)授出合共20萬股限制性股票",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kdE55REZnMFdBcFNENkpoWHdtaUNoQ293ZC1tVElfLTgwRlFiYzQxWno0ZkR1V0VjVzdGRDRWTE0zR2l6RWdrVEkzSnJVVzdMcWpBX3BQWTZYdVl2NTEyVVEzemhsT2tCTXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HT2FocGdCVThIaklMajAyTVB5ZGhESEx6dGdKMklET2xGbllibENab0M4R3ZGdFdCM3oxbWVDOTI1a2F3S25pVU92MUFYR0N0ZzI5RUNRRTdGQXp6cEtVeWhqMTRwMG9TMHc?oc=5",
       "source": "TradingView",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
@@ -1063,9 +1063,32 @@
       "sentiment_signals": []
     },
     {
-      "id": "4e78a1b3a414",
+      "id": "9de149f4158c",
+      "title": "传西山居开启较大幅度裁员，CEO郭炜炜此前已离职 元老级人物离职引发关注",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CYXVyNktoXzhoSHZwOWx3dTFYczR1ZGFsSlFYTVlqUXVnX0hmWE9oZTNUOTg1LWxuZmhuOFVJaWhQbnl5NDg4cEtSYUMzbzRxakxGS2ZxRzVyODBzOG1aY29YWlRGUk90YmIwZG15U24?oc=5",
+      "source": "中华网",
+      "feed_name": "Google News 雷军增持/股权(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 17:53",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T17:53:24+08:00",
+      "categories": [
+        {
+          "id": "gaming",
+          "label": "西山居游戏"
+        }
+      ],
+      "category_ids": [
+        "gaming"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ec07449b7874",
       "title": "金山軟件(03888)出現大手賣出60.22萬股，成交價$19.47，涉資1.172千萬",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjZQT0ZvVDF3RW5rTmpsdXpCMURCNnlnU2VpYzdqNW5zeVJkdEhfTXRQRm02dkVhTUFiZ2dtU3JVY0xfZ2MzTjR0bzFuVUF6Q3c3NkVwRTRyQWpGQ2MxVXc0LWMxR2hwbHR5alRYZVlEcFpZcjF6b3hwSHE0T3Q3eXdTUlhmakluM21kUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3RqbDByQmR3a2lFVHlxeTlHRGhvOGgxa3dCanRfd21YRmlueXlYa0k1eFc1SjlXajFBYzBmbnZtUjdWTjVUX2lPWXZYU3UtemlWcUJLYzNfMF92TXJ5dGtfYW5QempLQ0g0SHU5eThVdFdUU29zV1VvUHJrejNKT0xQUzdndw?oc=5",
       "source": "AASTOCKS.com",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
@@ -1095,6 +1118,29 @@
       "published_at": "2026-12-29 14:22",
       "published_date": "2026-12-29",
       "published_iso": "2026-12-29T14:22:01+08:00",
+      "categories": [
+        {
+          "id": "gaming",
+          "label": "西山居游戏"
+        }
+      ],
+      "category_ids": [
+        "gaming"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "f810a4bd419e",
+      "title": "西山居被曝开启较大幅度人员优化，部分员工已谈好赔偿",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IOVM1dzE5cXRsbjN0bkJsQngzS0RydkNjdHhfLUx0X1Y5ejhsME1kNXd0V0ZDQXRITnpSanR0cDBBaldleER6NjFBaTV0WVp1?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 雷军增持/股权(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 14:05",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T14:05:41+08:00",
       "categories": [
         {
           "id": "gaming",
@@ -1268,7 +1314,7 @@
     {
       "name": "Google News 雷军增持/股权(简中)",
       "status": "ok",
-      "fetched": 10
+      "fetched": 14
     },
     {
       "name": "Google News WPS AI/金山云(简中)",
@@ -1278,12 +1324,12 @@
     {
       "name": "Google News 研报/西山居(简中)",
       "status": "ok",
-      "fetched": 6
+      "fetched": 12
     },
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 8
+      "fetched": 6
     },
     {
       "name": "Google News 国际(EN)",
@@ -1296,43 +1342,39 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-29 20:38 HKT",
-    "headline": "金山软件收盘微涨，南水温和流出，西山居传出人事与人员优化传闻",
+    "generated_at": "2026-12-30 08:53 HKT",
+    "headline": "金山软件收盘19.47港元，面临西山居人员调整舆情",
     "stance": "风险偏高",
     "top_events": [
       {
         "title": "金山办公授出限制性股票",
-        "impact": "基本面",
-        "summary": "金山软件公告及媒体报道，金山办公按照2026年股票激励计划授出合共20万股限制性股票。"
-      },
-      {
-        "title": "西山居传出较大规模人员优化与CEO离职",
         "impact": "短期噪音",
-        "summary": "市场传闻称西山居开启较大幅度裁员，部分员工已谈妥赔偿，CEO郭炜炜此前已离职。"
+        "summary": "2026年12月29日公告显示，按照金山办公2026年股票激励计划授予限制性股票，合共20万股。"
       },
       {
-        "title": "大宗交易及北水持股变动",
+        "title": "西山居被曝开启人员优化与高管变动",
+        "impact": "基本面",
+        "summary": "近期舆情传出西山居开启较大幅度裁员及人员优化，CEO郭炜炜此前已离职，引发市场关注。"
+      },
+      {
+        "title": "南向资金温和流出与大宗交易现身",
         "impact": "资金催化",
-        "summary": "市场出现大手卖出股份交易；南向港股通持股2.1亿股，占比15.24%，近5日与20日呈温和净流向。"
+        "summary": "南向港股通近5日净流出0.14亿港元、近20日净流出2.85亿港元，持股占比15.22%，并出现大手卖出交易。"
       }
     ],
     "bull_points": [
-      "金山办公持续推进股权激励，绑定核心团队利益",
-      "PE(TTM)为12.06，估值处于相对合理区间"
+      "PE(TTM)估值维持在12.06倍的水平",
+      "金山办公AI产品矩阵持续扩容推进"
     ],
     "risk_points": [
-      "西山居人员优化及高管离职传闻引发市场对游戏业务的担忧",
-      "南向资金近20日呈净流出趋势，短期资金面承压"
+      "西山居传出较大规模人员优化与CEO离职",
+      "北向与南向资金近期呈现温和流出态势",
+      "高盛维持金山办公卖出评级并下调目标价"
     ]
   },
-  "alerts_detected": [
-    {
-      "type": "filing",
-      "priority": "high",
-      "text": "港交所新公告：按照金山辦公二零二六年股票激勵計劃授予限制性股票（官方公告）"
-    }
-  ],
+  "alerts_detected": [],
   "available_dates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
