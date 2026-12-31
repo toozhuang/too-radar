@@ -7,8 +7,8 @@
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2026-12-30 20:38 HKT",
-  "updated_iso": "2026-12-30T20:38:23.392456+08:00",
+  "updated_at": "2026-12-31 08:51 HKT",
+  "updated_iso": "2026-12-31T08:51:25.082332+08:00",
   "benchmarks": [
     {
       "display_symbol": "HSI",
@@ -29,7 +29,7 @@
     "configured_channels": [
       "ntfy"
     ],
-    "last_kind": "evening",
+    "last_kind": "morning",
     "sent_channels": [
       "ntfy"
     ]
@@ -54,30 +54,31 @@
       "buybacks_30d_count": 12,
       "buybacks_30d_yi": 6.24,
       "buybacks_vs_price_pct": -6.4,
-      "southbound_ratio_pct": 18.71,
-      "southbound_5d_yi": -7.62,
+      "southbound_ratio_pct": 18.82,
+      "southbound_5d_yi": 0.34,
       "southbound_trend": "北水温和流入",
-      "heat_score": 74,
+      "heat_score": 70,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
         "雷军",
         "回购",
-        "小米汽车",
-        "港股"
+        "港股",
+        "小米汽车"
       ],
       "ai_status": "ready",
-      "ai_headline": "小米发布Xiaomi-Robotics-2具身模型，南水温和流入",
+      "ai_headline": "小米发布具身机器人模型并拟入股电驱企业，南向资金温和流入",
       "ai_stance": "偏多催化",
       "latest_filing": {
         "date": "2026-12-28",
         "title": "翌日披露報表",
         "tag_label": "回购/股本变动"
       },
-      "alerts_count": 0,
+      "alerts_count": 1,
       "news_count": 60,
-      "updated_at": "2026-12-30 20:38 HKT",
+      "updated_at": "2026-12-31 08:51 HKT",
       "available_dates": [
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
@@ -105,30 +106,31 @@
       "buybacks_30d_count": 0,
       "buybacks_30d_yi": 0.0,
       "buybacks_vs_price_pct": null,
-      "southbound_ratio_pct": 15.22,
-      "southbound_5d_yi": -0.14,
+      "southbound_ratio_pct": 15.21,
+      "southbound_5d_yi": -0.07,
       "southbound_trend": "北水温和流出",
-      "heat_score": 45,
+      "heat_score": 55,
       "heat_label": "常规关注",
       "heat_level": "normal",
       "hot_keywords": [
-        "金山办公",
         "西山居",
-        "AI",
-        "目标价"
+        "金山办公",
+        "金山云",
+        "增持"
       ],
       "ai_status": "ready",
-      "ai_headline": "金山软件收盘微跌，近期面临人事与裁员传闻及北水温和流出",
+      "ai_headline": "金山软件斥资增持金山云，西山居传出优化传闻",
       "ai_stance": "风险偏高",
       "latest_filing": {
-        "date": "2026-12-29",
-        "title": "按照金山辦公二零二六年股票激勵計劃授予限制性股票",
-        "tag_label": "官方公告"
+        "date": "2026-12-30",
+        "title": "關連交易收購金山云股份",
+        "tag_label": "重大交易/资本"
       },
-      "alerts_count": 0,
-      "news_count": 14,
-      "updated_at": "2026-12-30 20:38 HKT",
+      "alerts_count": 1,
+      "news_count": 23,
+      "updated_at": "2026-12-31 08:51 HKT",
       "available_dates": [
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
@@ -155,21 +157,19 @@
       "buybacks_30d_count": 0,
       "buybacks_30d_yi": 0.0,
       "buybacks_vs_price_pct": null,
-      "southbound_ratio_pct": 9.8,
-      "southbound_5d_yi": -2.89,
-      "southbound_trend": "北水温和流入",
-      "heat_score": 72,
+      "southbound_ratio_pct": 9.77,
+      "southbound_5d_yi": -9.28,
+      "southbound_trend": "北水温和流出",
+      "heat_score": 67,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
-        "Qwen",
         "AI",
-        "淘宝",
-        "闪购"
+        "Qwen"
       ],
       "ai_status": "ready",
-      "ai_headline": "阿里巴巴发布Qwen-Image-3.5与Qwen-Audio-4系列AI模型，北水维持温和流入",
-      "ai_stance": "偏多催化",
+      "ai_headline": "股价微涨但北水温和流出，AI进展与芯片采购报道并存",
+      "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-16",
         "title": "董事會提名及公司治理委員會章程",
@@ -177,8 +177,9 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-30 20:38 HKT",
+      "updated_at": "2026-12-31 08:51 HKT",
       "available_dates": [
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
@@ -212,13 +213,13 @@
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
-        "刘强东",
-        "补贴",
         "外卖",
+        "补贴",
+        "刘强东",
         "国补"
       ],
       "ai_status": "ready",
-      "ai_headline": "京东推进物理AI与海外重投入，启动涅槃计划保一线岗位并遭平台约谈",
+      "ai_headline": "京东多线扩张叠加外卖补贴新规，估值低位待验证",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-15",
@@ -227,8 +228,9 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-30 20:38 HKT",
+      "updated_at": "2026-12-31 08:51 HKT",
       "available_dates": [
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
@@ -255,17 +257,17 @@
       "buybacks_30d_count": 0,
       "buybacks_30d_yi": 0.0,
       "buybacks_vs_price_pct": null,
-      "southbound_ratio_pct": 22.23,
-      "southbound_5d_yi": -10.98,
+      "southbound_ratio_pct": 22.25,
+      "southbound_5d_yi": -9.1,
       "southbound_trend": "北水持续减仓",
-      "heat_score": 69,
+      "heat_score": 71,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
         "油田"
       ],
       "ai_status": "ready",
-      "ai_headline": "北水持续减仓但实控人增持落地，中海油高息防御属性获关注",
+      "ai_headline": "中海油股价逆市上涨，北水近期流向分化但高息防御属性获关注",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-23",
@@ -273,9 +275,10 @@
         "tag_label": "官方公告"
       },
       "alerts_count": 0,
-      "news_count": 37,
-      "updated_at": "2026-12-30 20:38 HKT",
+      "news_count": 36,
+      "updated_at": "2026-12-31 08:51 HKT",
       "available_dates": [
+        "2026-12-31",
         "2026-12-30",
         "2026-12-29",
         "2026-12-28",
