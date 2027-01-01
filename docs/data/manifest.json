@@ -7,8 +7,8 @@
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2027-01-01 16:34 HKT",
-  "updated_iso": "2027-01-01T16:34:47.955762+08:00",
+  "updated_at": "2027-01-01 20:37 HKT",
+  "updated_iso": "2027-01-01T20:37:41.493211+08:00",
   "benchmarks": [
     {
       "display_symbol": "HSI",
@@ -29,8 +29,10 @@
     "configured_channels": [
       "ntfy"
     ],
-    "last_kind": null,
-    "sent_channels": []
+    "last_kind": "evening",
+    "sent_channels": [
+      "ntfy"
+    ]
   },
   "topics": [
     {
@@ -55,18 +57,18 @@
       "southbound_ratio_pct": 18.82,
       "southbound_5d_yi": 0.8,
       "southbound_trend": "北水温和流入",
-      "heat_score": 69,
+      "heat_score": 70,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
         "小米汽车",
         "交付",
         "雷军",
-        "SU7"
+        "销量"
       ],
       "ai_status": "ready",
-      "ai_headline": "小米汽车年交付超43万台，回购与北水温和支撑",
-      "ai_stance": "中性观察",
+      "ai_headline": "小米集团2026年汽车交付超43万辆，北水温和流入",
+      "ai_stance": "偏多催化",
       "latest_filing": {
         "date": "2026-12-28",
         "title": "翌日披露報表",
@@ -74,7 +76,7 @@
       },
       "alerts_count": 0,
       "news_count": 60,
-      "updated_at": "2027-01-01 16:34 HKT",
+      "updated_at": "2027-01-01 20:37 HKT",
       "available_dates": [
         "2027-01-01",
         "2026-12-31",
@@ -108,7 +110,7 @@
       "southbound_ratio_pct": 15.21,
       "southbound_5d_yi": -0.07,
       "southbound_trend": "北水温和流出",
-      "heat_score": 71,
+      "heat_score": 72,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
@@ -118,16 +120,16 @@
         "AI"
       ],
       "ai_status": "ready",
-      "ai_headline": "金山软件斥资增持金山云持股比例，股价大涨超5%并伴随北水温和流出",
-      "ai_stance": "中性观察",
+      "ai_headline": "金山软件斥资增持金山云持股比例扩至32.24%，股价大涨超5%",
+      "ai_stance": "偏多催化",
       "latest_filing": {
         "date": "2026-12-30",
         "title": "關連交易收購金山云股份",
         "tag_label": "重大交易/资本"
       },
       "alerts_count": 0,
-      "news_count": 31,
-      "updated_at": "2027-01-01 16:34 HKT",
+      "news_count": 33,
+      "updated_at": "2027-01-01 20:37 HKT",
       "available_dates": [
         "2027-01-01",
         "2026-12-31",
@@ -169,7 +171,7 @@
         "阿里云"
       ],
       "ai_status": "ready",
-      "ai_headline": "股价窄幅震荡伴随北水温和流出，AI多模态产品密集发布与诉讼动态并存",
+      "ai_headline": "阿里巴巴发布Qwen-Image-3.5与Audio-4，北水温和流出",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-16",
@@ -178,7 +180,7 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2027-01-01 16:34 HKT",
+      "updated_at": "2027-01-01 20:37 HKT",
       "available_dates": [
         "2027-01-01",
         "2026-12-31",
@@ -217,11 +219,11 @@
       "hot_keywords": [
         "外卖",
         "补贴",
-        "回购",
-        "国补"
+        "国补",
+        "回购"
       ],
       "ai_status": "ready",
-      "ai_headline": "京东退市收购CECONOMY推进，AI与物流创新活跃，外卖竞争趋理性",
+      "ai_headline": "京东集团股价窄幅震荡，AI应用与外卖监管表态成焦点",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-15",
@@ -230,7 +232,7 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2027-01-01 16:34 HKT",
+      "updated_at": "2027-01-01 20:37 HKT",
       "available_dates": [
         "2027-01-01",
         "2026-12-31",
@@ -263,12 +265,12 @@
       "southbound_ratio_pct": 22.25,
       "southbound_5d_yi": -5.43,
       "southbound_trend": "北水温和流出",
-      "heat_score": 35,
-      "heat_label": "常规关注",
-      "heat_level": "normal",
+      "heat_score": 25,
+      "heat_label": "冷静观望",
+      "heat_level": "cool",
       "hot_keywords": [],
       "ai_status": "ready",
-      "ai_headline": "实控人增持落地，北水温和流出，股价窄幅整理",
+      "ai_headline": "中海油收报22.24港元，北水温和流出且大单成交频现",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-23",
@@ -277,7 +279,7 @@
       },
       "alerts_count": 0,
       "news_count": 30,
-      "updated_at": "2027-01-01 16:34 HKT",
+      "updated_at": "2027-01-01 20:37 HKT",
       "available_dates": [
         "2027-01-01",
         "2026-12-31",

@@ -7,8 +7,8 @@
     "subtitle": "9988.HK 港股行情 · 阿里云与通义 AI · 电商与回购 · 披露易公告与北水",
     "accent": "#ea580c"
   },
-  "updated_at": "2027-01-01 16:34 HKT",
-  "updated_iso": "2027-01-01T16:34:47.955762+08:00",
+  "updated_at": "2027-01-01 20:37 HKT",
+  "updated_iso": "2027-01-01T20:37:41.493211+08:00",
   "date": "2027-01-01",
   "market": {
     "display_symbol": "9988.HK",
@@ -807,7 +807,7 @@
       "catalyst_heat": 0
     },
     "news_metrics": {
-      "count_24h": 16,
+      "count_24h": 11,
       "count_48h": 45,
       "count_7d": 45,
       "avg_daily_7d": 6.4
@@ -845,7 +845,7 @@
       {
         "date": "12-30",
         "full_date": "2026-12-30",
-        "count": 4
+        "count": 0
       },
       {
         "date": "12-31",
@@ -855,17 +855,17 @@
       {
         "date": "01-01",
         "full_date": "2027-01-01",
-        "count": 2
+        "count": 6
       }
     ],
     "hot_keywords": [
       {
         "keyword": "Qwen",
-        "count": 21
+        "count": 19
       },
       {
         "keyword": "AI",
-        "count": 9
+        "count": 7
       },
       {
         "keyword": "阿里云",
@@ -877,7 +877,7 @@
       {
         "id": "cloud_ai",
         "label": "阿里云与AI",
-        "count": 26
+        "count": 23
       },
       {
         "id": "ecommerce",
@@ -897,7 +897,7 @@
       {
         "id": "general",
         "label": "其他动态",
-        "count": 11
+        "count": 14
       }
     ],
     "summary_lines": [
@@ -980,6 +980,52 @@
   ],
   "news": [
     {
+      "id": "4662b13dae45",
+      "title": "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONndOd1ByYXpQcHJ3ODg5VlN0Rkl1NktRd3BPSlBoZG53U2xSTHFfeVhMN0JMWnp1SkZYZ21GMHV1WjF1YVgxZ0tDYkhGZEl4ZkdQVVV0UndOdUF4Vkh0aEhUUk5FSXNKUVdOcW5jRTVfcDNGRURGUmJDYWhxTS01Z2haNHQzWHljNG44R3p0bGRlRUU?oc=5",
+      "source": "TestingCatalog AI News",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2027-01-01 20:25",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T20:25:51+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "f2d9cc201a84",
+      "title": "討論牆 | 黃樂認識黃仁勳一週 就奪阿里巴巴270億大單！美媒揭內幕",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4Z1d1cEhRYTZHTElWQ2d0c2lwUURNMGhQREMxQXZ3WEtHT1VvckdiQnhBeG5vYXlQWjZXQ2NDaUNKWEJZWXdUZ1VtTkhhQUNwcFRMSTNZdGRlNThMQ0ZNcmp1MFM?oc=5",
+      "source": "LINE TODAY",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2027-01-01 17:49",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T17:49:04+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "03f61f66feee",
       "title": "Alibaba Options Spot-On: On December 31st, 123.22K Contracts Were Traded, With 2.11 Million Open Interest",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0tfR3hnekE2V2tEQ29yQXh0WFc4c194Ri1qNjFlZjc5ZmdZV2tZTmJURWxOX01sU2l1Q2Via05JODVjVF8yU29rTkU2amljdUpDWnM1UVRDUTRtUHhYV1R1cE9KaFExYnEzOEphN3pyWVlvYmNaNE44TzBpYndRc1FMTEMxTWp6MHZqNGEtZHJaZE5JYW5hb2owZkl5TFlqRUdF?oc=5",
@@ -1012,6 +1058,52 @@
       "published_at": "2027-01-01 08:23",
       "published_date": "2027-01-01",
       "published_iso": "2027-01-01T08:23:50+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "6a1ea969095c",
+      "title": "阿里巴巴發表 Qwen-Image-3.5：百輪編輯不走樣、一次吃 10 張參考圖，但這次沒開放權重",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFdXSHlycDE0Mkhjd2g1Q1Vna013RUluRFlSMXdqOVJmcnFlalJOWXVDek9EVDlic2tjRFhFTGh5U2J2TnBSRWViOHZQcFMxNjZVWVpQZnh0bE1jSUJ2WlhmTWdjNHc4RG1iQlJoM2F0NDFoNWxvOGhpQThQVWNRY3pFZDV4bUpybTNIYllTYWRnZlJHcVp3eHBqN0N1VUMwY0VXSWNOT0ZyaUNnejNZ?oc=5",
+      "source": "Yahoo新聞",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2027-01-01 06:38",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T06:38:47+08:00",
+      "categories": [
+        {
+          "id": "cloud_ai",
+          "label": "阿里云与AI"
+        }
+      ],
+      "category_ids": [
+        "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "0b49d91c8742",
+      "title": "阿里巴巴期權聚焦：12月31日成交12.32萬張，未平倉合約為210.92萬張",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1RzREhXRlFkX0drY3NtV3FNR281UWJMSDJvVkRKMGRiQUFJZVBzSzZVaVhhbnl0M0t1eWZsNm93OERjREpKU3J3NEJITXFFbDA2bG4xRTRXVG5zM0xDRHQtWk1jSlhQUERaRlp1NlVFczRoNnVoeGdmN3ExM19fQVlvSkRsZXJreGNZR2tGMzdaSjhmY1J5TDJmdUZibnNjWjNR?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2027-01-01 06:07",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T06:07:52+08:00",
       "categories": [
         {
           "id": "general",
@@ -1283,15 +1375,15 @@
       ]
     },
     {
-      "id": "d2b5764b187a",
-      "title": "Alibaba's Qwen-Audio-4-TTS Tops Two English Speech Arena Categories on Artificial Analysis",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VVldxckw2SWlTem9halYwQ2hvaGlhTW5hVk9scHNzWHR3d3N3NWRwUzhtY3h1UzIwdnRwY1NMMEd4WWNzV0lqTV9aN191cUl6amJ6YWlVWmtrd0k5bjRUZ09GZmZ5OTh2Mnc?oc=5",
-      "source": "XenoSpectrum",
+      "id": "29fe3b263a7d",
+      "title": "Alibaba’s Qwen Audio 4 Live alpha ranks fifth on Artificial Analysis speech-to-speech index",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jcnNseHE5MEQ1TnJnSFVGU3lpWDFpcEViYUNtYmtzR3JYOWtYNVhUb1E0NGJlbm5PcmR4SVh3bTF5U2F0eDhmaDdXWm80NjZ0R0szYWl4WWFSVzR1dEpEb0loZFFvRXd3VTBDWHB1UmRqdDg?oc=5",
+      "source": "Crypto Briefing",
       "feed_name": "Google News 国际(EN)",
       "lang": "en",
-      "published_at": "2026-12-31 16:57",
+      "published_at": "2026-12-31 16:54",
       "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T16:57:51+08:00",
+      "published_iso": "2026-12-31T16:54:49+08:00",
       "categories": [
         {
           "id": "cloud_ai",
@@ -1306,15 +1398,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "29fe3b263a7d",
-      "title": "Alibaba’s Qwen Audio 4 Live alpha ranks fifth on Artificial Analysis speech-to-speech index",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jcnNseHE5MEQ1TnJnSFVGU3lpWDFpcEViYUNtYmtzR3JYOWtYNVhUb1E0NGJlbm5PcmR4SVh3bTF5U2F0eDhmaDdXWm80NjZ0R0szYWl4WWFSVzR1dEpEb0loZFFvRXd3VTBDWHB1UmRqdDg?oc=5",
-      "source": "Crypto Briefing",
+      "id": "085a49c447e8",
+      "title": "Qwen-Audio-4 Arrives With Full-Duplex Voice and Background Tasks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeWJBYS1QZ1RPc3BXVWdJNVJ2M2xqQUpSSXNHeTRYTFNfQ0VYbW9CMVFmVEd6bmhSVmtqY0EybWYzRFdFZWc3cmdXVUxjckNaSDFWajBFZ2MyZ3NPR0p5MVR1LVF5X3hueGtZc1pIUkhVTWtUTE5scUZHRWphX0RvQS1SRDRfQWFOZTRtOHRZNA?oc=5",
+      "source": "Unite.AI",
       "feed_name": "Google News 国际(EN)",
       "lang": "en",
-      "published_at": "2026-12-31 16:54",
+      "published_at": "2026-12-31 16:53",
       "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T16:54:49+08:00",
+      "published_iso": "2026-12-31T16:53:06+08:00",
       "categories": [
         {
           "id": "cloud_ai",
@@ -1778,29 +1870,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "2cfea8d387d2",
-      "title": "阿里巴巴－Ｗ(09988)出現大手賣出16.87萬股，成交價$80.45，涉資1.357千萬",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nWG5RcHpIME1XYXNPTjZNcTZ6dWVMYkEwUjduQnBYR2sxSzhRLVF6WVY0aGNtbWxUVlBMZU5NMjFrbzBxZDRhZDFGT0pqVHhnWkpPX05lNXRiR2NGTlF1bG5mVVMwNUN0SWI1NGxXc2UyQQ?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-31 10:04",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T10:04:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "93155e8b7bd7",
       "title": "港股開盤 | 恆指低開0.66% 科技股走低 阿里巴巴-W(09988)跌1.59% 作者 智通財經 - Investing.com 香港",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkYWtPMnRITUlFakJQUjE5VTEzREFBTy1EbG1kbnV2LUJBVWw4ZmpHTTZxSnlHM2poY0tCblI3djZkMmQxMnR1b3hjWGotRDlzSDMwRFZxU2tEcndEdjAtX0gyUlpFSUx2bXdQRnI3T0Y?oc=5",
@@ -1870,6 +1939,29 @@
       "sentiment_signals": []
     },
     {
+      "id": "93dbd7b780a4",
+      "title": "Alibaba Options Spot-On: On December 30th, 103.41K Contracts Were Traded, With 2.09 Million Open Interest",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcU5mbllnWWJZN1hmbW5lRVhaZG1JSEhwcmhwSXVhZE55TFNvc3ZJRUFPMi03N01HSDdtbVhPREdMR0VhOHNidGdYRkxNQzV6WmRMV0hLS0NXWlJFVVU4MlNMQ082aWxSaWIxLVpTTkJMMXJZV2FOQ0hQWmlYbzdyWUlWbFpUOHVwSHpGQWxJOTF6dkhNRGdkeExkNjRpc0Nucmxj?oc=5",
+      "source": "富途牛牛",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-31 09:00",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T09:00:44+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "cac6fb6ada88",
       "title": "Qwen-Audio-4 TTS: #1 on Speech Arena, but a Near Tie",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1VKTXFzNXpMc3VTamUwRTJ1ejk5NnJaajlydExqdmozdlg5T3VxTi1GQTdZeDZpbTVIWVRJMDU2Vl8wdnA2ckhCVFFhM2NzcE9wbTN0YnhiN3VLQU1SeG15M09ocEJHN0NkZWd3enJJTTAxN2RKanFwWF9QUHBDTFNoM3hEUHpXMjJ4Vk4tYXg4X2EwMHlGcXV3?oc=5",
@@ -1887,6 +1979,29 @@
       ],
       "category_ids": [
         "cloud_ai"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "89c30bc7fbc3",
+      "title": "至少165批輝達伺服器運抵馬來西亞！美官員查訪資料中心只見木箱，《紐時》揭阿里巴巴預付採購款| 國際中心| 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlOUhTcnFEdEpoODdVT1ZCNURMR2U0NFBEMVpJNGVVakNrdUN3TTlqbkhRbFl6d3JmNjhLMjhXaWFhM1k0LWNFTllFOXBaZw?oc=5",
+      "source": "風傳媒",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-31 07:30",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T07:30:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1960,121 +2075,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "1eb2805dbbef",
-      "title": "Alibaba says its new AI can edit an image 100 times without spoiling it",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lMW9BRkNETUY4RkdVN2UySm5zU1lLV1RpaXRIVWstVnNFekhfajBwY1l4QzJSRUtqbEdRakJLeVYwekpKcWRJZkFGRlJWMFFtTmNtNEE3WWo4dTBFTWFLcVhpY2MydFZQSDZueXZvQTI?oc=5",
-      "source": "The Next Web",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-31 01:11",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T01:11:46+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "ddc79411d451",
-      "title": "Alibaba launches Qwen-Image-3.5 with support for 500 image edits, multilingual text generation",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTUdpanRuTE9TVW45dVp0RnhKYURvUHd1cnJOSVhKaG1ULUdvNG1VTE1INi1DUHlCY05iRURNQ1JGZU5CQkljb0JVUm40MC1ic2pIc3lyaW5mYkRIazlleFg2R0V0N1pnRE82N0VwM0x5ODAyR2drNDJ6T1NId1FYTDh3bTZFSUJiMGl6Unh0dG5GcWZlTjZ0YVJKMXlYMC1CWm9XSW0zTGFDS3otWDg2Ym1qR09kelBvRy1sR2JJVFp0c2plYmlSUVVxS0FHNDNNX1YtN1l3NTBlRGJZYkFiN3pOdW9mdEY2Uk4tcF9OSDByMEHSAfMBQVVfeXFMUE1HaWp0bkxPU1VuOXVadEZ4SmFEb1B3dXJyTklYSmhtVC1HbzRtVUxNSDYtQ1B5QmNOYkVETUNSRmVOQkJJY29CVVJuNDAtYnNqSHN5cmluZmJESGs5ZXhYNkdFdDdaZ0RPNjdFcDNMeTgwMkdnazQyek9TSHdRWEw4d202RUlCYjBpelJ4dHRuRnFmZU42dGFSSjF5WDAtQlpvV0ltM0xhQ0t6LVg4NmJtakdPZHpQb0ctbEdiSVRadHNqZWJpUlFVcUtBRzQzTV9WLTdZdzUwZURiWWJBYjd6TnVvZnRGNlJOLXBfTkgwcjBB?oc=5",
-      "source": "The Tribune",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-30 23:47",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T23:47:39+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "fac051240043",
-      "title": "Alibaba's Qwen-Image-3.5 says it keeps image details through 100+ edits",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXRaZkxBMnBaRUF2TTBPcVViYW1zLUZoYmlWVkNKaVJKaTN2aHhQX0xKLW81b1Q3MEpKaWFEdzJEenVNV3lKMlFQendNWGJ0R3lVVGNuY2Q5Q0MtM2hka185eWVkVEdiMFZxLVd1OVkxTXZoX3VKMXpiZ3cyVV8zWW5fSC1lV1VoRFhnUmVZdUNOVnc?oc=5",
-      "source": "MLQ.ai",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-30 23:10",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T23:10:50+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "ea2b064acb40",
-      "title": "Qwen-Image-3.5: Consistent Editing, PNGs and API Pricing",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81S1JBSHFteFo1aG5zdmhkSWRiV2pka3l4X3lzMkJFbl9OWm9Kb2czNlZLM0RpTmsyNFR3NndUY2tyc1NQVEl2NzhIZWlsWHhnMDRERkN6Z3BwRGlLQThHdUJJWQ?oc=5",
-      "source": "Tbreak UAE",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-30 22:59",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T22:59:00+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "644213108d35",
-      "title": "Alibaba releases Qwen Image 3.5, an AI that creates and edits images",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3ktN1R1QjFHOUtScXFjV2JDQU9OOE9Wb21rVUlYTS01bER0UFIwSDRqMEdzRUMtSTlaRzBhaTRiVkNfRVpRbEF4NUtzZVROeHd2N3lXdHVHUWdrcUNTemFVZlBac1N6bk1rTjlVUVdPRk1FOFFVVUpQaXVVSU5XTmRFMXA3TGM?oc=5",
-      "source": "Pasquale Pillitteri",
-      "feed_name": "Google News 国际(EN)",
-      "lang": "en",
-      "published_at": "2026-12-30 22:55",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T22:55:11+08:00",
-      "categories": [
-        {
-          "id": "cloud_ai",
-          "label": "阿里云与AI"
-        }
-      ],
-      "category_ids": [
-        "cloud_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
     }
   ],
   "feed_statuses": [
@@ -2091,12 +2091,12 @@
     {
       "name": "Google News 阿里云/通义AI(简中)",
       "status": "ok",
-      "fetched": 36
+      "fetched": 37
     },
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 100
+      "fetched": 78
     },
     {
       "name": "Google News 国际(EN)",
@@ -2109,33 +2109,33 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2027-01-01 16:34 HKT",
-    "headline": "股价窄幅震荡伴随北水温和流出，AI多模态产品密集发布与诉讼动态并存",
+    "generated_at": "2027-01-01 20:37 HKT",
+    "headline": "阿里巴巴发布Qwen-Image-3.5与Audio-4，北水温和流出",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "发布Qwen-Image-3.5图像编辑及Qwen-Audio-4系列语音AI模型",
+        "title": "发布Qwen-Image-3.5与Qwen-Audio-4系列AI模型",
         "impact": "基本面",
-        "summary": "阿里云推出Qwen-Image-3.5（支持百次反覆編輯不失真）及Qwen-Audio-4系列語音AI模型，多項指標在行業評測中排名靠前。"
+        "summary": "阿里巴巴推出Qwen-Image-3.5图像编辑模型及Qwen-Audio-4语音AI模型，多模态技术持续推进。"
       },
       {
-        "title": "南向港股通持股数据及近期大宗交易追踪",
+        "title": "南向资金近五日及二十日呈现温和净流出",
         "impact": "资金催化",
-        "summary": "截至最新数据南向持股19.46亿股（占比9.77%），近5日与近20日呈现北水温和流出，盘面出现多笔大单买入记录。"
+        "summary": "南向港股通持股占比9.77%，近5日净流向-9.21亿港元，近20日净流向-4.05亿港元，北水呈温和流出态势。"
       },
       {
-        "title": "海外证券集体诉讼相关提示与期限更新",
+        "title": "境外证券集体诉讼相关动态提示",
         "impact": "短期噪音",
-        "summary": "多家律所（如SBS Law、Faruqi & Faruqi）发布关于美股投资者证券集体诉讼及首席原告截止日期的提示公告。"
+        "summary": "市场出现涉及阿里巴巴美股投资者的证券集体诉讼与首席原告截止期限相关的资讯提示。"
       }
     ],
     "bull_points": [
-      "阿里云旗舰AI模型Qwen4-Max上线Bittensor子网，AI产品矩阵持续更新拓展应用场景。",
-      "PE(TTM)维持在13.82，股价在81.4港元附近出现多笔大单买入支撑。"
+      "连续发布多模态AI模型Qwen-Image-3.5与Qwen-Audio-4",
+      "期权市场保持活跃，近期交易及未平昌合约规模维持一定水平"
     ],
     "risk_points": [
-      "南向资金近5日净流出9.21亿、近20日净流出4.05亿港元，面临一定北水温和流出压力。",
-      "海外证券集体诉讼进入关键期限节点，或带来短期舆情扰动。"
+      "南向港股通近期呈温和净流出状态",
+      "面临海外证券集体诉讼及相关诉讼截止期限提示"
     ]
   },
   "alerts_detected": [],
