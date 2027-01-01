@@ -7,8 +7,8 @@
     "subtitle": "3888.HK 港股行情 · 雷军增持与股权 · WPS AI / 金山云 · 披露易公告与北水",
     "accent": "#2563eb"
   },
-  "updated_at": "2027-01-01 08:56 HKT",
-  "updated_iso": "2027-01-01T08:56:56.160896+08:00",
+  "updated_at": "2027-01-01 16:34 HKT",
+  "updated_iso": "2027-01-01T16:34:47.955762+08:00",
   "date": "2027-01-01",
   "market": {
     "display_symbol": "3888.HK",
@@ -798,27 +798,27 @@
     "operating_cf_per_share": "--"
   },
   "heat": {
-    "score": 74,
+    "score": 71,
     "level": "warm",
     "label": "升温活跃",
     "components": {
-      "news_heat": 87,
+      "news_heat": 80,
       "volume_heat": 83,
       "catalyst_heat": 28
     },
     "news_metrics": {
-      "count_24h": 14,
-      "count_48h": 25,
-      "count_7d": 33,
-      "avg_daily_7d": 4.7
+      "count_24h": 4,
+      "count_48h": 23,
+      "count_7d": 31,
+      "avg_daily_7d": 4.4
     },
     "sentiment": {
-      "positive": 9,
-      "neutral": 23,
+      "positive": 10,
+      "neutral": 20,
       "negative": 1,
-      "total": 33,
-      "positive_pct": 27.3,
-      "negative_pct": 3.0,
+      "total": 31,
+      "positive_pct": 32.3,
+      "negative_pct": 3.2,
       "bias_label": "偏暖"
     },
     "daily_buzz": [
@@ -840,12 +840,12 @@
       {
         "date": "12-29",
         "full_date": "2026-12-29",
-        "count": 6
+        "count": 5
       },
       {
         "date": "12-30",
         "full_date": "2026-12-30",
-        "count": 12
+        "count": 10
       },
       {
         "date": "12-31",
@@ -855,28 +855,28 @@
       {
         "date": "01-01",
         "full_date": "2027-01-01",
-        "count": 0
+        "count": 1
       }
     ],
     "hot_keywords": [
       {
         "keyword": "金山云",
-        "count": 10
+        "count": 11
       },
       {
         "keyword": "增持",
-        "count": 9
+        "count": 10
       },
       {
         "keyword": "西山居",
-        "count": 6
-      },
-      {
-        "keyword": "金山办公",
         "count": 5
       },
       {
         "keyword": "AI",
+        "count": 4
+      },
+      {
+        "keyword": "金山办公",
         "count": 4
       },
       {
@@ -912,12 +912,12 @@
       {
         "id": "leijun_capital",
         "label": "雷军增持与回购",
-        "count": 10
+        "count": 11
       },
       {
         "id": "wps_ai",
         "label": "WPS与AI",
-        "count": 8
+        "count": 7
       },
       {
         "id": "kingsoft_cloud",
@@ -927,7 +927,7 @@
       {
         "id": "gaming",
         "label": "西山居游戏",
-        "count": 6
+        "count": 5
       },
       {
         "id": "analyst_rating",
@@ -943,7 +943,7 @@
     "summary_lines": [
       "最新收盘 20.36 港元（+5.06%），成交额 1.41 亿港元，当日跑赢恒生科技 4.97%。",
       "南向港股通合计持股 2.09 亿股（占总股本 15.21%），近 5 日估算净流向 -0.07 亿、近 20 日 -2.29 亿港元（北水温和流出）。",
-      "近 7 日收录高相关财经资讯 33 条，当前雷达热度 74/100（升温活跃），焦点集中在「金山云、增持、西山居、金山办公」，舆情情绪偏暖。"
+      "近 7 日收录高相关财经资讯 31 条，当前雷达热度 71/100（升温活跃），焦点集中在「金山云、增持、西山居、AI」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -1026,9 +1026,9 @@
       "source": "Investing.com 香港 - 股市報價& 財經新聞",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
-      "published_at": "2026-12-31 23:43",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T23:43:10+08:00",
+      "published_at": "2027-01-01 03:23",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T03:23:33+08:00",
       "categories": [
         {
           "id": "leijun_capital",
@@ -1055,11 +1055,34 @@
       ]
     },
     {
-      "id": "f3f61d958306",
-      "title": "美股异动| 获金山软件增持金山云(KC.US)盘前涨逾8% 机构看好向AI平台转型_全球市场_财经",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PMHpndG5KTHpWT04zdlBxc1FpdWlzRjMxQW9oM1ByakN3a1YzWUswQjROTlRUbnVIcUhvcG45RnBqamdLbTFvSlVNZkJXdl9yZmF1STlDTGRrbDF2eERITQ?oc=5",
-      "source": "证券之星",
-      "feed_name": "Google News WPS AI/金山云(简中)",
+      "id": "5af54aba66bd",
+      "title": "金山軟件收購733.8萬股金山雲股份 涉資約2499.94萬港元",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UTXBEOWFfbmlQdnpzZFVDR2Q5WU1UUTJmU0Vrc0piTVdCOXp4OWJqb2czS0dBbG5TSHpSelhaazduaTJXYmkwUlVtZXNNaDREVVg2eE5NRnMtNW5YU05rZVZMMTc0emdNZjJVRWJtMFVPX3g1?oc=5",
+      "source": "風火輪傳媒有限公司",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-31 22:37",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T22:37:30+08:00",
+      "categories": [
+        {
+          "id": "kingsoft_cloud",
+          "label": "金山云与算力"
+        }
+      ],
+      "category_ids": [
+        "kingsoft_cloud"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "311b604c5ace",
+      "title": "美股异动 | 获金山软件增持 金山云(KC.US)盘前涨逾8% 机构看好向AI平台转型",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JT2xJM2lBMXJNdWxQNnZHUnlhdHcxSUFvVVJUN0xFSWVZN1JqTjZPampwVEZ0R2Fyc3pObDBob3U5VFAwZDRXV3pCdkc?oc=5",
+      "source": "凤凰网",
+      "feed_name": "Google News 雷军增持/股权(简中)",
       "lang": "zh-CN",
       "published_at": "2026-12-31 21:59",
       "published_date": "2026-12-31",
@@ -1221,6 +1244,59 @@
       "sentiment_signals": []
     },
     {
+      "id": "5d6b60490bea",
+      "title": "金山软件盘中涨超5%，增持金山云股份并发布新游",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1INk5LV2M1X2pldUZ6MDg0U1RJSks3aEt1Qi1JWk1qQ2FKZmgzcENpOXM0NVZ4aGk3RlpURE1qamQ0UDB6T1c2eHc2YXdqRjJlU216VVNwVS1XSzE3?oc=5",
+      "source": "www.caiwennews.com",
+      "feed_name": "Google News 雷军增持/股权(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-31 12:12",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T12:12:26+08:00",
+      "categories": [
+        {
+          "id": "leijun_capital",
+          "label": "雷军增持与回购"
+        },
+        {
+          "id": "kingsoft_cloud",
+          "label": "金山云与算力"
+        }
+      ],
+      "category_ids": [
+        "leijun_capital",
+        "kingsoft_cloud"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "增持"
+      ]
+    },
+    {
+      "id": "7835adefa434",
+      "title": "金山云早盘涨超6% 机构指公司已具备内生造血能力",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjhUbDFubnhPYnFXWHB1bTY4b3hRTHo1RkRON0hlUnBrZWV4YjNtRmhHX3VQLTRUSTYwWmtsckdCRHFyMzVCdUl3YVVCU2lWbzZuUkRSV2hLTVNlOTc0ZWNKTDd1VmdNNmRKc25MZGhzcFVDRExEMXhlczExUFpweWhQV2t6TWhGSFZ4eW8yZnpjSUl0WHc?oc=5",
+      "source": "新浪财经",
+      "feed_name": "Google News 雷军增持/股权(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-31 11:59",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T11:59:07+08:00",
+      "categories": [
+        {
+          "id": "kingsoft_cloud",
+          "label": "金山云与算力"
+        }
+      ],
+      "category_ids": [
+        "kingsoft_cloud"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "e7298e5f42bc",
       "title": "港股異動| 金山雲(03896)早盤漲超6% 金山軟件再度增持金山雲股份機構指公司已具備內生造血能力作者智通財經 - Investing.com 香港",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4OVd1RGNERURlQ19jWHBXSVdFSEMtV2czWTRBN2pkSFdKWHRwNGJVN0QteUlNVzhvakVLS1FybEtOekVIWk5pRWc4dk9wcVpTWVVteFpGR2s5aXRJUmYyRU8xZEtMczAzWFREVG1Mdzg?oc=5",
@@ -1281,29 +1357,6 @@
       ]
     },
     {
-      "id": "bb684479e9b1",
-      "title": "《股市简讯》中国金山软件升4.3%，收购合共733.8万股金山云股份",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qRUZCWWJPMjVLRkk1LTk3MmVtM2d6aEtpMjU0TTY4X2xWNlgycnhwMWhfUnJidXZvQzlOajNDZ1hVa0h3TkY1RkNLWTBLQVlvVU5lRXVKM0hfaW5HUmRrTzdGM2s3UjFaSVVJdjJFakcteVg3akE4?oc=5",
-      "source": "TradingView",
-      "feed_name": "Google News WPS AI/金山云(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-31 10:42",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T10:42:32+08:00",
-      "categories": [
-        {
-          "id": "kingsoft_cloud",
-          "label": "金山云与算力"
-        }
-      ],
-      "category_ids": [
-        "kingsoft_cloud"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "5b991c9533da",
       "title": "《股市簡訊》中國金山軟件升4.3%，收購合共733.8萬股金山雲股份",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YRnN4NTU4cjlCMmVhVTFRVGpQOTFxbkQ0NUhsWlA0OGhKdkJvbm1pLTR3QWtDXzFNQ3hNbm5GMFVjX2x6c1RWaFdENlBsYVV2QWdUc21LWkpuOUhvam9ZcjNzMXBmUkZlNzJLbXpPTDB5WVlJY0dB?oc=5",
@@ -1350,35 +1403,12 @@
       "sentiment_signals": []
     },
     {
-      "id": "164432006425",
+      "id": "862eb251ab7f",
       "title": "金山软件(03888.HK)对金山云(03896.HK)持股扩至约32.24%财经新闻Financial News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcC1iNXJTcE5TQk82MjFRb2pNTDhsT1dJdWhqOXUzczA5TWJpc0lhWjdydDI2dE1CNUVnVWo4TTBxTzBEdDVtclFZV3VxVDlxZm5nS3hPdUN6ZDFmWF9XVXMzQzJIaWo1MlM3NlVIZnVOV2lJcEgzdVRvM2VzTkxtODhCZUR4dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3RmalJzNHRiRFEtbnBxZ1YyaXZweGZmR09qVmRlVEx4NW4wS0RoN0VHYTZuZV9BMjRyVGw4V29xV1VYVXRLMjhDWTFrcHlNTUZZX1ZYWmw3N1h3VFlwY1l1OVZKWDVnRlROVkJ6Z1hQOHdRQm02TUFvdUFOYnB5OS0zRnBPYzFUeElOWGFMdGdIdUs4Z3c?oc=5",
       "source": "AASTOCKS.com",
-      "feed_name": "Google News WPS AI/金山云(简中)",
+      "feed_name": "Google News 雷军增持/股权(简中)",
       "lang": "zh-CN",
-      "published_at": "2026-12-31 09:17",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T09:17:00+08:00",
-      "categories": [
-        {
-          "id": "kingsoft_cloud",
-          "label": "金山云与算力"
-        }
-      ],
-      "category_ids": [
-        "kingsoft_cloud"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "8513be925202",
-      "title": "金山軟件(03888.HK)對金山雲(03896.HK)持股擴至約32.24%",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGJJSlVzSGFuQTZVMXZGTm8xS1NHQ2otMU1mQ0hkOFgzazR0VlpUdGFHbjhVU3llemRyVU9lNHJEWTg3eHIxOTNmdVhNTmNzZV83eWRQMnMxZy01UHo3ZkloTEw4NEtGazJyRVRsR21GMVpPSXdUWVk0TXlON2pPQ0kxamF3MkJyS3p6dDlNYw?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
       "published_at": "2026-12-31 09:17",
       "published_date": "2026-12-31",
       "published_iso": "2026-12-31T09:17:00+08:00",
@@ -1413,29 +1443,6 @@
       ],
       "category_ids": [
         "gaming"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "ab5b51afc976",
-      "title": "金山軟件(03888)收購733.8萬股金山雲股份 涉資約2499.94萬港元 作者 智通財經 - Investing.com 香港",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DUmdZd09HSF9Fcm5mRHhJWDg1VERMM1FIcURKZTRFZnhhYmdlcTJYV0ctemR3Q25aZE1xeW53bWV2a00wcERDa0I3eWVENXNkdkNyLVZNeVhuUDZQVWZBRklOLXJaTldpeGhTaHZrT3c?oc=5",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-30 22:17",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T22:17:43+08:00",
-      "categories": [
-        {
-          "id": "kingsoft_cloud",
-          "label": "金山云与算力"
-        }
-      ],
-      "category_ids": [
-        "kingsoft_cloud"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1624,29 +1631,6 @@
       ]
     },
     {
-      "id": "bab05c1e7f98",
-      "title": "股票行情快报：金山办公（688111）12月30日主力资金净卖出3010.69万元_主力研究",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Xd1daRkh3bkpaMG5xaThDbWFjSkJ1THg5cmc2dm84cm12US1WMkxBeDhScUthVlhKVkU2bjl6VUJDcWFzcm1pekt2Y1c4dFVCb0tYSDM4X3RveVkyQUZhYzB3?oc=5",
-      "source": "证券之星",
-      "feed_name": "Google News 研报/西山居(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-30 20:10",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T20:10:32+08:00",
-      "categories": [
-        {
-          "id": "wps_ai",
-          "label": "WPS与AI"
-        }
-      ],
-      "category_ids": [
-        "wps_ai"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "37302a45685f",
       "title": "西山居被传较大幅度裁员，CEO郭炜炜此前已离职",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xcFlnSEZzRTRkWG8xWW1LdTNWTTV4Q1hCaTA2RV9lX01fU3NHTDByYnZKandZczFaVmdwYzVQaTNNcU1pc05IaEZQTnhzUnZLX19V?oc=5",
@@ -1762,29 +1746,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "995c5bfb5b3d",
-      "title": "传西山居开启较大幅度裁员，CEO 郭炜炜已在此前离职",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtSUJ6Vm5tS252eUJUb2I1WkEyTkJBR0NOakRqeFpiekRxQmJUYV9uMllydGJQOGRuV1gtYVFDbXN2Y0NrcXFZYlpHMFZRbHNuT19yZFdmcTUxQ19IQVBOaWE5RHJzeXU3NTRjT2E4OENRdl9xWjJZYk96aURNX0U?oc=5",
-      "source": "新浪财经",
-      "feed_name": "Google News 研报/西山居(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-29 14:22",
-      "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T14:22:01+08:00",
-      "categories": [
-        {
-          "id": "gaming",
-          "label": "西山居游戏"
-        }
-      ],
-      "category_ids": [
-        "gaming"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "f810a4bd419e",
       "title": "西山居被曝开启较大幅度人员优化，部分员工已谈好赔偿",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IOVM1dzE5cXRsbjN0bkJsQngzS0RydkNjdHhfLUx0X1Y5ejhsME1kNXd0V0ZDQXRITnpSanR0cDBBaldleER6NjFBaTV0WVp1?oc=5",
@@ -1875,17 +1836,17 @@
     {
       "name": "Google News 雷军增持/股权(简中)",
       "status": "ok",
-      "fetched": 20
+      "fetched": 25
     },
     {
       "name": "Google News WPS AI/金山云(简中)",
       "status": "ok",
-      "fetched": 14
+      "fetched": 13
     },
     {
       "name": "Google News 研报/西山居(简中)",
       "status": "ok",
-      "fetched": 17
+      "fetched": 19
     },
     {
       "name": "Google News 港股(繁中)",
@@ -1901,37 +1862,35 @@
   "warnings": [],
   "ai_brief": {
     "status": "ready",
-    "provider": "openai_compat",
-    "model": "deepseek-chat",
-    "generated_at": "2027-01-01 08:56 HKT",
-    "headline": "金山软件增持金山云至32.24%，股价涨5%，但北水温和流出",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "generated_at": "2027-01-01 16:34 HKT",
+    "headline": "金山软件斥资增持金山云持股比例，股价大涨超5%并伴随北水温和流出",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "关联交易增持金山云733.8万股，持股升至约32.24%",
-        "impact": "资金催化",
-        "summary": "12月30日公告以约2499.94万港元收购733.8万股金山云，持股扩至约32.24%，多家媒体集中报道并带动股价上涨。"
-      },
-      {
-        "title": "西山居启动人员优化，游戏业务持续收缩",
+        "title": "金山软件关联交易斥资增持金山云股份",
         "impact": "基本面",
-        "summary": "12月30日媒体报道西山居较大幅度裁员、CEO此前已离职，游戏业务收缩，《剑网3》成唯一支撑，具体影响待观察。"
+        "summary": "金山软件于公开市场收购合共733.8万股金山云股份，涉资约2499.94万港元，对金山云持股扩大至约32.24%。"
       },
       {
-        "title": "金山办公授出20万股限制性股票及终止投票同意安排",
+        "title": "游戏业务西山居相关人员变动与业务优化舆情",
         "impact": "短期噪音",
-        "summary": "12月29日按2026年激励计划授出20万股限制性股票；12月4日自愿公告终止投票同意安排，属公司治理层面变动。"
+        "summary": "市场传闻西山居开启较大幅度优化裁员且CEO郭炜炜此前已离职，游戏业务持续收缩引发关注。"
+      },
+      {
+        "title": "金山办公实施限制性股票激励计划",
+        "impact": "基本面",
+        "summary": "金山软件按金山办公2026年股票激励计划授出限制性股票，涉及相关证券变动及激励动作。"
       }
     ],
     "bull_points": [
-      "增持金山云至约32.24%，强化AI云平台协同预期",
-      "PE(TTM)12.61，估值处于相对温和区间",
-      "金山办公AI与海外本地化推进，办公业务有看点"
+      "金山软件近期增持金山云并获机构看好向AI平台转型",
+      "股价单日上涨5.06%，收盘报20.36港元，PE(TTM)为12.61"
     ],
     "risk_points": [
-      "南向近20日净流出2.29亿港元，北水温和流出",
-      "西山居裁员与游戏收缩，游戏板块承压",
-      "增持属关联交易，需关注后续整合与资本开支"
+      "南向港股通近5日净流出0.07亿、近20日净流出2.29亿港元",
+      "西山居被传较大规模裁员与高管离职引发游戏业务收缩担忧"
     ]
   },
   "alerts_detected": [],

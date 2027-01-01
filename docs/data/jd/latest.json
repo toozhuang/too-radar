@@ -7,8 +7,8 @@
     "subtitle": "9618.HK 港股行情 · 零售与即时零售 · 回购派息 · 披露易公告与大行研报",
     "accent": "#dc2626"
   },
-  "updated_at": "2027-01-01 08:56 HKT",
-  "updated_iso": "2027-01-01T08:56:56.160896+08:00",
+  "updated_at": "2027-01-01 16:34 HKT",
+  "updated_iso": "2027-01-01T16:34:47.955762+08:00",
   "date": "2027-01-01",
   "market": {
     "display_symbol": "9618.HK",
@@ -448,17 +448,17 @@
       "catalyst_heat": 0
     },
     "news_metrics": {
-      "count_24h": 33,
+      "count_24h": 15,
       "count_48h": 45,
       "count_7d": 45,
       "avg_daily_7d": 6.4
     },
     "sentiment": {
-      "positive": 7,
-      "neutral": 38,
+      "positive": 6,
+      "neutral": 39,
       "negative": 0,
       "total": 45,
-      "positive_pct": 15.6,
+      "positive_pct": 13.3,
       "negative_pct": 0.0,
       "bias_label": "偏暖"
     },
@@ -486,17 +486,17 @@
       {
         "date": "12-30",
         "full_date": "2026-12-30",
-        "count": 3
+        "count": 2
       },
       {
         "date": "12-31",
         "full_date": "2026-12-31",
-        "count": 39
+        "count": 38
       },
       {
         "date": "01-01",
         "full_date": "2027-01-01",
-        "count": 3
+        "count": 5
       }
     ],
     "hot_keywords": [
@@ -509,16 +509,16 @@
         "count": 7
       },
       {
-        "keyword": "国补",
-        "count": 6
-      },
-      {
         "keyword": "回购",
         "count": 6
       },
       {
+        "keyword": "国补",
+        "count": 5
+      },
+      {
         "keyword": "京东物流",
-        "count": 4
+        "count": 3
       },
       {
         "keyword": "家电",
@@ -539,27 +539,27 @@
       {
         "id": "buyback_earnings",
         "label": "回购与财报",
-        "count": 7
+        "count": 6
       },
       {
         "id": "logistics_eco",
         "label": "物流与生态",
-        "count": 14
+        "count": 13
       },
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 1
+        "count": 0
       },
       {
         "id": "general",
         "label": "其他动态",
-        "count": 12
+        "count": 16
       }
     ],
     "summary_lines": [
       "最新收盘 105.20 港元（-0.85%），成交额 4.58 亿港元，当日跑输恒生科技 0.94%。",
-      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 54/100（常规关注），焦点集中在「外卖、补贴、国补、回购」，舆情情绪偏暖。"
+      "近 7 日收录高相关财经资讯 45 条，当前雷达热度 54/100（常规关注），焦点集中在「外卖、补贴、回购、国补」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -585,6 +585,57 @@
     }
   ],
   "news": [
+    {
+      "id": "e28d905fd598",
+      "title": "JD.com lands in RTIH Retailers of the Year series for rapid delivery, stores, and warehouse automation pushes",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUEtDRUsyNWZweGRKbjJ4SVVhWUFtNzMtLXpTNW8zampMQUMwR3VpUmU0RzN5N3dETjZWS3NjNGhoSGVNU3FzWjBhdlByZkg1ZTMwX1BLVFl6WUhhc3JRcFI2ZG52eFhwT2U2Z1h0bllxRk9scDZzY3pnYTB0RVBPSmhtdjl3R0FkVWN3YjVSU1VBQ09heWRzYXozWENHaUZzUnhUX1UyVldkYVJVaktTNF82UVk5R2ZQVUhZNFpjVzNpTVZMZUZ3dll4TFZ6eVJ6MTh2WUtRemVfWXRBNkhsSGhtNnF5ZVFuM24tVg?oc=5",
+      "source": "Retail Technology Innovation Hub",
+      "feed_name": "Google News 国际(EN)",
+      "lang": "en",
+      "published_at": "2027-01-01 14:41",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T14:41:41+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "fc2b0eec2d2c",
+      "title": "京东AI分身代客自动采购，2027年电商首单零点达成",
+      "url": "https://finance.eastmoney.com/a/202701013969817919.html",
+      "source": "东方财富网",
+      "feed_name": "东方财富港股核心资讯",
+      "lang": "zh-CN",
+      "published_at": "2027-01-01 10:14",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T10:14:00+08:00",
+      "categories": [
+        {
+          "id": "retail_delivery",
+          "label": "零售与外卖"
+        },
+        {
+          "id": "logistics_eco",
+          "label": "物流与生态"
+        }
+      ],
+      "category_ids": [
+        "retail_delivery",
+        "logistics_eco"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
     {
       "id": "dd018f6ac340",
       "title": "京東工業(07618) 翌日披露報表 - [股份購回]",
@@ -890,29 +941,6 @@
       ]
     },
     {
-      "id": "5252f38afc82",
-      "title": "2027年手机不再参与国补！抓紧京东搜【手机让利】参与国补满减",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yd291M29EYkxmYTJpR09WZ3FVaS1ZNUZsNHVidW1rU2lhYjFJS1hFX2p0dG8teVlER3R6Q3ZibGxtUXJ4VVFULVdHM21qTk80aDVmLW0xS1pxWHZ3VXhxRWZqS1lBVUVpMy00Y2FxT3BfTzBlMUF2M0hOTFN5ZTQ?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 京东外卖/零售/物流(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-31 18:07",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T18:07:00+08:00",
-      "categories": [
-        {
-          "id": "retail_delivery",
-          "label": "零售与外卖"
-        }
-      ],
-      "category_ids": [
-        "retail_delivery"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "41f3d6f6399b",
       "title": "JD.com Warehouse REIT Plans $154 Million Raise To Acquire Logistics Hubs",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGdqTm12YmZRbWJGNzVlTGxkZTJ5M3FITmpOb2hEUy1tTVg3VnFKc0k2ZEh0WHBJV0cwd3RZd1lwYnRHT0ktWV8tM3VqNFZNYVh2cXFmMFhSaGNjdVk4MVQ5a0hOZ1FHNi0wVVN4enZ2eW5UUlpNUU1HZ2pUMWI2Q2NIVHFGbFFIclZTWEg0bGt4eFJTUjEzYlRMWQ?oc=5",
@@ -1166,9 +1194,9 @@
       "sentiment_signals": []
     },
     {
-      "id": "b599db097a6c",
-      "title": "京東健康(06618)出現大手賣出68.15萬股，成交價$37.2，涉資2.535千萬",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTVVaQVUzN21aTTY4a2xNUXRydkNKczlsYVB0T3JDS2JWVUNPcnREdndoTUlNMC1iYnNrT1BETXhpblQ3Nlc0alFaa2lBd3Y0QUFIYnZiVEk0VlQzY3dDVzR0X2tiU2JiM0VaenZlQWs2cFhfWU1fYmZRR0F1UlBGdkhldmNDUQ?oc=5",
+      "id": "b310953c4fb0",
+      "title": "京東集團－ＳＷ(09618)出現大手賣出110萬股，成交價$105.2，涉資1.157億",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQblprZTRhdTZaeUszQUd0SUtoeUFRdzVvVHBSRjN2cTd3cm9HUWd1RjY1clJ5cl96dUhvSnJDRFIwZERNVFhPaHRVbUFIRnZ6X090UU5FR1VIQ1BXZWtuUlhJZ3dBdGtvVUxoNGgtclNPYVRnbnZ1dVVBZnV3ZndtS0Z6cDl5UQ?oc=5",
       "source": "AASTOCKS.com",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
@@ -1177,12 +1205,12 @@
       "published_iso": "2026-12-31T12:08:00+08:00",
       "categories": [
         {
-          "id": "logistics_eco",
-          "label": "物流与生态"
+          "id": "general",
+          "label": "其他动态"
         }
       ],
       "category_ids": [
-        "logistics_eco"
+        "general"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1235,31 +1263,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "cbc81c7396c1",
-      "title": "京東集團－ＳＷ(09618)出現大手買入5.45萬股，成交價$104.3，涉資568.435萬",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaTBuWU52emhGNEd2c1BUdkZ3eGU0Zno1MC11UllLZ1N5eE9GN3pPSlVfRmVRQWZaQkNibGZGN196QmVjWk9KWUxPdjVwWE9wb0FZa2RiU18tZzlrT0k0OFI2QXpOOElZUTQ0UFNSaVZLc2pkbEt1U19CdE9vM0VWTk56dXVUQQ?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-31 10:46",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T10:46:00+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
       "id": "8510968b3d61",
       "title": "恒生指數除夕低開150點 京東低開近2%",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcGh6b215aDBRbklKRFU5RHZ4bno3YkdjRUdnUkx1VkNpOEVoZGpOVUE4a2FLZjBDa1Zmd3RST3JfYWQ5cjdrcHZhb0NrcU9CbEJ5ZU5GdHgxa1FtMFJSeVlfMkZKOUpEWlNfTURjU3JwbDhBQUdNMGNxVnAtc2xnWGRkOUpOMUhOTDlHdDc2ZjlTOGkwUDFOTmVYb3YtcmFnLWdWTjQtZFp0UFFMeURyZkF4bkN2dFNCa3IzSFNuNDcyRDBNM2pob3NFYmE5VDhKUE9WOFYzUkFHWmlGRGEzdDJ5dktRVTVxcHZsLWY5VFFnMHM0SlFyMUZDY1BCaXExT2gyc1VpZXVNQlNfTy12X2d3?oc=5",
@@ -1306,9 +1309,9 @@
       "sentiment_signals": []
     },
     {
-      "id": "b3c161fd04fd",
+      "id": "281886385d58",
       "title": "美团、淘宝闪购、京东外卖集体表态拥护《外卖平台补贴行为规范十条》",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCOWEzYkhCZzh3YnRxUkRDOHhlZmVsaFJsRDZyZW5LaW9tRF95bXlUUUc3YkZ3clhueGVlX2txTldRWDhFQl8xQXZoNnJzNF92?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BdVNQRmtsSVhYSGVtQ2g0NmJKOGRkLUdObkxxYWpJR0dXUGloTTZCbmVkaEpueG9pczVhUjJqY2IxSXNybWlVVEIyNXBuWkkyd0hrMg?oc=5",
       "source": "富途牛牛",
       "feed_name": "Google News 京东外卖/零售/物流(简中)",
       "lang": "zh-CN",
@@ -1369,6 +1372,52 @@
       ],
       "category_ids": [
         "retail_delivery"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "26ed2efcfd96",
+      "title": "中國追覓陷欠薪停工危機！ 642個商標押給京東",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpRVZHZDFmMzFPaVdCZDc0a2IzN3B6Q3huOWJ3dVp5UEotSjgwV3JQRXV5ZlJ3emg3bGw5MDNBQWhla2J5V3lwVXNlZ2JrMGF5Unh3RFg4emU3cEhKYWtCZm5PLWxBQkpSTU42QVZFaE41VkM1LThN?oc=5",
+      "source": "VOCO News",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-31 08:55",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T08:55:09+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "31bb5262da9a",
+      "title": "麥可貝瑞逆勢布局港股：京東、美團賣壓有望衰竭",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2YzV3WkZXMmlMRjNRTGVjV3E1UFo1a1NlVjZWX2R1YjRSN3Z2d3BRNzRaTlRXN0ZfdGlOX0szWVNfU1VlUEpmZ1BiV1g?oc=5",
+      "source": "聚財網",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-31 08:49",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T08:49:23+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1543,29 +1592,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "4c526a6bb769",
-      "title": "京東物流拓歐市場 6倍PE值博|香港經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVltbC1obDV6bVFBbmlXMV9CS3JSV19FME5XZkVOV3QzVEZHSjNLeU1mSEE5ZDdTUTJfbi1aNWV3WDF6RE1JckdFdWhjQVd6b09hU2loeklqZnFROWRUR3Fxc1k2NHVVQVl6U2NxVVFEay1FZnhJNmhDeTduTUFEWGxBTzYtdk9Yc0IzU003Wi1UMkMyOVZudmUtMnE1NXNZRDhKVzdUNnZjaU5LNUhTU3poN0JYczFTMDRLaTZRaDliSmM3QWlseDl0N2k0NWJNR2ZwOWFzbkhTTkhlMkE?oc=5",
-      "source": "香港經濟日報HKET",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-31 00:14",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T00:14:00+08:00",
-      "categories": [
-        {
-          "id": "logistics_eco",
-          "label": "物流与生态"
-        }
-      ],
-      "category_ids": [
-        "logistics_eco"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "c3e30fcc942a",
       "title": "中國外送燒錢大戰要停了？北京祭10條新規 阿里、美團、京東全表態",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtRC1BbFYtcE80c1g1RUlmWkxyVHhhTlRRdC1oYVdITHJzSFBoMEl5ZmlENE8wcEtwdC1haXl0alh5Y2V4Q0l0SDdKMA?oc=5",
@@ -1640,29 +1666,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "cffbb32429b6",
-      "title": "京東集團 | 9618.HK 股價走勢與即時報價",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLRUY0ZUMtcUhlWXpTR050aTQ5Z1RadE9LWlkyOVVRbGtTVnY0LTNWMXVzLTM4VUFxdV9wUU5XSzhoVmFGbUVsSHp5aU1rWU1KaDJUYQ?oc=5",
-      "source": "BigGo 財經",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-30 22:01",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T22:01:16+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
     }
   ],
   "feed_statuses": [
@@ -1674,7 +1677,7 @@
     {
       "name": "Google News 京东财经/回购(简中)",
       "status": "ok",
-      "fetched": 49
+      "fetched": 46
     },
     {
       "name": "Google News 京东外卖/零售/物流(简中)",
@@ -1684,7 +1687,7 @@
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 100
+      "fetched": 98
     },
     {
       "name": "Google News 国际(EN)",
@@ -1695,37 +1698,37 @@
   "warnings": [],
   "ai_brief": {
     "status": "ready",
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "generated_at": "2027-01-01 08:56 HKT",
-    "headline": "京东集团股价承压收跌，国补收官接力促销，外卖及回购动态受关注",
+    "provider": "openai_compat",
+    "model": "deepseek-chat",
+    "generated_at": "2027-01-01 16:34 HKT",
+    "headline": "京东退市收购CECONOMY推进，AI与物流创新活跃，外卖竞争趋理性",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "国补收官在即与平台接力促销",
+        "title": "京东向CECONOMY AG发出公开退市收购要约",
         "impact": "基本面",
-        "summary": "2026年国补收官，京东通过平台补贴接力元旦换新机及家电家居促销，MALL场景化体验带动年末消费翘尾。"
+        "summary": "港交所公告披露重大交易，京东对CECONOMY AG发起公开退市收购要约，具体条款与影响待后续披露。"
       },
       {
-        "title": "京东工业股份购回与子公司动态",
+        "title": "京东AI分身完成2027年电商首单，JoyAI自动采购落地",
         "impact": "资金催化",
-        "summary": "京东工业于12月31日斥资约4.91万港元回购3800股，并按规定披露翌日披露报表；同时京东物流推出个人仓储服务“京小仓”。"
+        "summary": "京东JoyAI以AI分身代客自动采购，达成2027年电商首单，展示AI在电商交易场景的应用进展。"
       },
       {
-        "title": "外卖行业理性竞争与合规表态",
+        "title": "美团、淘宝、京东集体表态抵制外卖内卷式竞争",
         "impact": "短期噪音",
-        "summary": "美团、淘宝、京东等平台集体表态，自觉抵制外卖“内卷式”竞争，相关外卖亏损收窄及市场竞争格局引发舆论关注。"
+        "summary": "三大平台同日表态自觉抵制内卷式竞争，外卖补贴大战或回归理性，行业竞争格局边际缓和。"
       }
     ],
     "bull_points": [
-      "海外媒体指出京东食品外卖业务亏损正在收窄且估值具性价比",
-      "平台跨年期间持续推出以旧换新与大额补贴，维持家电3C消费热度",
-      "京东工业持续进行股份回购，展现资本市场层面的动作"
+      "PE(TTM)13.03倍，估值处于相对低位，长期配置吸引力显现",
+      "AI分身代客采购落地，物流自动化与个人仓储创新持续推进",
+      "外卖平台集体表态抵制内卷，补贴竞争有望回归理性"
     ],
     "risk_points": [
-      "手机等品类国补政策调整与地方政府消费券退出带来的短期不确定性",
-      "外卖市场竞争及约谈背景下，新业务投入对基本面的潜在扰动",
-      "港股市值及部分关联资产大单交易带来的盘面波动风险"
+      "CECONOMY退市收购要约细节未明，交易执行与整合存在不确定性",
+      "外卖业务亏损收窄但仍承压，补贴竞争反复风险未消",
+      "稳定币生态进展存疑，京东币链官网无法载入，新业务落地待观察"
     ]
   },
   "alerts_detected": [],
