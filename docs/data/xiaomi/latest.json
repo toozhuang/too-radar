@@ -7,9 +7,9 @@
     "subtitle": "1810.HK 港股行情 · 回购追踪 · 披露易公告 · 财经热度雷达",
     "accent": "#e05a2b"
   },
-  "updated_at": "2026-12-31 20:37 HKT",
-  "updated_iso": "2026-12-31T20:37:33.959982+08:00",
-  "date": "2026-12-31",
+  "updated_at": "2027-01-01 08:56 HKT",
+  "updated_iso": "2027-01-01T08:56:56.160896+08:00",
+  "date": "2027-01-01",
   "market": {
     "display_symbol": "1810.HK",
     "currency": "HKD",
@@ -753,44 +753,33 @@
     ]
   },
   "southbound": {
-    "latest_date": "2026-12-30",
+    "latest_date": "2026-12-31",
     "total_shares_yi": 48.47,
     "sh_shares_yi": 24.56,
     "sz_shares_yi": 23.92,
     "ratio_pct": 18.82,
-    "market_cap_yi": 1169.17,
+    "market_cap_yi": 1188.56,
     "trend_label": "北水温和流入",
     "trend_key": "inflow",
     "flow_1d": {
       "days": 1,
-      "net_shares_wan": 2743.18,
-      "est_net_flow_yi": 6.62,
-      "ratio_delta_pct": 0.11
+      "net_shares_wan": 0.0,
+      "est_net_flow_yi": 0.0,
+      "ratio_delta_pct": 0.0
     },
     "flow_5d": {
       "days": 5,
-      "net_shares_wan": 128.34,
-      "est_net_flow_yi": 0.34,
-      "ratio_delta_pct": 0.0
+      "net_shares_wan": 317.14,
+      "est_net_flow_yi": 0.8,
+      "ratio_delta_pct": 0.01
     },
     "flow_20d": {
       "days": 20,
-      "net_shares_wan": 5814.85,
-      "est_net_flow_yi": 14.35,
-      "ratio_delta_pct": 0.23
+      "net_shares_wan": 2647.47,
+      "est_net_flow_yi": 6.46,
+      "ratio_delta_pct": 0.1
     },
     "history": [
-      {
-        "date": "2026-11-18",
-        "total_shares_yi": 47.37,
-        "sh_shares_yi": 22.47,
-        "sz_shares_yi": 24.9,
-        "ratio_pct": 18.39,
-        "market_cap_yi": 1404.96,
-        "close_price": 29.66,
-        "net_shares_wan": -254.8,
-        "est_net_flow_yi": -0.756
-      },
       {
         "date": "2026-11-19",
         "total_shares_yi": 47.37,
@@ -1109,6 +1098,17 @@
         "close_price": 24.12,
         "net_shares_wan": 2743.18,
         "est_net_flow_yi": 6.617
+      },
+      {
+        "date": "2026-12-31",
+        "total_shares_yi": 48.47,
+        "sh_shares_yi": 24.56,
+        "sz_shares_yi": 23.92,
+        "ratio_pct": 18.82,
+        "market_cap_yi": 1188.56,
+        "close_price": 24.52,
+        "net_shares_wan": 0.0,
+        "est_net_flow_yi": 0.0
       }
     ]
   },
@@ -1119,17 +1119,17 @@
     "operating_cf_per_share": "-0.8393"
   },
   "heat": {
-    "score": 67,
+    "score": 68,
     "level": "warm",
     "label": "升温活跃",
     "components": {
       "news_heat": 95,
-      "volume_heat": 34,
+      "volume_heat": 35,
       "catalyst_heat": 64
     },
     "news_metrics": {
       "count_24h": 19,
-      "count_48h": 36,
+      "count_48h": 33,
       "count_7d": 60,
       "avg_daily_7d": 8.6
     },
@@ -1144,11 +1144,6 @@
     },
     "daily_buzz": [
       {
-        "date": "12-25",
-        "full_date": "2026-12-25",
-        "count": 0
-      },
-      {
         "date": "12-26",
         "full_date": "2026-12-26",
         "count": 0
@@ -1161,12 +1156,12 @@
       {
         "date": "12-28",
         "full_date": "2026-12-28",
-        "count": 5
+        "count": 1
       },
       {
         "date": "12-29",
         "full_date": "2026-12-29",
-        "count": 22
+        "count": 23
       },
       {
         "date": "12-30",
@@ -1177,55 +1172,60 @@
         "date": "12-31",
         "full_date": "2026-12-31",
         "count": 17
+      },
+      {
+        "date": "01-01",
+        "full_date": "2027-01-01",
+        "count": 3
       }
     ],
     "hot_keywords": [
       {
-        "keyword": "SU7",
-        "count": 7
+        "keyword": "小米汽车",
+        "count": 8
       },
       {
-        "keyword": "小米汽车",
-        "count": 6
+        "keyword": "SU7",
+        "count": 8
       },
       {
         "keyword": "雷军",
-        "count": 6
-      },
-      {
-        "keyword": "手机",
-        "count": 4
+        "count": 7
       },
       {
         "keyword": "中创新航",
-        "count": 3
-      },
-      {
-        "keyword": "港股",
-        "count": 3
-      },
-      {
-        "keyword": "大手买入",
-        "count": 2
-      },
-      {
-        "keyword": "销量",
-        "count": 2
-      },
-      {
-        "keyword": "增持",
-        "count": 2
-      },
-      {
-        "keyword": "芯片",
-        "count": 1
-      },
-      {
-        "keyword": "YU7",
-        "count": 1
+        "count": 4
       },
       {
         "keyword": "交付",
+        "count": 3
+      },
+      {
+        "keyword": "手机",
+        "count": 3
+      },
+      {
+        "keyword": "增持",
+        "count": 3
+      },
+      {
+        "keyword": "电池",
+        "count": 2
+      },
+      {
+        "keyword": "回购",
+        "count": 2
+      },
+      {
+        "keyword": "大手买入",
+        "count": 1
+      },
+      {
+        "keyword": "销量",
+        "count": 1
+      },
+      {
+        "keyword": "芯片",
         "count": 1
       }
     ],
@@ -1275,32 +1275,42 @@
         "action": "",
         "stance": "增持",
         "target_price_hkd": null,
-        "title": "《大行》花旗：中创新航(03931.HK)获小米(01810.HK)增持至约5.7% 强化战略电池供应商角色",
+        "title": "《大行》花旗：中创新航(03931.HK)获小米(01810.HK)增持至约5.7% 强化战略电池供应商角色财经新闻Financial News",
         "source": "AASTOCKS.com",
         "published_at": "2026-12-29 11:01",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdWJ4RVBidHZNbDZLanlHQlhJZVB1OW1neTBKcXE2ZVVKTWg2WWc2QmdoT3VlUS1IN1RTdVFuYUNuUHZRUDcyODhqcF9BaFNSdEZoTzNTR2tNNVI2QXluTnFZTlptZnRpUjd2VkhIU1gxeWpYekdpczY2X19NeEk5WHREZHc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWm9hYTI3RnJIaFZvVTdMczZXcGc4YnRtVEttaWRkdlBCMTFKdGZ2eUhfNU8xNlZLZHFTT2stNzhxUmlQRzlJUWFaMnowelVfcFZzVExhcHR1WlhjYTdWdkZfd1hOVUpaX1BBeEZCbjBOSXJmYjNqX29OT2dia1NlN1c0LXRzWlFPVnVReFdzdFZKeEJFdWc?oc=5"
+      },
+      {
+        "broker": "花旗",
+        "action": "",
+        "stance": "增持",
+        "target_price_hkd": null,
+        "title": "《大行》花旗：中創新航(03931.HK)獲小米(01810.HK)增持至約5.7% 強化戰略電池供應商角色",
+        "source": "AASTOCKS.com",
+        "published_at": "2026-12-29 11:01",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFJacGZ6RF9CT1lFbWJHdFcxaU41d2pXVzFWVEMtT3o4UzViYlUwZ0dHcmRjZ3pYal9melJfZDRlalZndnBac2E1b084TkZEWDdwajl5Z2RYTllSaV9adHdpaGxWaFdhWkZSSlNPRWNvUVBORmpXanFVYWRsNGc1UXEtTE02QnFheWJ3ckdmQUg5U1ZDTEtYbw?oc=5"
       }
     ],
     "category_counts": [
       {
         "id": "buyback_earnings",
         "label": "回购与财报",
-        "count": 15
+        "count": 13
       },
       {
         "id": "ev_auto",
         "label": "小米汽车",
-        "count": 17
+        "count": 22
       },
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 5
+        "count": 6
       },
       {
         "id": "phone_iot",
         "label": "手机与IoT",
-        "count": 9
+        "count": 7
       },
       {
         "id": "ai_chip",
@@ -1316,8 +1326,8 @@
     "summary_lines": [
       "最新收盘 24.52 港元（+1.66%），成交额 12.08 亿港元，当日跑赢恒生科技 1.57%。",
       "近 30 个交易日累计回购 11 次，共 2254.5 万股（约 5.74 亿港元），现价低于回购均价（25.48 港元）3.76%。",
-      "南向港股通合计持股 48.47 亿股（占总股本 18.82%），近 5 日估算净流向 +0.34 亿、近 20 日 +14.35 亿港元（北水温和流入）。",
-      "近 7 日收录高相关财经资讯 60 条，当前雷达热度 67/100（升温活跃），焦点集中在「SU7、小米汽车、雷军、手机」，舆情情绪偏暖。"
+      "南向港股通合计持股 48.47 亿股（占总股本 18.82%），近 5 日估算净流向 +0.80 亿、近 20 日 +6.46 亿港元（北水温和流入）。",
+      "近 7 日收录高相关财经资讯 60 条，当前雷达热度 68/100（升温活跃），焦点集中在「小米汽车、SU7、雷军、中创新航」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -1474,15 +1484,61 @@
   ],
   "news": [
     {
-      "id": "856236d4c17b",
-      "title": "小米总裁卢伟冰：2027年内存价格将继续上涨，面临的压力“史无前例”",
-      "url": "https://finance.eastmoney.com/a/202612313969397469.html",
+      "id": "a45bbb3c8a19",
+      "title": "小米汽车全年交付超42万台 年度限定色“薰衣草紫”已上线",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51QkVWUmt4Q3BlUmlRQXBoYlBVRVgxTVJHdUQzTjJRd29GVUhJVUxyQlV0cFl3S1JKSnZBT1kxaE9fSk13bjVBcmE2RzhkeDJvLWM0U1loNXU?oc=5",
+      "source": "驱动之家",
+      "feed_name": "Google News 业务/交付(简中)",
+      "lang": "zh-CN",
+      "published_at": "2027-01-01 08:14",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T08:14:00+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "c3d9ae2cf0a1",
+      "title": "雷军：2026年小米汽车全年交付量超43万台",
+      "url": "https://finance.eastmoney.com/a/202701013969807428.html",
       "source": "东方财富网",
       "feed_name": "东方财富港股核心资讯",
       "lang": "zh-CN",
-      "published_at": "2026-12-31 20:32",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T20:32:56+08:00",
+      "published_at": "2027-01-01 08:13",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T08:13:00+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "0e147403466b",
+      "title": "小米18到底卖爆了没：4小时超上代28小时，4天却仅90%？",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wQUkxMURQYlY0eWlLd0tEQ0dxQ2ZDS1IzVlM2ZlAxU0tybE1tYk94dHhnX2xxQnVlNlE2MklVVWVFXzJraElHZVlVc2k2ZFE?oc=5",
+      "source": "热点科技",
+      "feed_name": "Google News 业务/交付(简中)",
+      "lang": "zh-CN",
+      "published_at": "2027-01-01 05:37",
+      "published_date": "2027-01-01",
+      "published_iso": "2027-01-01T05:37:58+08:00",
       "categories": [
         {
           "id": "general",
@@ -1497,22 +1553,73 @@
       "sentiment_signals": []
     },
     {
-      "id": "81367b9ddcc3",
-      "title": "手机国补退场，华为、OPPO、小米等开启降价促销，部分旗舰机直降千元",
-      "url": "https://finance.eastmoney.com/a/202612313969345541.html",
-      "source": "东方财富网",
-      "feed_name": "东方财富港股核心资讯",
+      "id": "5f6564bd0cf5",
+      "title": "小米SU7薰衣草紫元旦开售，21.99万起配4D雷达",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lWWE2eXRJOVhTd1JQa0phVjJDVHBIQ2VTZWI5MTRzY181RC1DRzZIdW45c1JScTJRODNjZGZVQ05hNExrNFp6UkZBaDFIMFFPV0JKS1AwN3hJYjA?oc=5",
+      "source": "汽车之家",
+      "feed_name": "Google News 业务/交付(简中)",
       "lang": "zh-CN",
-      "published_at": "2026-12-31 19:08",
+      "published_at": "2026-12-31 23:28",
       "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T19:08:34+08:00",
+      "published_iso": "2026-12-31T23:28:42+08:00",
       "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "4d5753a36edb",
+      "title": "小直屏颜值新答案：OPPO Reno17对比小米15、vivo S30与iQOO Neo系列",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVdjZWp3Q0RfbkVNNzNvdHBLWm1DbGpIcTVucDE3THlkdU1oX2FkeHVKNWxoenhMcEpZRzl2QjZXU1dFU0hIRDFMODZZbldLWmQwMG1yN1RUQmVSLWJhaFdIcG5EX0NIZFVhRWMyVEtaak1PUDJhR2hPN1VPa0poZzhHZ0xTeW41X3ZUUk1XQ0tKc2tVMEhj?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "feed_name": "Google News 财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-31 23:21",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T23:21:23+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "00b3e1be65bc",
+      "title": "小米SU7二手25款能抄底吗？准新Ultra一年亏掉小20万的真相",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnFPalRrcHUwLThSM0hiLVY2aHhnTTRNN0R6bEo3Skk1NTluNnRibzBESHgtd09sOU41MXhGU1EzNGhzZmp6ODZDcVNwcVNtSjBHYmREOUVtMGluYnRrZXJGUWhzempXWU56R0czZVE4MV9mQ2RRN2JaWkNnbzNQUlFGRmtGQ1E0YUI3bkl5UmZ3QkRWQjdr?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "feed_name": "Google News 财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-31 21:51",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T21:51:21+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        },
         {
           "id": "phone_iot",
           "label": "手机与IoT"
         }
       ],
       "category_ids": [
+        "ev_auto",
         "phone_iot"
       ],
       "sentiment": "neutral",
@@ -1686,6 +1793,29 @@
       "sentiment_signals": []
     },
     {
+      "id": "363de30c254f",
+      "title": "小米(01810.HK)盧偉冰：產業共識新一年內存價格還會持續上漲",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkhld0xJYmNfVDVrSERNZ01uQ0R6cGdhZm9xOGlKenpIRmZPR2MzaHNhUEZ3VmJQUVM1NWY1MDRwSEs4OUZMZUdGVm5TbkRWUWRCbHdkWWhzZWpWeng4djl4Z3UxcjNMMWVxWjVxNHF4N1RCeExWNS00OFJHM21ZSFBCOEdyQkxtM3FoQUdGNlJ4UmVGUjNEd3hfQQ?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-31 11:21",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T11:21:00+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "9da23a38a877",
       "title": "小米2027新年文章：科技赢得的时间，最终应该还给生活",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jQ1NjU2EtWENHT0J4dm1CVWpSendmRWxZN3IxdldhTVhLdE1YaUMwc20xN0VPZXg2TkFHZEY4TWMyeUtXT2g0MTU5QUg?oc=5",
@@ -1755,6 +1885,29 @@
       "sentiment_signals": []
     },
     {
+      "id": "4a5860337876",
+      "title": "26.99万起的小米澎程N90：增程大七座怎么选",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UclRrdEpxbnpvRi1LeTRiQUhjMTlhVWMzYUl1OVFIeGZhZ05lME0weHh3VmhLREdYcHNxU3RKU0JNdDJOWEtkS1dNTElwbnJyYTdJUFpsNDRvd2c?oc=5",
+      "source": "汽车之家",
+      "feed_name": "Google News 业务/交付(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-31 09:08",
+      "published_date": "2026-12-31",
+      "published_iso": "2026-12-31T09:08:10+08:00",
+      "categories": [
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        }
+      ],
+      "category_ids": [
+        "ev_auto"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "5f4f2a133300",
       "title": "测评失误还是捏造事实？策划小米SU7 对撞案博主获刑|小米汽车|高若翔|有期徒刑_新浪新闻",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HTWlZRGtPVFZ3b08wbzRRWUhQd1JsLW5pV1ZoaTluS2NxYmJLS041V3lUc3pnRERWRlRkSUhBd2QyU1lrN1BwOW5CaFN2N0ZWSmhVa2NsZnZySzdYOXRjUm0zWQ?oc=5",
@@ -1778,52 +1931,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "9ea4ab645937",
-      "title": "盛华偶遇三台小米升顶版，才懂90 年代泡沫破裂后的露营车热潮|小米|露营车|销量_新浪新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ySzlCZUVCTS10SmFoMTAwV2IxZ0FFQXhYNFVDOHl4U005UWduY1pUWnNoRWh5MU1pWlBzZC1DdG03RWU4bmtTRjhkY3hPY3ZsZlo5TTlERHhNZzhKcXZodHViRQ?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 业务/交付(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-31 08:48",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T08:48:00+08:00",
-      "categories": [
-        {
-          "id": "phone_iot",
-          "label": "手机与IoT"
-        }
-      ],
-      "category_ids": [
-        "phone_iot"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "3122f51b74c4",
-      "title": "重奖李想441亿，但条件是市值超小米",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3RDMWIxeHJuNS1XLXdJSHFOTGFndng2eWNEVF82ZEo4Wmp5VWhNWDgzRE5nNHBUVU1pdWRtYjRmb2xWUTJtUEI3Wkkwb2tjcEdqVGlyNlU4SENvU0tzb3hmYk1jZG41M2xYeEdHbVhhTUFvTXk5WU9FSWszZ0JrVHE0OA?oc=5",
-      "source": "微博",
-      "feed_name": "Google News 财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-31 08:28",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T08:28:28+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "5284236de210",
       "title": "百万粉博主为流量拆车造假，二审获刑一年八个月|小米汽车|高若翔|损害商品声誉罪_新浪新闻",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5US1U4MXF4VFVpNThZemlBeG1NTk1JZ1AtRHBzSWNjbzRDeU8wZHhWOENJMnRaZGxWOWYtOUtlMDdzMTV6NDFDWGlaWGwyNlBVSGxmanNyak4wQlQ5YXFhTHpxbw?oc=5",
@@ -1841,29 +1948,6 @@
       ],
       "category_ids": [
         "ev_auto"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "d067407f3a50",
-      "title": "小米又出手！拟斥资3亿元入股中国中车旗下电驱企业",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX0lBekZyS2Jkbkd1d1ppUUcyTWtsbjI2NjAzSnJCMklKbzVzdkh0TzQwRFNReWNCWUtnQ012MDFDV0ZSQU0zWFdQZDR5LVN5bFhGMGdMdnk1d1JmZ21SNWNlSjM1TzZYVElQMldXSExCSEJHZ3Z3NGpVU3RZdmV3U0g4anNXd0dPME4xUE5xbW1CWFRQSHc?oc=5",
-      "source": "新浪网",
-      "feed_name": "Google News 研报/评级(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-31 04:48",
-      "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T04:48:00+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -1962,6 +2046,29 @@
       "sentiment_signals": []
     },
     {
+      "id": "855f3ee8d500",
+      "title": "李想签下万亿对赌，公司市值要干翻小米",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fQ2JlZFRodHFrOEo3RmdVZEF3cGR0U1dzZFpUa190S3A5eU5UQU4ydWpxdVZlVG54X00wY0tRU2NTN1JKMGlSYXRzQXBIZVZ6WG0yakMyb1pFMGtaQ2hpOA?oc=5",
+      "source": "电商派",
+      "feed_name": "Google News 业务/交付(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-30 18:03",
+      "published_date": "2026-12-30",
+      "published_iso": "2026-12-30T18:03:00+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
       "id": "d05f87d9888d",
       "title": "燃油车补贴取消利空小米汽车？这逻辑我真没看懂|小米|花旗|扫地机器人|燃油车|国补调整_新浪新闻",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PNGVTQXNKU1MzaGhESFkyYTF2RVNPZWo5VFhEVWxicVRLYndUZ3VPRHgwaVhRSEtYNUtOU3NfU1BzQnJaXy1ESzVqeTJiWkg2UzZ3NFhVYTdKWXFUMjRJWTBBdw?oc=5",
@@ -2018,9 +2125,9 @@
       "sentiment_signals": []
     },
     {
-      "id": "72093b735ad2",
-      "title": "小米(01810.HK)发布新一代通用机械人基座模型Xiaomi-Robotics-2",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EbHBVVkpLWVpZMkZzOWVnVzJJSk9sVlcwaE9TLUlLbW9OcU5YOFhwcHBSbHJLYWEtVHp2N0w0NUNNcWtrcWhlTW1kdzJ1S19uNzlnLUFVck4xNUdFZzVJQkhpSkluQnd4bU5xMXMydXU?oc=5",
+      "id": "d295894693ab",
+      "title": "小米(01810.HK)发布新一代通用机械人基座模型Xiaomi-Robotics-2财经新闻Financial News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0ExZjFMdjA0TUgzM1VSMnlMb0xrOUxsSnVkdFgxTV83MG5jRXhzSUNqUVBkYkRCRXBELW1ZN1RhcnVQZ1REOUppNUQ5TmY4THdndU91bHlNbHU4N0xRMm42ODFBSDdmR2x2OWh4eEVUOHIzdjNrdTFFb1ljcE80bWZjRDEzR3FYRDU4WmRlRjRRU3ZpNmc?oc=5",
       "source": "AASTOCKS.com",
       "feed_name": "Google News 研报/评级(简中)",
       "lang": "zh-CN",
@@ -2113,32 +2220,6 @@
       ]
     },
     {
-      "id": "4e0ce361a5e6",
-      "title": "小米集團－Ｗ(01810)出現大手買入39.1萬股，成交價$24.5，涉資957.95萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55bVoyWXlfYS1RYlNrT1JYVHlReFlnV0FRVmxEQ2NwdGxCeWctMXZlWUR6MHVUOUFheHR5NXVuRVc1dW81U1NiRVl1MV81VXdfRHJuQWlxUGNCaXk4YnZiREltVU5fTFVzaUlZeGtfSTl1RkE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-30 13:39",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T13:39:39+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入",
-        "大手买入"
-      ]
-    },
-    {
       "id": "80095e917117",
       "title": "小米股价上涨，但上行走势面临即时阻力",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcDJPQUdXbXlXbU5BbVlfMy1IZFFpaElwcHJZVHFsSEg0LTFRNjdXRUdDNVM2N3BueG45djRJOW1CM0J6NTN0SXdfMXQyTGhydkVCMHpfalZ3Nlp5Tk1SajV0ZHdrTzZVWG5PMndKTF9vNDFCTXhJeGhVU2VZMWx3M3dEcFNUNHJ4RFJLaA?oc=5",
@@ -2162,28 +2243,23 @@
       "sentiment_signals": []
     },
     {
-      "id": "46dce48fe370",
-      "title": "新款SU7 Ultra优化空气动力学 是真风道了？",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHRpN3hLcXJfT1pJREhmZlgzWHVPbHdMdm5LaWNhZGRlYnBOcm1NSW84S3FzanJaYmVwZ3pnUXNiNk5OUGNDdnlYRVhxN3QxWHY0ZmoyOXBxS0MxWTZmZkp1V2lvY1BsWnM2bDd5cjkxakJETmhERnAwWFE4bldPeVpMaw?oc=5",
-      "source": "微博",
-      "feed_name": "Google News 业务/交付(简中)",
+      "id": "4258340e2d1b",
+      "title": "小米股价横盘整理，动能疲弱限制上行空间",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVRhV2w1cWJrOW5kTV9vWGNmRnFiTlNmekdWYkdsSlFMWXNCT1AtNVBTZHlONmlhSDg0VEloZEtROW45TmRHOTNpaFUwcU96Q1BJTDByOEdhUFJsWFhQR19MUmFFdjByM3hLWUd0X041a3UtWUV6R3RzVzVjZGlhajhERlJ6dVFmYTZiOA?oc=5",
+      "source": "Traders Union",
+      "feed_name": "Google News 财经/回购(简中)",
       "lang": "zh-CN",
-      "published_at": "2026-12-30 10:06",
+      "published_at": "2026-12-30 10:35",
       "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T10:06:12+08:00",
+      "published_iso": "2026-12-30T10:35:35+08:00",
       "categories": [
         {
-          "id": "ev_auto",
-          "label": "小米汽车"
-        },
-        {
-          "id": "phone_iot",
-          "label": "手机与IoT"
+          "id": "buyback_earnings",
+          "label": "回购与财报"
         }
       ],
       "category_ids": [
-        "ev_auto",
-        "phone_iot"
+        "buyback_earnings"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -2221,7 +2297,7 @@
       "id": "e09268a47680",
       "title": "雷军发小米YU7GT涨价海报",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TV1FqVDhaZk02QjdWX1pmbEtQREpsRjBfdnUyV2VTSnNPSmZQTWNCc01VTVpwOE8yWDc0QU1UZ1ZBTThCWEZsNjh1S0Vhd2tmTl9zUUxWeG9WZzdHUlF0dDZfVElobk81dWlVRmFB?oc=5",
-      "source": "新浪网",
+      "source": "新浪财经",
       "feed_name": "Google News 财经/回购(简中)",
       "lang": "zh-CN",
       "published_at": "2026-12-30 08:29",
@@ -2453,15 +2529,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "e73a2c6fd99f",
+      "id": "4e9d455a0b4f",
       "title": "雷军为何认为手机市场比车市更难？",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oSF9xZFJDU3Q5aDRiN2tsWkJmVEpaUldSX2xUWHBlVEhIckQ2LXhiZk5Sa1UzbllCeEpXSW1LdGFSQ1JVaVdkUUkzREZtRmJzdVhtM3M2em1Ed1NHSEZWaW9PN29tdnNfTXFR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qaDRDeVZSRkdWMVNtZ3ZHa0VuNFBmd2FXZC1BNFJvMWNhdVZnRDlEcWpaUmlNTGhmUHVxTTBZeHlZUW1ldG1rYUl3RUtKZlFpaU5DVjJSaWZMWUE?oc=5",
       "source": "汽车之家",
       "feed_name": "Google News 业务/交付(简中)",
       "lang": "zh-CN",
-      "published_at": "2026-12-29 17:18",
+      "published_at": "2026-12-29 17:19",
       "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T17:18:27+08:00",
+      "published_iso": "2026-12-29T17:19:54+08:00",
       "categories": [
         {
           "id": "ev_auto",
@@ -2549,29 +2625,6 @@
       ],
       "category_ids": [
         "ev_auto"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "4258340e2d1b",
-      "title": "小米股价横盘整理，动能疲弱限制上行空间",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbVRhV2w1cWJrOW5kTV9vWGNmRnFiTlNmekdWYkdsSlFMWXNCT1AtNVBTZHlONmlhSDg0VEloZEtROW45TmRHOTNpaFUwcU96Q1BJTDByOEdhUFJsWFhQR19MUmFFdjByM3hLWUd0X041a3UtWUV6R3RzVzVjZGlhajhERlJ6dVFmYTZiOA?oc=5",
-      "source": "Traders Union",
-      "feed_name": "Google News 财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-29 12:53",
-      "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T12:53:46+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
       ],
       "sentiment": "neutral",
       "sentiment_label": "中性",
@@ -2670,12 +2723,47 @@
       "sentiment_signals": []
     },
     {
-      "id": "4844541c552f",
-      "title": "《大行》花旗：中创新航(03931.HK)获小米(01810.HK)增持至约5.7% 强化战略电池供应商角色",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdWJ4RVBidHZNbDZLanlHQlhJZVB1OW1neTBKcXE2ZVVKTWg2WWc2QmdoT3VlUS1IN1RTdVFuYUNuUHZRUDcyODhqcF9BaFNSdEZoTzNTR2tNNVI2QXluTnFZTlptZnRpUjd2VkhIU1gxeWpYekdpczY2X19NeEk5WHREZHc?oc=5",
+      "id": "c6a26620f9d6",
+      "title": "《大行》花旗：中创新航(03931.HK)获小米(01810.HK)增持至约5.7% 强化战略电池供应商角色财经新闻Financial News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWm9hYTI3RnJIaFZvVTdMczZXcGc4YnRtVEttaWRkdlBCMTFKdGZ2eUhfNU8xNlZLZHFTT2stNzhxUmlQRzlJUWFaMnowelVfcFZzVExhcHR1WlhjYTdWdkZfd1hOVUpaX1BBeEZCbjBOSXJmYjNqX29OT2dia1NlN1c0LXRzWlFPVnVReFdzdFZKeEJFdWc?oc=5",
       "source": "AASTOCKS.com",
       "feed_name": "Google News 研报/评级(简中)",
       "lang": "zh-CN",
+      "published_at": "2026-12-29 11:01",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T11:01:00+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        },
+        {
+          "id": "ev_auto",
+          "label": "小米汽车"
+        },
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings",
+        "ev_auto",
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "增持"
+      ]
+    },
+    {
+      "id": "2a6e16ab4a1f",
+      "title": "《大行》花旗：中創新航(03931.HK)獲小米(01810.HK)增持至約5.7% 強化戰略電池供應商角色",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFJacGZ6RF9CT1lFbWJHdFcxaU41d2pXVzFWVEMtT3o4UzViYlUwZ0dHcmRjZ3pYal9melJfZDRlalZndnBac2E1b084TkZEWDdwajl5Z2RYTllSaV9adHdpaGxWaFdhWkZSSlNPRWNvUVBORmpXanFVYWRsNGc1UXEtTE02QnFheWJ3ckdmQUg5U1ZDTEtYbw?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
       "published_at": "2026-12-29 11:01",
       "published_date": "2026-12-29",
       "published_iso": "2026-12-29T11:01:00+08:00",
@@ -2751,6 +2839,54 @@
       "sentiment_signals": []
     },
     {
+      "id": "e65ba1f8c08f",
+      "title": "卖方主导、股价受阻于阻力位下方，小米股价是否会继续区间震荡？",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEVROUdicHhaOVNmbU1BR1VtdUU5NFBuSXF3YXRXd2d5eWw5VkNiNm1pQlVVRzI1V1htQWJoUllQczZ1UGlXVUNfNkc4OTBiWjNGdXdDMGwzdHBSTEJPUXhZSFpGeHk1b0lYTjRXeVF5S0MyQllGY2J0ZWlmamtieTdVdDRHNXBScHlRMUMwT043WGc?oc=5",
+      "source": "Traders Union",
+      "feed_name": "Google News 财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 10:37",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T10:37:28+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "8b01d9e0a5de",
+      "title": "小米集团斥资6020万港元回购，龙头价值预期强化｜港股早参",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03NmR3dGlCNHJVbENIb3JucXlJdXEwc0p2WnBGME1nTkdjT3o3a08xajBjZ2h2ZVV1bjA3cU1FZm1yY092V0ZTQ1JIZEVNWmgwZlozaFB3?oc=5",
+      "source": "腾讯新闻",
+      "feed_name": "Google News 财经/回购(简中)",
+      "lang": "zh-CN",
+      "published_at": "2026-12-29 09:48",
+      "published_date": "2026-12-29",
+      "published_iso": "2026-12-29T09:48:28+08:00",
+      "categories": [
+        {
+          "id": "buyback_earnings",
+          "label": "回购与财报"
+        }
+      ],
+      "category_ids": [
+        "buyback_earnings"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "回购"
+      ]
+    },
+    {
       "id": "3424f312e1cb",
       "title": "小米(01810.HK)昨斥逾6,020万元回购251.82万股",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalBDTlRIQkhsajJ6Zzc4QlRmR1BLdVJRem0tdE1CQzhucVplWC1ob1JFQlZpZ09ickozNVUzQkJDM2h5UVZIZzJYLVltR25NUUt4bFJwV1V3aTU1UU96LU9lbjE4TUxGaS1feVQwVjlVZ19BeXp5VC1yeVVienFETkxBV1pEbjJqcGlXSHM0TDdQalhZQWVVbw?oc=5",
@@ -2799,29 +2935,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "17bf12a4f691",
-      "title": "港股公告精选｜福莱特拟约31亿元投建海外生产基地 时代电气子公司增资获小米入股",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZmFrNmNycFFSaGlZZjBCT2VIM3ZnZXAxRmdBYk1MRVAzazdRX0ROQVF5dG5JcXNra1pQWFZwVHRyT1BfZUVwa0RsLS1KREJGWFpDUGlva0JYdGx0WW9hbG9XaG1IR1VtOEJlZXZuZ01pem0tbkhjbml4cUZOSG1FNlBLSjdzX0hk?oc=5",
-      "source": "www.fsonline.com.cn",
-      "feed_name": "Google News 财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-29 01:29",
-      "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T01:29:40+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "b3936f292852",
       "title": "华为多屏协同和小米妙享哪个生态好用？实测延迟8ms对80ms，选错窗口接续就断档+FAQ",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrVDFLNVkzWjZackJsV0tqN3pEbzFfY3E3Zmd3VTRYREtTaExicU1ZdGNJZ0xvTDdJV0M5NThIMF9mXzRSeG9odkwwMGM0TnhhREJiLXg2OHpRdUFfSXZwdHRVNUpOQkVxcXc?oc=5",
@@ -2843,100 +2956,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "2b0a2a206a8e",
-      "title": "众筹价69元！小米智能插座4 Pro发布：自带彩屏 支持功率/电量统计",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdS1HSjNuSFRtLTlwQ1VsalREbkJ6Q0FOaWw3cjZEVjlmUWZic09ENU9KeXhZZVJfYU1sbXIteUZDaVVYaXFENWhjYkN0RmJmNkNpbjd1S1czZlRLSGM4ZHJGZjBDWklaSWVsMmdDMGhHa3FJTDFmUWFySTV4S2VVd3ZBa2FtUQ?oc=5",
-      "source": "新浪财经",
-      "feed_name": "Google News 财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 21:56",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T21:56:25+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "2ea1cd996006",
-      "title": "时代电气、小米智造拟共同向中车电驱增资11亿元丨港股公告精选",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYVhqYnBVRDJIZmE4UHhnX2xGTWF6NEh6cERVNVdoZlh2UmxxN3l0dGw3R0JsUDJaVXpVNEh6dWkzdG4zS1hJZ0c2a3FpWGdQd2RMNy1TekY1RjNvMUMtbmg0VFpiWXFqQjFRMGo5dlJIU0x4S2oyLVZQUDZfNHByVE5DNDZWVmFXTTRUcA?oc=5",
-      "source": "21财经",
-      "feed_name": "Google News 财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 21:51",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T21:51:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "df837c1acec7",
-      "title": "港股公告精選｜福萊特擬約31億元投建海外生產基地 時代電氣子公司增資獲小米入股",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXlhYnhRX2pRVUs3RzA3eTJPdzV4VnlPbDgzb3NCalE3ZHZYSEl5NlVuYmhaczkzY3FJUmt0OE5JV090Q01Nam5TRUxuYVVKWTMyVGNBVllBRDhkSC12MFA4OF9aeVJ4bEQ2cmNwdEZ3QWNWT252WWlhNDc1ZmNEdEFCMUk2ZHl5a3NjWU1aelhuWVUtNlBoTjlhOUQ5LWg1N0pJQkZsLWxzN2tycng4Rw?oc=5",
-      "source": "富途牛牛",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 21:31",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T21:31:10+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "0d9ca4005d77",
-      "title": "【百强透视】子公司获小米智造增资，时代电气（03898.HK）股价创逾三个月新高",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wNEJ5Yjh4UVN4bjNCVGRPMmVlWHB6Uzl4ZUxzcWV0NVVVS1ctMXNTYTZqdWNRU2paZk1GZkptMWpfWmxZdkhzNXBZZlNPYWNiMXVqcUVn?oc=5",
-      "source": "QQ News",
-      "feed_name": "Google News 财经/回购(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-28 19:54",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T19:54:13+08:00",
-      "categories": [
-        {
-          "id": "buyback_earnings",
-          "label": "回购与财报"
-        }
-      ],
-      "category_ids": [
-        "buyback_earnings"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "新高"
-      ]
     }
   ],
   "feed_statuses": [
@@ -2948,27 +2967,27 @@
     {
       "name": "Google News 财经/回购(简中)",
       "status": "ok",
-      "fetched": 50
+      "fetched": 52
     },
     {
       "name": "Google News 研报/评级(简中)",
       "status": "ok",
-      "fetched": 31
+      "fetched": 35
     },
     {
       "name": "Google News 业务/交付(简中)",
       "status": "ok",
-      "fetched": 52
+      "fetched": 55
     },
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 31
+      "fetched": 34
     },
     {
       "name": "Google News 国际(EN)",
       "status": "ok",
-      "fetched": 9
+      "fetched": 11
     },
     {
       "name": "36氪",
@@ -2982,38 +3001,39 @@
     "status": "ready",
     "provider": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-31 20:37 HKT",
-    "headline": "小米发布机器人基座模型并拟入股电驱企业，高管提示内存价格上涨压力",
-    "stance": "中性观察",
+    "generated_at": "2027-01-01 08:56 HKT",
+    "headline": "小米汽车全年交付超42万台，具身智能模型发布",
+    "stance": "偏多催化",
     "top_events": [
       {
-        "title": "小米发布新一代具身智能机器人基座模型 Xiaomi-Robotics-2",
+        "title": "小米汽车全年交付量超42万台并发布限定色",
         "impact": "基本面",
-        "summary": "小米发布新一代通用机器人基座模型 Xiaomi-Robotics-2，雷军宣布近期将全面开源，主打真实场景开箱即用。"
+        "summary": "雷军宣布2026年小米汽车全年交付量超43万台（另一口径超42万台），SU7薰衣草紫等新配置元旦开售。"
       },
       {
-        "title": "高管提示内存价格上涨压力与手机国补退场背景下的促销",
-        "impact": "风险偏高",
-        "summary": "卢伟冰表示2027年内存价格将继续上涨且压力史无前例；同时面对手机国补退场，行业开启降价促销。"
+        "title": "发布新一代通用机器人基座模型Xiaomi-Robotics-2",
+        "impact": "基本面",
+        "summary": "小米推出新一代具身模型，支持200个开箱即用任务，雷军称近期将进行全面开源。"
       },
       {
-        "title": "南向资金持续流入及近期资本运作动态",
+        "title": "南向资金温和流入且持续推进股份回购",
         "impact": "资金催化",
-        "summary": "近20日南向港股通净流入14.35亿港元，且小米近期拟斥资3亿元入股中国中车旗下电驱企业。"
+        "summary": "近20日南向港股通净流向6.46亿港元，持股占比18.82%；近30交易日回购11次共计2254.52万股。"
       }
     ],
     "bull_points": [
-      "南向港股通近20日净流入14.35亿港元，近期伴有股份回购支撑",
-      "发布新一代机器人基座模型Xiaomi-Robotics-2并计划全面开源",
-      "拟投资中国中车旗下电驱企业，拓展核心产业链布局"
+      "汽车业务全年交付超42万台，产品矩阵持续丰富",
+      "具身智能模型Xiaomi-Robotics-2近期将全面开源",
+      "南向资金持股比例稳定，公司维持例行股份回购"
     ],
     "risk_points": [
-      "高管指出2027年内存价格将持续上涨，行业面临成本压力",
-      "手机国补退场背景下，旗舰机面临降价促销的竞争压力"
+      "高管提及新一年内存价格存在持续上涨压力",
+      "手机与汽车终端市场竞争激烈，面临舆情分歧"
     ]
   },
   "alerts_detected": [],
   "available_dates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",

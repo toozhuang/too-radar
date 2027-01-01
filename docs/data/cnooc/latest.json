@@ -7,9 +7,9 @@
     "subtitle": "0883.HK 港股行情 · 国际油价与产量 · 高股息派息 · 披露易公告与北水",
     "accent": "#0d9488"
   },
-  "updated_at": "2026-12-31 20:37 HKT",
-  "updated_iso": "2026-12-31T20:37:33.959982+08:00",
-  "date": "2026-12-31",
+  "updated_at": "2027-01-01 08:56 HKT",
+  "updated_iso": "2027-01-01T08:56:56.160896+08:00",
+  "date": "2027-01-01",
   "market": {
     "display_symbol": "0883.HK",
     "currency": "HKD",
@@ -432,44 +432,33 @@
     ]
   },
   "southbound": {
-    "latest_date": "2026-12-30",
+    "latest_date": "2026-12-31",
     "total_shares_yi": 105.83,
     "sh_shares_yi": 74.37,
     "sz_shares_yi": 31.46,
     "ratio_pct": 22.25,
-    "market_cap_yi": 2374.83,
-    "trend_label": "北水持续减仓",
-    "trend_key": "outflow_strong",
+    "market_cap_yi": 2353.66,
+    "trend_label": "北水温和流出",
+    "trend_key": "outflow",
     "flow_1d": {
       "days": 1,
-      "net_shares_wan": 1213.37,
-      "est_net_flow_yi": 2.72,
-      "ratio_delta_pct": 0.02
+      "net_shares_wan": 0.0,
+      "est_net_flow_yi": 0.0,
+      "ratio_delta_pct": 0.0
     },
     "flow_5d": {
       "days": 5,
-      "net_shares_wan": -4139.92,
-      "est_net_flow_yi": -9.1,
-      "ratio_delta_pct": -0.09
+      "net_shares_wan": -2476.12,
+      "est_net_flow_yi": -5.43,
+      "ratio_delta_pct": -0.06
     },
     "flow_20d": {
       "days": 20,
-      "net_shares_wan": -2856.37,
-      "est_net_flow_yi": -6.35,
-      "ratio_delta_pct": -0.07
+      "net_shares_wan": -2105.72,
+      "est_net_flow_yi": -4.75,
+      "ratio_delta_pct": -0.05
     },
     "history": [
-      {
-        "date": "2026-11-18",
-        "total_shares_yi": 106.74,
-        "sh_shares_yi": 73.86,
-        "sz_shares_yi": 32.89,
-        "ratio_pct": 22.44,
-        "market_cap_yi": 2378.21,
-        "close_price": 22.28,
-        "net_shares_wan": 759.3,
-        "est_net_flow_yi": 1.692
-      },
       {
         "date": "2026-11-19",
         "total_shares_yi": 106.76,
@@ -788,6 +777,17 @@
         "close_price": 22.44,
         "net_shares_wan": 1213.37,
         "est_net_flow_yi": 2.723
+      },
+      {
+        "date": "2026-12-31",
+        "total_shares_yi": 105.83,
+        "sh_shares_yi": 74.37,
+        "sz_shares_yi": 31.46,
+        "ratio_pct": 22.25,
+        "market_cap_yi": 2353.66,
+        "close_price": 22.24,
+        "net_shares_wan": 0.0,
+        "est_net_flow_yi": 0.0
       }
     ]
   },
@@ -802,31 +802,26 @@
     "level": "normal",
     "label": "常规关注",
     "components": {
-      "news_heat": 47,
-      "volume_heat": 56,
+      "news_heat": 52,
+      "volume_heat": 50,
       "catalyst_heat": 14
     },
     "news_metrics": {
       "count_24h": 3,
       "count_48h": 15,
-      "count_7d": 39,
-      "avg_daily_7d": 5.6
+      "count_7d": 32,
+      "avg_daily_7d": 4.6
     },
     "sentiment": {
-      "positive": 13,
-      "neutral": 25,
+      "positive": 8,
+      "neutral": 23,
       "negative": 1,
-      "total": 39,
-      "positive_pct": 33.3,
-      "negative_pct": 2.6,
+      "total": 32,
+      "positive_pct": 25.0,
+      "negative_pct": 3.1,
       "bias_label": "偏暖"
     },
     "daily_buzz": [
-      {
-        "date": "12-25",
-        "full_date": "2026-12-25",
-        "count": 0
-      },
       {
         "date": "12-26",
         "full_date": "2026-12-26",
@@ -840,12 +835,12 @@
       {
         "date": "12-28",
         "full_date": "2026-12-28",
-        "count": 10
+        "count": 6
       },
       {
         "date": "12-29",
         "full_date": "2026-12-29",
-        "count": 6
+        "count": 3
       },
       {
         "date": "12-30",
@@ -856,6 +851,11 @@
         "date": "12-31",
         "full_date": "2026-12-31",
         "count": 3
+      },
+      {
+        "date": "01-01",
+        "full_date": "2027-01-01",
+        "count": 0
       }
     ],
     "hot_keywords": [
@@ -884,18 +884,18 @@
       {
         "id": "analyst_rating",
         "label": "大行研报",
-        "count": 12
+        "count": 7
       },
       {
         "id": "general",
         "label": "其他动态",
-        "count": 25
+        "count": 23
       }
     ],
     "summary_lines": [
       "最新收盘 22.24 港元（-0.89%），成交额 9.56 亿港元，当日跑输恒生科技 0.98%。",
-      "南向港股通合计持股 105.83 亿股（占总股本 22.25%），近 5 日估算净流向 -9.10 亿、近 20 日 -6.35 亿港元（北水持续减仓）。",
-      "近 7 日收录高相关财经资讯 39 条，当前雷达热度 44/100（常规关注），焦点集中在「油田」，舆情情绪偏暖。"
+      "南向港股通合计持股 105.83 亿股（占总股本 22.25%），近 5 日估算净流向 -5.43 亿、近 20 日 -4.75 亿港元（北水温和流出）。",
+      "近 7 日收录高相关财经资讯 32 条，当前雷达热度 44/100（常规关注），焦点集中在「油田」，舆情情绪偏暖。"
     ]
   },
   "filings": [
@@ -991,9 +991,9 @@
       "source": "AASTOCKS.com",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
-      "published_at": "2026-12-31 11:04",
+      "published_at": "2026-12-31 13:05",
       "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T11:04:16+08:00",
+      "published_iso": "2026-12-31T13:05:59+08:00",
       "categories": [
         {
           "id": "general",
@@ -1014,9 +1014,9 @@
       "source": "AASTOCKS.com",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
-      "published_at": "2026-12-31 10:44",
+      "published_at": "2026-12-31 12:45",
       "published_date": "2026-12-31",
-      "published_iso": "2026-12-31T10:44:11+08:00",
+      "published_iso": "2026-12-31T12:45:40+08:00",
       "categories": [
         {
           "id": "general",
@@ -1056,6 +1056,56 @@
       ]
     },
     {
+      "id": "47ff2221c95f",
+      "title": "中國海洋石油(00883)出現大手買入23.2萬股，成交價$22.38，涉資519.216萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GRGF5ZTFqaEVDZWVLdHNzU0I5M20tUGJfQTBWWXI2TmdzVko5TE9QU1ItbW1qMlpFZTlULUVKRnBxMEZfenpBdnhQaDVaX085dlhOTkZCd0ZLaGNqQVZtTzF2SUZ6bGNfbS0zcTBzZ1RublE?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-30 19:05",
+      "published_date": "2026-12-30",
+      "published_iso": "2026-12-30T19:05:34+08:00",
+      "categories": [
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
+      "id": "0d60387affbc",
+      "title": "中國海洋石油(00883)出現大手買入24萬股，成交價$22.4，涉資537.6萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DRHF6SXJSbWk5Q1gtYUVtbWVYdVpvZk5raFkxTWNEai12dWU4YklWcnN2cklqdExCb3hDdmFNWWtnYTNTMDA0Qk9wMWZESHB3eU1COEY1dEIxS2VaY0NoZWlMYkI5ZXdRY0UzM1I0ajU4QjQ?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-30 19:05",
+      "published_date": "2026-12-30",
+      "published_iso": "2026-12-30T19:05:32+08:00",
+      "categories": [
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
+    },
+    {
       "id": "f633941a20c2",
       "title": "【恒指夜期+北水】北水周三吸資18億主力掃內銀股、沽MINIMAX中海油恒指夜期跌43點（不斷更新）",
       "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxPSllpRmZ1YUlzVUl0SjR3OERKc1Z1cGRtRlh3MFNoXzhzWEMyb0VNcVFYWXdlb3AtQTFlTjV5Z0hKOGxBVGh2SlFnWjBIZjlCemwtbk42T3JFNlpIM1RWQ2dZQWQ4LVBqbVVTVFd3Zm80Z3RsMzFTd1BDemZsSXpVckFBazhHVmdCc1JyVDA2YVhUMWh6bklRZlVCSG9QSjJIUmFrcVN6ay1uem5ZNHNIdHhPXzZjdHBGbkhCb3NtYlNwYzFFR3RzaVdFQ0RERl9WZVVBanNFU1loeVVwSDBGZkxWQ0doRExrTktXbHRPRGF5OTNObV9PNGZvckxzeUc2VExRSXdaQWllREc1enV6c0pYOTVORUVCcTVwNGNkLVRGQzRaWlhQU2pLdjd0azN3dm53NW42akRjaWVHVWd6RG1QcFBqYTQ1RGE4Yno5OFNDeU0zRVQyM29rRlMyLVgwWXljZEVka183VEEwS1lSS2hqcGRhVURnWHhEcFBDaUVzWnQxZGhTLWRMWXhTQU10MVdjNmF0YmRCMmcxRXVjQ2xhRTFnT2Z4OUhOMTg4YlZydjFnWHJUajJTMjhyWHl3akwtaWFweXpEcVdHODdFN2tmWUp4cjR2TDFqelBBLUowOWlzVDVub0FuUEZ5QTN1TnNwTHB3V2F1WkJaMzB1Y0F1MFFVSWtzYU5USUtPdEtQMUNLbDVYWElQY2JyMkp6UUE1aVV1cklOdGM5R0J3elFSU1kxSDA3b1BxNTRkQ2U?oc=5",
@@ -1065,6 +1115,52 @@
       "published_at": "2026-12-30 18:25",
       "published_date": "2026-12-30",
       "published_iso": "2026-12-30T18:25:48+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "cdf043b7b21d",
+      "title": "中國海洋石油(00883)出現大手賣出31.1萬股，成交價$22.36，涉資695.396萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LaU44cXJfS1Z2Q1lXZS1Rc0NlSWVnbzRwa0NSTHpRRXBqdTliTjZJbHdhWVFZVTAxOEJndnlaOHRNZFlydjVEQnVZSExtem11QlNuaTEzT05aMUVEbUJ2eWNsVDVRQWdJNWFKV1ZrYWdvdzA?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-30 18:15",
+      "published_date": "2026-12-30",
+      "published_iso": "2026-12-30T18:15:44+08:00",
+      "categories": [
+        {
+          "id": "general",
+          "label": "其他动态"
+        }
+      ],
+      "category_ids": [
+        "general"
+      ],
+      "sentiment": "neutral",
+      "sentiment_label": "中性",
+      "sentiment_signals": []
+    },
+    {
+      "id": "ef307e9f1566",
+      "title": "中國海洋石油(00883)出現大手賣出67.8萬股，成交價$22.44，涉資1.521千萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oRWloNHZzbVRHZGZPZWM1NWotbGlMdVBoSHMyWnZfY1lXTkxpUGdiM3lwUmQzbkxTeExuQTE2dTBLTkJQQjBlRTJDR1M2T1hhSWdQT0haS2s4WDU1X1hkUzk4N25RU3lMQmtOUDNWdGVFMEU?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-30 18:15",
+      "published_date": "2026-12-30",
+      "published_iso": "2026-12-30T18:15:42+08:00",
       "categories": [
         {
           "id": "general",
@@ -1125,29 +1221,6 @@
       "sentiment_signals": []
     },
     {
-      "id": "08d985431460",
-      "title": "中国海洋石油(00883)出现大手卖出31.1万股，成交价$22.36，涉资695.396万",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EX25iM3ZRY1VQZmtrQUhpNDYzUWQ3WFZKUkdzYjhfZmlmRHN4N2hkdEZNcDhsZFVhb09LaDZUd3R5bW5wb2Z6bnd0R0Yxd25CWkxnTnQ0T01hZlNLUWNLaXFvYkcwRnEwVGlwLWJGTnFwYUk?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 中海油油田/产量/油价(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-30 14:19",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T14:19:00+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
       "id": "3203018779e7",
       "title": "中国海洋石油(00883)出现大手卖出27.3万股，成交价$22.36，涉资610.428万",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05YkhCWVp1LVg3QXRwZE9aUUNoREh1dnJsenh5dGJINnVBT25xWGZGOEFfdmlRWGlaWFNiT0JRc1pfUDVDM2E1dFlWN1lrOVpkRnlSWFlTQkdRTXVMSTRvY1Nta2JBakNaZE90ZzlzUW5vN2s?oc=5",
@@ -1169,6 +1242,31 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
+    },
+    {
+      "id": "b76355bcdd5a",
+      "title": "中國海洋石油(00883)出現大手買入70.9萬股，成交價$22.36，涉資1.585千萬",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzQjVmYS1naHlVRFFVX2J3MS1NMnEtcTdLdmdDNWw2UTQ5VWxmRlg4eXJvWXV6dURIMkpPLWhSWkNDbUltTTJ4ZENpc1U1TXYtWktLdnN5ZDk1OFBId0lZcHdYaC1BV0ltX1hnMExWZER4Xzg?oc=5",
+      "source": "AASTOCKS.com",
+      "feed_name": "Google News 港股(繁中)",
+      "lang": "zh-HK",
+      "published_at": "2026-12-30 13:54",
+      "published_date": "2026-12-30",
+      "published_iso": "2026-12-30T13:54:29+08:00",
+      "categories": [
+        {
+          "id": "analyst_rating",
+          "label": "大行研报"
+        }
+      ],
+      "category_ids": [
+        "analyst_rating"
+      ],
+      "sentiment": "positive",
+      "sentiment_label": "偏利好",
+      "sentiment_signals": [
+        "买入"
+      ]
     },
     {
       "id": "4e4e18991b48",
@@ -1194,115 +1292,15 @@
       "sentiment_signals": []
     },
     {
-      "id": "83a0a263c290",
-      "title": "中国海洋石油(00883)出现大手买入25.8万股，成交价$22.38，涉资577.404万",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DekcxUnBKdXZiTE96U09RdzBFV0hSeXh0Unk1VHRpZy1EdWNHZkZZM0FnMk5vbVhzU2NHdVp0TzNCV2E5X1p1c1BlU2lDS3ZwRTlqcEJaelRZeUppNlJtaEc1VGY5LVl6aG5uYWVyV1JHNkU?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 中海油财经/派息(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-30 13:40",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T13:40:24+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
       "id": "19dcce445460",
       "title": "中國海洋石油(00883)出現大手買入43.1萬股，成交價$22.38，涉資964.578萬",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PNU1uRXVLRmtNZ0s3YldoTWJldVR6R0l3eDlObC1SY3RwZS1MQ1ZVOVZTd0ZoUHpjQWt1V2FpbUZLVjF2ajQ4QU9oSktJcDUxNUZ1U0dwLVdHYkQ3NWVPN1BmeVl5d2tMOGZhcW85c254aXc?oc=5",
       "source": "AASTOCKS.com",
       "feed_name": "Google News 港股(繁中)",
       "lang": "zh-HK",
-      "published_at": "2026-12-30 13:28",
+      "published_at": "2026-12-30 13:26",
       "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T13:28:56+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "b93987cd7304",
-      "title": "中国海洋石油(00883)出现大手买入70.9万股，成交价$22.36，涉资1.585千万",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeHp0SVZGZ0NWMTN6LVg3TVpxQ2pPcXpnNFdLb1UtM3hSLUE4cWtFcVpYOWlqQ1dWaUV1Mnp2VUowXzQ3MUVsZEhzdl9GeTg4NEtOZ1YwYThnd3BlZTZjd1AtMHNyN1RRRDRncDFXc1VzZFE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 中海油财经/派息(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-30 11:54",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T11:54:22+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "239ac16618c2",
-      "title": "中国海洋石油(00883)出现大手买入26.7万股，成交价$22.42，涉资598.614万",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TVkJUblc1YWVYZUVLWEJaQmQwVk55VDJQY0JxSTBaOV8weUVzcXh4QnlNT3laaTU1OEQtMncyR2FpZldoeTRtSTNhZF9RZ0kzS3lGSXgtTndORGJ1a2FQX3NIOHd4d25Sem5MNWlwZGx4WDA?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 中海油财经/派息(简中)",
-      "lang": "zh-CN",
-      "published_at": "2026-12-30 11:40",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T11:40:22+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "47ff2221c95f",
-      "title": "中國海洋石油(00883)出現大手買入23.2萬股，成交價$22.38，涉資519.216萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GRGF5ZTFqaEVDZWVLdHNzU0I5M20tUGJfQTBWWXI2TmdzVko5TE9QU1ItbW1qMlpFZTlULUVKRnBxMEZfenpBdnhQaDVaX085dlhOTkZCd0ZLaGNqQVZtTzF2SUZ6bGNfbS0zcTBzZ1RublE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-30 11:05",
-      "published_date": "2026-12-30",
-      "published_iso": "2026-12-30T11:05:29+08:00",
+      "published_iso": "2026-12-30T13:26:15+08:00",
       "categories": [
         {
           "id": "analyst_rating",
@@ -1340,81 +1338,6 @@
       "sentiment": "neutral",
       "sentiment_label": "中性",
       "sentiment_signals": []
-    },
-    {
-      "id": "f6dd59cfe13f",
-      "title": "中國海洋石油(00883)出現大手買入28.3萬股，成交價$22.12，涉資625.996萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFWTBwcmNJS0RvNmtmWS1UdUpmOTFKay1Ud1hHUkFMLVg4bUh5T2hkQ1FsaWx1LW51SHRBQWlmVnNKTXpBOXVDNUxWXzRFajF1SHlDNXBMdTg4M1hRZ1BVcnh2UXAxNzhvX1c5N0FlQmFoMUE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-29 16:10",
-      "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T16:10:25+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "80333fa95e57",
-      "title": "中國海洋石油(00883)出現大手買入36萬股，成交價$22.12，涉資796.32萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wY21pX3pzN3hsMmZTWTdnZ0hNMVlsbFl0dXZqSDk4QkQ4cUc2OGNPNklCeE1NX3hTa1FkbktkaERyZEVmODg2N0NjaHluYnZzb19mTnh2dkJyMUNkODBhdW1WMkRWVnpNM0wxYUU3RGdhUG8?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-29 14:04",
-      "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T14:04:19+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "5020a23e6fe6",
-      "title": "中國海洋石油(00883)出現大手買入35.3萬股，成交價$22.06，涉資778.718萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Yd2tXdENYSDZhbGhfR2FLQzZlNGZ1ZGFZM3NuaFBtQmZBb1d0Ujd5blVyNmdZeVQzTHhLdFkxNTBMSEZMZ29xRkM4eDVYWWRnN3FobEhQLUdqTjliRll4QldkaWk0RTZLY1FMZUdSWk12ZmM?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-29 13:52",
-      "published_date": "2026-12-29",
-      "published_iso": "2026-12-29T13:52:34+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
     },
     {
       "id": "5ee8856f09de",
@@ -1545,100 +1468,6 @@
       "published_at": "2026-12-28 18:46",
       "published_date": "2026-12-28",
       "published_iso": "2026-12-28T18:46:21+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "33d0e4122042",
-      "title": "中國海洋石油(00883)出現大手買入31萬股，成交價$22.02，涉資682.62萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxdGZvdGo4Q29NNUlZTUVDQkotNEpaZ1lIMWlTTXZYMlBPZlNSN2tKclY3bS15XzNzOU9IdDVENVBhRFM1MkJpSi1EQTBJeEJ5VzVJcFpXMGROZzJVZ2tHUUZud3h3VmtKODZMUURLT1B5dG8?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 18:12",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T18:12:03+08:00",
-      "categories": [
-        {
-          "id": "analyst_rating",
-          "label": "大行研报"
-        }
-      ],
-      "category_ids": [
-        "analyst_rating"
-      ],
-      "sentiment": "positive",
-      "sentiment_label": "偏利好",
-      "sentiment_signals": [
-        "买入"
-      ]
-    },
-    {
-      "id": "657bd2a1aa64",
-      "title": "中國海洋石油(00883)出現大手賣出25.1萬股，成交價$21.98，涉資551.698萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XMkZrOHVjX0tEOE9SYzRxXzlGY3pibjZ3UC1xeVhXclhIbGxNTkJNZG5RZEY2Nk1zTkxpQUZtazVISmJsR3RvX0hremtOV0NCNm5PWm80N1pzSjVnMEpJeExuVXRDU29zQ2VEUWtCWW5ybVE?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 17:57",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T17:57:11+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "3b36b0aa68c7",
-      "title": "中國海洋石油(00883)出現大手賣出31.1萬股，成交價$22.0，涉資684.2萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tLTZEbl9OTnZRVFpJdXpoM1k3Y1VwUTdlOV9fWGE5emdUWUN6WUVMb09yWWdDQ2w3YzR2SDdjMkgxOGZVblBLQTBYV2F2bG80UzR6WWJVRmdUQWVKZVRoMXlkVTkzZ1c4RGYzUlRVRENBWUU?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:31",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:31:59+08:00",
-      "categories": [
-        {
-          "id": "general",
-          "label": "其他动态"
-        }
-      ],
-      "category_ids": [
-        "general"
-      ],
-      "sentiment": "neutral",
-      "sentiment_label": "中性",
-      "sentiment_signals": []
-    },
-    {
-      "id": "b22c55868acd",
-      "title": "中國海洋石油(00883)出現大手賣出27.7萬股，成交價$22.0，涉資609.4萬",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EOHVtUXFOUlVqMnF6R1Zac2lla09ma1VhNGNKZnBxNzdaczZYaW9IRkN6eG1saEtJNUxBUXRyc1d0Tlo5SUZOMWhQOHBqYmJQZkpQZW9aNE8tckNHYTZmUE1wY0ZYQl9DU0JqcEx6M0gxeDA?oc=5",
-      "source": "AASTOCKS.com",
-      "feed_name": "Google News 港股(繁中)",
-      "lang": "zh-HK",
-      "published_at": "2026-12-28 13:22",
-      "published_date": "2026-12-28",
-      "published_iso": "2026-12-28T13:22:01+08:00",
       "categories": [
         {
           "id": "general",
@@ -1896,60 +1725,63 @@
     {
       "name": "Google News 中海油财经/派息(简中)",
       "status": "ok",
-      "fetched": 19
+      "fetched": 18
     },
     {
       "name": "Google News 中海油油田/产量/油价(简中)",
       "status": "ok",
-      "fetched": 39
+      "fetched": 40
     },
     {
       "name": "Google News 港股(繁中)",
       "status": "ok",
-      "fetched": 42
+      "fetched": 48
     },
     {
       "name": "Google News 国际(EN)",
       "status": "ok",
-      "fetched": 12
+      "fetched": 14
     }
   ],
   "warnings": [],
   "ai_brief": {
     "status": "ready",
-    "provider": "gemini",
-    "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-31 20:37 HKT",
-    "headline": "中海油股价震荡收跌，实际控制人增持完成，北水流向现分歧",
+    "provider": "openai_compat",
+    "model": "deepseek-chat",
+    "generated_at": "2027-01-01 08:56 HKT",
+    "headline": "实控人增持完成叠加高息防御属性，北水温和流出需观察",
     "stance": "中性观察",
     "top_events": [
       {
-        "title": "实际控制人完成增持与高层人事变动",
+        "title": "实控人完成增持公司股份",
         "impact": "基本面",
-        "summary": "北京市金杜律師事務所出具法律意見書，確認實際控制人已完成增持公司股份，同期披露了第九次董事會決議及趙春銘獲任高級副總裁。"
+        "summary": "2026年12月11日公告实控人完成增持，并披露金杜律所法律意见书，属官方确认的股东行为。"
       },
       {
-        "title": "南向资金与机构盘面资金流向呈现分歧",
+        "title": "北水近期对中海油呈净流出",
         "impact": "资金催化",
-        "summary": "南向港股通持股105.83亿股（占比22.25%），近5日净流向-9.1亿、近20日-6.35亿港元，近期盘面伴有大手买卖盘及行业沽空动态。"
+        "summary": "南向持股105.83亿股占比22.25%，近5日净流出5.43亿、近20日净流出4.75亿港元，多篇报道显示北水阶段性减持。"
       },
       {
-        "title": "地缘政治与宏观舆情牵动板块表现",
+        "title": "大手成交与沽空数据密集披露",
         "impact": "短期噪音",
-        "summary": "市场关注美军突袭古巴等地缘危机点，相关财经舆情探讨收息股在市况中的表现，行业相关标的资金流向有所波动。"
+        "summary": "12月30日至31日多笔大手买卖，12月29日沽空金额居石油天然气行业前三，属交易层面信息。"
       }
     ],
     "bull_points": [
-      "实际控制人已正式完成增持公司股份",
-      "作为传统高息收息标的在震荡市况中具配置韧性"
+      "实控人完成增持，官方公告确认股东行为",
+      "PE(TTM)7.82，媒体提及高息防御属性",
+      "南向持股占比22.25%，长期资金基础仍在"
     ],
     "risk_points": [
-      "北向/南向近期呈现持续减仓态势，近5日净流向为负",
-      "盘面大额买卖交投活跃，短期股价伴随行业沽空数据波动"
+      "北水近5日净流出5.43亿、近20日净流出4.75亿港元",
+      "沽空金额居石油天然气行业前三，短期分歧存在",
+      "大手卖出报道密集，成交价围绕22.24港元"
     ]
   },
   "alerts_detected": [],
   "available_dates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",

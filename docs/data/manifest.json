@@ -7,8 +7,8 @@
     "repo": "toozhuang/too-radar",
     "disclaimer": "本页面仅用于个人公开信息聚合与热度整理，所有行情、公告与资讯均来自公开来源，不构成任何投资建议。"
   },
-  "updated_at": "2026-12-31 20:37 HKT",
-  "updated_iso": "2026-12-31T20:37:33.959982+08:00",
+  "updated_at": "2027-01-01 08:56 HKT",
+  "updated_iso": "2027-01-01T08:56:56.160896+08:00",
   "benchmarks": [
     {
       "display_symbol": "HSI",
@@ -29,7 +29,7 @@
     "configured_channels": [
       "ntfy"
     ],
-    "last_kind": "evening",
+    "last_kind": "morning",
     "sent_channels": [
       "ntfy"
     ]
@@ -55,20 +55,20 @@
       "buybacks_30d_yi": 5.74,
       "buybacks_vs_price_pct": -3.76,
       "southbound_ratio_pct": 18.82,
-      "southbound_5d_yi": 0.34,
+      "southbound_5d_yi": 0.8,
       "southbound_trend": "北水温和流入",
-      "heat_score": 67,
+      "heat_score": 68,
       "heat_label": "升温活跃",
       "heat_level": "warm",
       "hot_keywords": [
-        "SU7",
         "小米汽车",
+        "SU7",
         "雷军",
-        "手机"
+        "中创新航"
       ],
       "ai_status": "ready",
-      "ai_headline": "小米发布机器人基座模型并拟入股电驱企业，高管提示内存价格上涨压力",
-      "ai_stance": "中性观察",
+      "ai_headline": "小米汽车全年交付超42万台，具身智能模型发布",
+      "ai_stance": "偏多催化",
       "latest_filing": {
         "date": "2026-12-28",
         "title": "翌日披露報表",
@@ -76,8 +76,9 @@
       },
       "alerts_count": 0,
       "news_count": 60,
-      "updated_at": "2026-12-31 20:37 HKT",
+      "updated_at": "2027-01-01 08:56 HKT",
       "available_dates": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
@@ -109,9 +110,9 @@
       "southbound_ratio_pct": 15.21,
       "southbound_5d_yi": -0.07,
       "southbound_trend": "北水温和流出",
-      "heat_score": 80,
-      "heat_label": "高度聚焦",
-      "heat_level": "hot",
+      "heat_score": 74,
+      "heat_label": "升温活跃",
+      "heat_level": "warm",
       "hot_keywords": [
         "金山云",
         "增持",
@@ -119,17 +120,18 @@
         "金山办公"
       ],
       "ai_status": "ready",
-      "ai_headline": "金山软件股价大涨逾5%，斥资增持金山云并推进AI与海外业务",
-      "ai_stance": "偏多催化",
+      "ai_headline": "金山软件增持金山云至32.24%，股价涨5%，但北水温和流出",
+      "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-30",
         "title": "關連交易收購金山云股份",
         "tag_label": "重大交易/资本"
       },
-      "alerts_count": 1,
-      "news_count": 31,
-      "updated_at": "2026-12-31 20:37 HKT",
+      "alerts_count": 0,
+      "news_count": 33,
+      "updated_at": "2027-01-01 08:56 HKT",
       "available_dates": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
@@ -158,7 +160,7 @@
       "buybacks_30d_yi": 0.0,
       "buybacks_vs_price_pct": null,
       "southbound_ratio_pct": 9.77,
-      "southbound_5d_yi": -9.28,
+      "southbound_5d_yi": -9.21,
       "southbound_trend": "北水温和流出",
       "heat_score": 60,
       "heat_label": "升温活跃",
@@ -166,10 +168,10 @@
       "hot_keywords": [
         "Qwen",
         "AI",
-        "淘宝"
+        "阿里云"
       ],
       "ai_status": "ready",
-      "ai_headline": "阿里巴巴发布Qwen系列AI模型与技术合作，南向资金温和流出",
+      "ai_headline": "股价小幅震荡，阿里云密集发布Qwen系列AI模型，北水温和流出",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-16",
@@ -178,8 +180,9 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-31 20:37 HKT",
+      "updated_at": "2027-01-01 08:56 HKT",
       "available_dates": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
@@ -216,11 +219,11 @@
       "hot_keywords": [
         "外卖",
         "补贴",
-        "回购",
-        "国补"
+        "国补",
+        "回购"
       ],
       "ai_status": "ready",
-      "ai_headline": "京东集团今日股价微调受大市拖累，多项政策补贴与主营业务调整持续推进",
+      "ai_headline": "京东集团股价承压收跌，国补收官接力促销，外卖及回购动态受关注",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-15",
@@ -229,8 +232,9 @@
       },
       "alerts_count": 0,
       "news_count": 45,
-      "updated_at": "2026-12-31 20:37 HKT",
+      "updated_at": "2027-01-01 08:56 HKT",
       "available_dates": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
@@ -259,8 +263,8 @@
       "buybacks_30d_yi": 0.0,
       "buybacks_vs_price_pct": null,
       "southbound_ratio_pct": 22.25,
-      "southbound_5d_yi": -9.1,
-      "southbound_trend": "北水持续减仓",
+      "southbound_5d_yi": -5.43,
+      "southbound_trend": "北水温和流出",
       "heat_score": 44,
       "heat_label": "常规关注",
       "heat_level": "normal",
@@ -268,7 +272,7 @@
         "油田"
       ],
       "ai_status": "ready",
-      "ai_headline": "中海油股价震荡收跌，实际控制人增持完成，北水流向现分歧",
+      "ai_headline": "实控人增持完成叠加高息防御属性，北水温和流出需观察",
       "ai_stance": "中性观察",
       "latest_filing": {
         "date": "2026-12-23",
@@ -276,9 +280,10 @@
         "tag_label": "官方公告"
       },
       "alerts_count": 0,
-      "news_count": 39,
-      "updated_at": "2026-12-31 20:37 HKT",
+      "news_count": 32,
+      "updated_at": "2027-01-01 08:56 HKT",
       "available_dates": [
+        "2027-01-01",
         "2026-12-31",
         "2026-12-30",
         "2026-12-29",
